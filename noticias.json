@@ -1,6 +1,16 @@
 {
- "updated": "2026-11-28T15:44:26+00:00",
+ "updated": "2026-11-28T22:22:05+00:00",
  "items": [
+  {
+   "d": "2026-11-28T17:45+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "College Board confirms data breach after unauthorized password changes",
+   "x": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial a…",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+  },
   {
    "d": "2026-11-28T15:32+00:00",
    "r": "Global",
@@ -352,16 +362,6 @@
    "u": "https://www.bleepingcomputer.com/news/security/nordvpn-black-friday-deal-get-78-percent-off-vpn-plans-in-2026/"
   },
   {
-   "d": "2026-11-26T17:15+00:00",
-   "r": "Global",
-   "t": "Phishing / Golpes",
-   "s": "Baixa",
-   "h": "Fake paid expert interviews impersonate brands to steal Google logins",
-   "x": "An ongoing phishing campaign dubbed \"GoodGuys\" impersonates major brands, including Google, Nvidia, Accenture, and SpaceX, to steal corporate Google and Okta credentials using fake invitations to paid expert interviews a…",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/"
-  },
-  {
    "d": "2026-11-26T17:06+00:00",
    "r": "Global",
    "t": "Geral",
@@ -692,6 +692,16 @@
    "u": "https://www.infosecurity-magazine.com/news/palo-alto-fragnesia-php2shell-fix/"
   },
   {
+   "d": "2026-11-25T14:06+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "AI Is Exposing Problems Security Has Lived With for Years",
+   "x": "At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years"
+  },
+  {
    "d": "2026-11-25T14:00+00:00",
    "r": "América Latina",
    "t": "Geral",
@@ -860,6 +870,16 @@
    "x": "Four more critical vulns, including another unauthorized access flaw in vCenter",
    "f": "The Register",
    "u": "https://www.theregister.com/virtualization/2026/11/25/this-could-mess-with-thanksgiving-says-vmware-as-it-drops-third-critical-patch-bundle-in-a-week/5312017"
+  },
+  {
+   "d": "2026-11-24T23:30+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "What Chasing the Holy Grail of Hacking Was Like",
+   "x": "Xint.io's Brian Pak shares how an AI system his team built surfaced a critical, unauthenticated remote-code-execution path in nginx in just 90 minutes — and why finding it raised bigger questions about the future of vuln…",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking"
   },
   {
    "d": "2026-11-24T22:05+00:00",
