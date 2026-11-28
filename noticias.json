@@ -1,6 +1,26 @@
 {
- "updated": "2026-11-28T06:03:54+00:00",
+ "updated": "2026-11-28T15:44:26+00:00",
  "items": [
+  {
+   "d": "2026-11-28T15:32+00:00",
+   "r": "Global",
+   "t": "Malware / Botnet",
+   "s": "Média",
+   "h": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+   "x": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"
+  },
+  {
+   "d": "2026-11-28T08:08+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Baixa",
+   "h": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+   "x": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, w…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
+  },
   {
    "d": "2026-11-27T19:26+00:00",
    "r": "Global",
@@ -370,16 +390,6 @@
    "x": "The latest attack in spate of similar incidents targeting booking systems globally",
    "f": "The Register",
    "u": "https://www.theregister.com/security/2026/11/26/significant-number-of-customer-records-pwned-in-flight-centre-travel-group-breach/5312360"
-  },
-  {
-   "d": "2026-11-26T15:23+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Remus malware steals Gmail messages via fake Google Sheets extension",
-   "x": "The Remus infostealer is stealing Gmail messages through a stealthy malicious Chrome extension, a capability the malware operators marketed as a zero-day exploit in Google's email service. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/remus-malware-steals-gmail-messages-via-fake-google-sheets-extension/"
   },
   {
    "d": "2026-11-26T15:13+00:00",
@@ -1470,36 +1480,6 @@
    "x": "A now-patched flaw in Ghostscript allows a crafted file to escape the program's security sandbox and run commands on the server that processes it. Ghostscript is the interpreter that many Linux servers use to convert upl…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/11/researchers-demonstrate-ghostscript.html"
-  },
-  {
-   "d": "2026-11-21T11:53+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "A Single Malicious Webpage Let Researchers Hijack Meta Muse and Access Private Chats",
-   "x": "A malicious webpage could extract a Meta Muse user's private conversations and stored memories from the assistant without triggering any approval prompt, researchers have shown. The same attack could be extended to reach…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/11/a-single-malicious-webpage-let.html"
-  },
-  {
-   "d": "2026-11-21T11:05+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "GnuPG Warns Critical GPGME Flaw Could Expose App Data via Malicious OpenPGP Keys",
-   "x": "A malicious OpenPGP key with an unusually long user ID can trigger a critical memory bug in GPGME, the standard library that programs use to work with GnuPG. The GnuPG project warned yesterday that the flaw could be used…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/11/gnupg-warns-critical-gpgme-flaw-could.html"
-  },
-  {
-   "d": "2026-11-21T11:03+00:00",
-   "r": "Ásia",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Attackers' AI Agents Found a Zero-Day in Medical-Imaging Software and Gained Root Access",
-   "x": "Suspected China-linked hackers used autonomous AI agents to find a previously unknown flaw in MONAI Label, an open-source medical imaging server, and gain root access to a university server, Amazon Threat Intelligence sa…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/11/attackers-ai-agents-found-zero-day-in.html"
   }
  ]
 }
