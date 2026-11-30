@@ -1,6 +1,116 @@
 {
- "updated": "2026-11-30T02:25:06+00:00",
+ "updated": "2026-11-30T12:00:52+00:00",
  "items": [
+  {
+   "d": "2026-11-30T11:24+00:00",
+   "r": "Global",
+   "t": "Operação policial",
+   "s": "Média",
+   "h": "Com group leader gets 14.5 years for blackmailing young girls",
+   "x": "One of the leaders of \"The Com,\" an online cybercrime collective that targets children and teenagers, has been sentenced to 14 and a half years in prison for blackmailing an undisclosed number of young girls. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/"
+  },
+  {
+   "d": "2026-11-30T11:00+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "AI-Linked Attack on College Board Disrupts Financial Aid Applications",
+   "x": "College Board warned that unauthorized access was gained to systems used by high school students to create accounts and apply for financial aid",
+   "f": "Infosecurity Magazine",
+   "u": "https://www.infosecurity-magazine.com/news/ai-attack-college-board-financial/"
+  },
+  {
+   "d": "2026-11-30T10:43+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry",
+   "x": "RubyGems.org, the central registry for the Ruby community's gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular expression into the metadata of a gem uploa…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html"
+  },
+  {
+   "d": "2026-11-30T10:10+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "RuneScape dev discloses breach, warns players to change passwords",
+   "x": "Jagex, the British video game developer and publisher behind RuneScape and Old School RuneScape, told players that attackers stole their data after breaching its systems. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/"
+  },
+  {
+   "d": "2026-11-30T10:02+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "Boston Scientific Data Breach Exposes 177,000 People",
+   "x": "The data breach was discovered on May 12 and was the result of a voice phishing (vishing) attack. The post Boston Scientific Data Breach Exposes 177,000 People appeared first on SecurityWeek .",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/boston-scientific-data-breach-exposes-177000-people/"
+  },
+  {
+   "d": "2026-11-30T10:00+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "Boston Scientific Notifies Customers About Personal Data Breach",
+   "x": "Medical device giant Boston Scientific disclosed a customer data breach after a six-month probe linked unauthorized access to a vishing-based attack",
+   "f": "Infosecurity Magazine",
+   "u": "https://www.infosecurity-magazine.com/news/boston-scientific-customers/"
+  },
+  {
+   "d": "2026-11-30T09:20+00:00",
+   "r": "Ásia",
+   "t": "Vazamento de dados",
+   "s": "Crítica",
+   "h": "New Balance Japan Discloses Cyber Incident Affecting Online Store Customers",
+   "x": "New Balance Japan reveals supply chain breach affecting 3.7 million records",
+   "f": "Infosecurity Magazine",
+   "u": "https://www.infosecurity-magazine.com/news/new-balance-japan-breach/"
+  },
+  {
+   "d": "2026-11-30T08:53+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "easyDNS data breach exposes customer personal info, AWS keys",
+   "x": "Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"
+  },
+  {
+   "d": "2026-11-30T08:51+00:00",
+   "r": "Global",
+   "t": "Malware / Botnet",
+   "s": "Média",
+   "h": "Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money",
+   "x": "Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that's designed to impersonate 182 banks across 56 countries and territories and 38 crypto an…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html"
+  },
+  {
+   "d": "2026-11-30T08:22+00:00",
+   "r": "Europa",
+   "t": "Geral",
+   "s": "Média",
+   "h": "UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack",
+   "x": "The United Kingdom's Department for Work and Pensions took its systems offline due to a deliberate cyberattack. The post UK’s Biggest-Spending Government Department Confirms It Was Hit by a Cyberattack appeared first on …",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/uks-biggest-spending-government-department-confirms-it-was-hit-by-a-cyberattack/"
+  },
+  {
+   "d": "2026-11-30T05:46+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic",
+   "x": "A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communic…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"
+  },
   {
    "d": "2026-11-29T15:16+00:00",
    "r": "Ásia",
@@ -242,16 +352,6 @@
    "u": "https://www.theregister.com/security/2026/11/27/british-social-security-system-techies-yank-services-offline-following-cyber-incident/5312522"
   },
   {
-   "d": "2026-11-27T09:56+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "SAP confirms security incident after suspicious GitHub activity",
-   "x": "SAP has confirmed to BleepingComputer that it took urgent action to protect its customers after detecting suspicious activity in its IT environment. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/"
-  },
-  {
    "d": "2026-11-27T09:30+00:00",
    "r": "Global",
    "t": "Vazamento de dados",
@@ -272,16 +372,6 @@
    "u": "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html"
   },
   {
-   "d": "2026-11-27T09:08+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Média",
-   "h": "Microsoft pushes emergency hotpatch to fix Windows Server crashes",
-   "x": "Microsoft has released an emergency hotpatch update to address Windows Server 2025 crashes triggered after installing this month's security hotpatch update (KB5131077). [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/"
-  },
-  {
    "d": "2026-11-27T09:00+00:00",
    "r": "Global",
    "t": "Vulnerabilidade",
@@ -290,16 +380,6 @@
    "x": "The open source version of CyberStrikeAI has been permanently removed from, but an enterprise version of the AI pentesting tool is still accessible",
    "f": "Infosecurity Magazine",
    "u": "https://www.infosecurity-magazine.com/news/cyberstrikeai-shut-down-threatbook/"
-  },
-  {
-   "d": "2026-11-27T08:06+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
-   "x": "​A 12-year-old critical vulnerability in the Linux kernel's Network File System (NFS) server, tracked as CVE-2026-99362, allows remote attackers to gain root privileges. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/"
   },
   {
    "d": "2026-11-27T07:44+00:00",
@@ -550,26 +630,6 @@
    "x": "ICO reprimand follows failings that risked wrongful detention, with a temporary correction process taking more than a year to arrive",
    "f": "The Register",
    "u": "https://www.theregister.com/security/2026/11/26/uk-home-office-waved-through-border-system-without-a-working-fix-for-bad-data/5312162"
-  },
-  {
-   "d": "2026-11-26T09:12+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "Drupal Installer Patch Left a Gap Attackers Are Already Exploiting",
-   "x": "Drupal warns that its previous installer patch left some websites vulnerable to takeover, with attackers already exploiting the gap. The post Drupal Installer Patch Left a Gap Attackers Are Already Exploiting appeared fi…",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/drupal-installer-patch-left-a-gap-attackers-are-already-exploiting/"
-  },
-  {
-   "d": "2026-11-26T08:32+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "1Password Breach Exposes Customer Data, Internal Source Code",
-   "x": "A hacker used a compromised employee GitHub account to push malicious code and steal customer records, but vaults were not accessed. The post 1Password Breach Exposes Customer Data, Internal Source Code appeared first on…",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/"
   },
   {
    "d": "2026-11-26T08:00+00:00",
@@ -1370,106 +1430,6 @@
    "x": "N-able yesterday disclosed a critical flaw it found while investigating the breach of its Mail Assure and SpamExperts Hosted Cloud, an email filtering service it runs for managed service providers. The bug, tracked as CV…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/11/n-able-discloses-critical-mail-assure.html"
-  },
-  {
-   "d": "2026-11-23T12:00+00:00",
-   "r": "América do Norte",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-   "x": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133968 Project MONAI MONAI Label Path Traversal Vulnerability CVE-2026-1346…",
-   "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog"
-  },
-  {
-   "d": "2026-11-23T11:48+00:00",
-   "r": "Global",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "Cleverbridge admits attackers stole customers' credit card and CVV numbers. Yep, you read that right",
-   "x": "Payments platform hasn't disclosed how the data was captured or the scale of the breach",
-   "f": "The Register",
-   "u": "https://www.theregister.com/cyber-crime/2026/11/23/cleverbridge-admits-attackers-stole-customers-credit-card-and-cvv-numbers-yep-you-read-that-right/5311573"
-  },
-  {
-   "d": "2026-11-23T10:45+00:00",
-   "r": "Global",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "Cleverbridge Confirms Customers’ Payment Card Data Breached",
-   "x": "The stolen information reportedly includes card numbers and security codes stored by Cleverbridge, putting affected individuals at immediate risk of fraud",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/cleverbridge-payment-card-breached/"
-  },
-  {
-   "d": "2026-11-23T10:00+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Critical Cisco Expressway Flaw Exploited in Attacks",
-   "x": "Researchers warn that CVE-2026-76466, with a CVSS score of 9.8, is being actively exploited",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/critical-cisco-expressway-flaw/"
-  },
-  {
-   "d": "2026-11-23T09:30+00:00",
-   "r": "Global",
-   "t": "Phishing / Golpes",
-   "s": "Média",
-   "h": "Badbox Returns to Spread Ad Fraud and Proxyjacking Payloads",
-   "x": "Human Satori researchers claim Badbox 3.0 is responsible for 40 billion bid requests a day",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/badbox-spread-ad-fraud/"
-  },
-  {
-   "d": "2026-11-23T09:11+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Hackers Exploit Critical ASP.NET Anti-CSRF Library Flaw Allowing Unauthenticated RCE",
-   "x": "Cybersecurity researchers have urged users to discontinue using a legacy ASP.NET anti-CSRF library named Idunno.AntiCsrf (\"Idunno.AntiCsrf.dll\") following the discovery of a critical vulnerability that has been exploited…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/11/hackers-exploit-critical-aspnet-anti.html"
-  },
-  {
-   "d": "2026-11-23T09:04+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "Hackers Exploited GL.iNet Cloud Flaw to Install Malware on Routers and KVM Devices",
-   "x": "Hackers exploited a vulnerability in GL.iNet's GoodCloud remote management service to install malware on some customer routers and KVM devices, the maker of travel routers and remote-access KVM hardware said in a securit…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/11/hackers-exploited-glinet-cloud-flaw-to.html"
-  },
-  {
-   "d": "2026-11-23T08:42+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "When Microsoft, Apple, and the FAA can't keep it up, it's a system of a down",
-   "x": "Outage after outage after outage is a syndrome that needs radical treatment",
-   "f": "The Register",
-   "u": "https://www.theregister.com/columnists/2026/11/23/when-microsoft-apple-and-the-faa-cant-keep-it-up-its-a-system-of-a-down/5311363"
-  },
-  {
-   "d": "2026-11-23T08:24+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "AI-Assisted Cyber Attacks Trigger Unauthorized Payments at Indian Banks and Fintech Firms",
-   "x": "The Indian Computer Emergency Response Team (CERT-In) has warned that threat actors are carrying out artificial intelligence (AI)-assisted cyber attacks targeting information and communication technology (ICT) assets in …",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/11/ai-assisted-cyberattacks-trigger.html"
-  },
-  {
-   "d": "2026-11-23T04:39+00:00",
-   "r": "Ásia",
-   "t": "Malware / Botnet",
-   "s": "Crítica",
-   "h": "Google claims last week’s critical VMware bug was under attack in September",
-   "x": "China-linked ARMORY CASTLE knew about it weeks before it unleashed five custom malware tools targeting vCenter",
-   "f": "The Register",
-   "u": "https://www.theregister.com/virtualization/2026/11/23/google-claims-last-weeks-critical-vmware-bug-was-under-attack-in-september/5311547"
   }
  ]
 }
