@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-05T01:30:14+00:00",
+ "updated": "2026-12-05T09:42:51+00:00",
  "items": [
+  {
+   "d": "2026-12-05T05:55+00:00",
+   "r": "Europa",
+   "t": "Malware / Botnet",
+   "s": "Média",
+   "h": "Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months",
+   "x": "A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital righ…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html"
+  },
+  {
+   "d": "2026-12-05T05:51+00:00",
+   "r": "América do Norte",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+   "x": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploi…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html"
+  },
   {
    "d": "2026-12-04T21:56+00:00",
    "r": "Global",
@@ -1480,26 +1500,6 @@
    "x": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html"
-  },
-  {
-   "d": "2026-11-30T16:38+00:00",
-   "r": "Ásia",
-   "t": "Malware / Botnet",
-   "s": "Média",
-   "h": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
-   "x": "A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners' internet bandwidth, XLab, the threat research team of Chinese cybersecurity company QiAnXin, said today. A typical infe…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html"
-  },
-  {
-   "d": "2026-11-30T16:30+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Ordinary Telegram Job Ads Tied to Iran-Branded Recruitment Network",
-   "x": "Group-IB found 3089 Telegram recruitment posts, about two in five with no visible Iran link",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/telegram-job-ads-iran-recruitment/"
   }
  ]
 }
