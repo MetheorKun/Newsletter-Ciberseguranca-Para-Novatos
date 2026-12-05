@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-05T09:42:51+00:00",
+ "updated": "2026-12-05T18:36:02+00:00",
  "items": [
+  {
+   "d": "2026-12-05T17:28+00:00",
+   "r": "América do Norte",
+   "t": "Geral",
+   "s": "Crítica",
+   "h": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "x": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warne…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
+  },
+  {
+   "d": "2026-12-05T15:05+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "GL.iNet admits using reverse shells on routers during breach response",
+   "x": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
+  },
+  {
+   "d": "2026-12-05T14:10+00:00",
+   "r": "Global",
+   "t": "Phishing / Golpes",
+   "s": "Média",
+   "h": "CTM360: Fake Google Play and App Store pages push casino scams",
+   "x": "[...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/"
+  },
+  {
+   "d": "2026-12-05T11:17+00:00",
+   "r": "Global",
+   "t": "Cripto",
+   "s": "Média",
+   "h": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+   "x": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date,…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
+  },
+  {
+   "d": "2026-12-05T11:16+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "The State of Cybersecurity in the Age of AI",
+   "x": "Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expan…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html"
+  },
+  {
+   "d": "2026-12-05T11:04+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
+   "x": "The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Vee…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+  },
   {
    "d": "2026-12-05T05:55+00:00",
    "r": "Europa",
@@ -342,16 +402,6 @@
    "u": "https://www.infosecurity-magazine.com/news/enisa-cve-program-top-level-root/"
   },
   {
-   "d": "2026-12-04T09:56+00:00",
-   "r": "Global",
-   "t": "Cripto",
-   "s": "Média",
-   "h": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
-   "x": "Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256, one of the most common key types on the web, starting March 15, 2027. From that date,…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html"
-  },
-  {
    "d": "2026-12-04T09:44+00:00",
    "r": "Europa",
    "t": "Phishing / Golpes",
@@ -532,16 +582,6 @@
    "u": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting"
   },
   {
-   "d": "2026-12-03T21:04+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Critical vBulletin flaw lets attackers run commands without logging in",
-   "x": "A critical remote code execution flaw in the vBulletin forum software allows unauthenticated attackers to run PHP functions or OS commands with a single request to the vulnerable server. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/"
-  },
-  {
    "d": "2026-12-03T20:50+00:00",
    "r": "América do Norte",
    "t": "Vazamento de dados",
@@ -560,16 +600,6 @@
    "x": "Proprietary chip-related software, Meta and other customer projects, and Vera Rubin platform details purportedly swiped",
    "f": "The Register",
    "u": "https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398"
-  },
-  {
-   "d": "2026-12-03T19:21+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules",
-   "x": "A critical Linux kernel vulnerability dating back nearly 21 years could let remote attackers bypass firewall rules using specially crafted IPv6 packets. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
   },
   {
    "d": "2026-12-03T19:08+00:00",
@@ -1470,36 +1500,6 @@
    "x": "Suspected banking malware masquerades as a security product, too",
    "f": "The Register",
    "u": "https://www.theregister.com/security/2026/11/30/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/5313478"
-  },
-  {
-   "d": "2026-11-30T19:36+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "'React2Keys' Campaign Plunders Org Credentials via React2Shell",
-   "x": "An attacker automated the exploitation of the critical React2Shell Next.js flaw, harvesting tens of thousands of credentials from cloud, AI, and CI/CD systems across 400-plus organizations.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell"
-  },
-  {
-   "d": "2026-11-30T19:15+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "The Importance of Open Source for Securing AI Workloads: KubeCon 2026 Highlights",
-   "x": "Key takeaways for security teams from the cloud-native community with new open source tools for secure agentic AI adoption.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026"
-  },
-  {
-   "d": "2026-11-30T17:53+00:00",
-   "r": "Global",
-   "t": "Malware / Botnet",
-   "s": "Alta",
-   "h": "New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware",
-   "x": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html"
   }
  ]
 }
