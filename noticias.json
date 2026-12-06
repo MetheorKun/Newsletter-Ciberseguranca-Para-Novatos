@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-06T08:29:42+00:00",
+ "updated": "2026-12-06T17:25:50+00:00",
  "items": [
+  {
+   "d": "2026-12-06T17:23+00:00",
+   "r": "América do Norte",
+   "t": "Geral",
+   "s": "Média",
+   "h": "FBI urges automated defenses against AI-powered cyberattacks",
+   "x": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter…",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
+  },
+  {
+   "d": "2026-12-06T15:13+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "Monash IVF data breach exposes fertility, patient data",
+   "x": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
+  },
   {
    "d": "2026-12-05T20:33+00:00",
    "r": "Global",
@@ -512,16 +532,6 @@
    "u": "https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/"
   },
   {
-   "d": "2026-12-04T07:37+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Hackers exploit new Acronis Backup vulnerability in the wild",
-   "x": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"
-  },
-  {
    "d": "2026-12-04T07:26+00:00",
    "r": "Global",
    "t": "Vulnerabilidade",
@@ -560,16 +570,6 @@
    "x": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension f…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
-  },
-  {
-   "d": "2026-12-04T01:08+00:00",
-   "r": "Global",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "DoorDash discloses data breach caused by AI-powered cyberattack",
-   "x": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
   },
   {
    "d": "2026-12-03T22:51+00:00",
