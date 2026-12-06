@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-05T18:36:02+00:00",
+ "updated": "2026-12-06T00:44:44+00:00",
  "items": [
+  {
+   "d": "2026-12-05T20:33+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "Mixpanel discloses new security breach impacting customers",
+   "x": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
+  },
+  {
+   "d": "2026-12-05T19:29+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Média",
+   "h": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+   "x": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
+  },
+  {
+   "d": "2026-12-05T18:48+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead",
+   "x": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first o…",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/"
+  },
+  {
+   "d": "2026-12-05T18:12+00:00",
+   "r": "América do Norte",
+   "t": "Vulnerabilidade",
+   "s": "Média",
+   "h": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+   "x": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased …",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+  },
   {
    "d": "2026-12-05T17:28+00:00",
    "r": "América do Norte",
@@ -120,6 +160,26 @@
    "x": "Hackers are targeting JetBrains TeamCity On-Premises in attacks that exploit a critical vulnerability tracked as CVE-2026-136858 to hijack build agents. [...]",
    "f": "BleepingComputer",
    "u": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/"
+  },
+  {
+   "d": "2026-12-04T18:59+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "How Frontier Models Change Everything & Nothing About Cybersecurity",
+   "x": "Exploring the paradoxes of how artificial intelligence advancement will change the face of cybersecurity. Amid all the changes, the fundamentals still stay the same.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity"
+  },
+  {
+   "d": "2026-12-04T18:15+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Baixa",
+   "h": "A Security Skeptic's Guide to Frontier Model Speculation",
+   "x": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation"
   },
   {
    "d": "2026-12-04T18:09+00:00",
@@ -542,16 +602,6 @@
    "u": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks"
   },
   {
-   "d": "2026-12-03T22:14+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Fake Meta Ads Manager apps in App Store stole Facebook accounts",
-   "x": "Apple has removed 19 fake ad management apps from the App Store that impersonated Meta's Ad Manager to steal access to Facebook accounts. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/"
-  },
-  {
    "d": "2026-12-03T21:47+00:00",
    "r": "Global",
    "t": "Geral",
@@ -560,16 +610,6 @@
    "x": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent"
-  },
-  {
-   "d": "2026-12-03T21:39+00:00",
-   "r": "América do Norte",
-   "t": "Geral",
-   "s": "Média",
-   "h": "American Bar Association battles AI-powered cyberattack",
-   "x": "The American Bar Association (ABA) has taken its website offline in response to what it describes as AI-powered malicious activity, with the disruption now lasting more than a week. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/"
   },
   {
    "d": "2026-12-03T21:23+00:00",
@@ -700,16 +740,6 @@
    "x": "Luckily, it was a honeypot sensor - not a real MCP server - but it shows the threat is very, very, real",
    "f": "The Register",
    "u": "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115"
-  },
-  {
-   "d": "2026-12-03T16:04+00:00",
-   "r": "Ásia",
-   "t": "Malware / Botnet",
-   "s": "Alta",
-   "h": "GitHub History Exposes Two Years of Chinese Espionage Orders",
-   "x": "The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors. The post GitHub History Exposes Two Years of Chinese Espionage Orders appeared first…",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/"
   },
   {
    "d": "2026-12-03T14:44+00:00",
@@ -1470,36 +1500,6 @@
    "x": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs"
-  },
-  {
-   "d": "2026-11-30T21:28+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "ARTEX may be dangerous, but it's also dumb enough to hack itself",
-   "x": "AI-powered pentesting tool can't tell its 127.0.0.1 from a hole in the ground",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/11/30/artex-may-be-dangerous-but-its-also-dumb-enough-to-hack-itself/5313498"
-  },
-  {
-   "d": "2026-11-30T20:48+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "The CISO's Evolving Role: From Risk to Resilience",
-   "x": "In this video, Renee Guttmann, longtime former CISO, reflects on more than three decades in cybersecurity, sharing lessons on building security programs at major global companies and how being a cyber leader has changed.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience"
-  },
-  {
-   "d": "2026-11-30T20:32+00:00",
-   "r": "Global",
-   "t": "Malware / Botnet",
-   "s": "Média",
-   "h": "Malware devs weaponize tool that hinders AI-assisted reverse engineering",
-   "x": "Suspected banking malware masquerades as a security product, too",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/11/30/malware-devs-weaponize-tool-that-hinders-ai-assisted-reverse-engineering/5313478"
   }
  ]
 }
