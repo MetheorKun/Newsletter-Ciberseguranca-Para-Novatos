@@ -1,6 +1,116 @@
 {
- "updated": "2026-12-07T18:35:39+00:00",
+ "updated": "2026-12-08T06:20:23+00:00",
  "items": [
+  {
+   "d": "2026-12-08T01:44+00:00",
+   "r": "Ásia",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "Korea’s national AI datacenter cracked through an insecure Nvidia driver",
+   "x": "Hypervisor breached, and guest VMs started to do odd things at NHN Cloud",
+   "f": "The Register",
+   "u": "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179"
+  },
+  {
+   "d": "2026-12-08T01:25+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "AARP takes systems offline over AI-related security concerns",
+   "x": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/"
+  },
+  {
+   "d": "2026-12-07T22:53+00:00",
+   "r": "América do Norte",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+   "x": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog"
+  },
+  {
+   "d": "2026-12-07T22:38+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Now we’re starting to see AI bots fake sign-in credentials after learning from past attacks",
+   "x": "AI agent helps intruder raid a logistics firm and two insurers in 5 days",
+   "f": "The Register",
+   "u": "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159"
+  },
+  {
+   "d": "2026-12-07T22:32+00:00",
+   "r": "Global",
+   "t": "Phishing / Golpes",
+   "s": "Média",
+   "h": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+   "x": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
+  },
+  {
+   "d": "2026-12-07T22:15+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+   "x": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"
+  },
+  {
+   "d": "2026-12-07T21:35+00:00",
+   "r": "América do Norte",
+   "t": "Geral",
+   "s": "Média",
+   "h": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
+   "x": "A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures"
+  },
+  {
+   "d": "2026-12-07T20:30+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "LG Energy Solution cyberattack disrupts global production",
+   "x": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"
+  },
+  {
+   "d": "2026-12-07T20:03+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "Google pays $75K bounty for executing code in feedback forms",
+   "x": "Better to cough up a hefty bounty than deal with the fallout from an exploited flaw",
+   "f": "The Register",
+   "u": "https://www.theregister.com/security/2026/12/07/google-pays-75k-bounty-for-executing-code-in-feedback-forms/5315091"
+  },
+  {
+   "d": "2026-12-07T19:30+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "OpenText offloads Webroot, Carbonite and Zix to private equity-backed Securonix",
+   "x": "Canadian software giant offloads cybersecurity biz for $400M in cash and an IOU",
+   "f": "The Register",
+   "u": "https://www.theregister.com/security/2026/12/07/opentext-offloads-webroot-carbonite-and-zix-to-private-equity-backed-securonix/5315073"
+  },
+  {
+   "d": "2026-12-07T19:02+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "Max-severity TeamViewer bug chain gives attackers RCE: patch now",
+   "x": "Race to patch before attackers develop exploits is on",
+   "f": "The Register",
+   "u": "https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077"
+  },
   {
    "d": "2026-12-07T18:25+00:00",
    "r": "Global",
@@ -10,6 +120,16 @@
    "x": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
    "f": "BleepingComputer",
    "u": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+  },
+  {
+   "d": "2026-12-07T18:20+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Access Reviews Are Compliance Theater; Here's What Actually Reduces Risk",
+   "x": "Most of today's access reviews focus on compliance rather than effectiveness. This is what you should do instead.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk"
   },
   {
    "d": "2026-12-07T17:50+00:00",
@@ -60,6 +180,16 @@
    "x": "HashiCorp bot accounts were abused to pull release signing keys out of its build pipelines",
    "f": "Infosecurity Magazine",
    "u": "https://www.infosecurity-magazine.com/news/hashicorp-ci-breach-signing-keys/"
+  },
+  {
+   "d": "2026-12-07T16:00+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Raising the stakes: Why trusted, action-grade data is non-negotiable for AI agents",
+   "x": "SPONSORED FEATURE: When AI moves from recommending actions to taking them, observability data must also evolve",
+   "f": "The Register",
+   "u": "https://www.theregister.com/security/2026/12/07/sponsored-raising-the-stakes-why-trusted-action-grade-data-is-non-negotiable-for-ai-agents/5314650"
   },
   {
    "d": "2026-12-07T15:55+00:00",
@@ -190,6 +320,16 @@
    "x": "Hackers exploited a vulnerability in third-party, open source software to access its systems. The post Mixpanel Resets Credentials in Response to Cyberattack appeared first on SecurityWeek .",
    "f": "SecurityWeek",
    "u": "https://www.securityweek.com/mixpanel-resets-credentials-in-response-to-cyberattack/"
+  },
+  {
+   "d": "2026-12-07T12:00+00:00",
+   "r": "América do Norte",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "x": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web …",
+   "f": "CISA",
+   "u": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog"
   },
   {
    "d": "2026-12-07T11:45+00:00",
@@ -382,36 +522,6 @@
    "u": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/"
   },
   {
-   "d": "2026-12-06T15:13+00:00",
-   "r": "Global",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "Monash IVF data breach exposes fertility, patient data",
-   "x": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/"
-  },
-  {
-   "d": "2026-12-05T20:33+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "Mixpanel discloses new security breach impacting customers",
-   "x": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/"
-  },
-  {
-   "d": "2026-12-05T19:29+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Média",
-   "h": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
-   "x": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/"
-  },
-  {
    "d": "2026-12-05T18:48+00:00",
    "r": "Global",
    "t": "Geral",
@@ -440,16 +550,6 @@
    "x": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warne…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html"
-  },
-  {
-   "d": "2026-12-05T15:05+00:00",
-   "r": "Global",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "GL.iNet admits using reverse shells on routers during breach response",
-   "x": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/"
   },
   {
    "d": "2026-12-05T11:17+00:00",
@@ -1400,106 +1500,6 @@
    "x": "The average compensation for US-based CISOs was $538,000 in 2026, with discrepancies between the top and bottom earners, IANS has found",
    "f": "Infosecurity Magazine",
    "u": "https://www.infosecurity-magazine.com/news/us-ciso-salaries-drop/"
-  },
-  {
-   "d": "2026-12-01T16:50+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-   "x": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating …",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html"
-  },
-  {
-   "d": "2026-12-01T16:31+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-   "x": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html"
-  },
-  {
-   "d": "2026-12-01T16:30+00:00",
-   "r": "Global",
-   "t": "Cripto",
-   "s": "Média",
-   "h": "AWS presents a new way to rein in rogue agents",
-   "x": "'Greenlight' uses automated reasoning and other techniques to define more precisely what agents can and cannot do, and then ensure they stick to the rules",
-   "f": "The Register",
-   "u": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531"
-  },
-  {
-   "d": "2026-12-01T16:15+00:00",
-   "r": "América do Norte",
-   "t": "Geral",
-   "s": "Média",
-   "h": "FBI Launches Countershift to Combat AI Cyber-Attacks Using ARTEX-Like Tools",
-   "x": "For 90 days, the FBI will provide security actions organizations can take to defend against the moist advanced AI-driven cyber-attacks",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/fbi-countershift-combat-ai/"
-  },
-  {
-   "d": "2026-12-01T15:42+00:00",
-   "r": "América do Norte",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
-   "x": "CyberAv3ngers has shifted attack operations from defacements of industrial displays to taking control of OT systems running PLCs from various vendors.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems"
-  },
-  {
-   "d": "2026-12-01T15:40+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Média",
-   "h": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
-   "x": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approva…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html"
-  },
-  {
-   "d": "2026-12-01T15:30+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "NVIDIA and Microsoft Develop New AI Risk Controls for Open-Weight Models",
-   "x": "NVIDIA has launched a new open-source toolkit for assessing and managing risks in open-weight AI models",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/nvidia-microsoft-risk-controls-ai/"
-  },
-  {
-   "d": "2026-12-01T15:00+00:00",
-   "r": "América do Norte",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "Canada Detects Suspected AI-Enabled Intrusions in Government Networks",
-   "x": "Canada detects weeks of suspected AI-enabled intrusions, confirms export controls system breach",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/canada-government-ai-enabled/"
-  },
-  {
-   "d": "2026-12-01T14:05+00:00",
-   "r": "Global",
-   "t": "Malware / Botnet",
-   "s": "Média",
-   "h": "New TZRat Android Malware Abuses Debugging to Stream Screens",
-   "x": "New TZRat Android RAT abuses wireless debugging to stream victims' screens without consent",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/tzrat-android-malware-screen/"
-  },
-  {
-   "d": "2026-12-01T14:02+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Raspberry Pi moves to daily OS images in the name of security",
-   "x": "Standard desktop edition drops preinstalled browsers, offering Chromium or Firefox during first boot",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/01/raspberry-pi-moves-to-daily-os-images-in-the-name-of-security/5313625"
   }
  ]
 }
