@@ -1,6 +1,166 @@
 {
- "updated": "2026-12-08T18:54:50+00:00",
+ "updated": "2026-12-09T03:59:41+00:00",
  "items": [
+  {
+   "d": "2026-12-09T02:00+00:00",
+   "r": "Ásia",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
+   "x": "Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches"
+  },
+  {
+   "d": "2026-12-09T01:55+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "AI may have become dangerously radioactive, Microsoft president warns",
+   "x": "Calls for government to take over research and cloudy rivals to vet users",
+   "f": "The Register",
+   "u": "https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457"
+  },
+  {
+   "d": "2026-12-09T00:42+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
+   "x": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a c…",
+   "f": "Krebs on Security",
+   "u": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
+  },
+  {
+   "d": "2026-12-08T22:56+00:00",
+   "r": "Global",
+   "t": "Cripto",
+   "s": "Baixa",
+   "h": "Anthropic blocks AI-assisted cryptanalysis amid fears of ECC weakness",
+   "x": "Anthropic has introduced new safeguards and updated its usage policy to prevent its Claude AI models from developing new methods to break widely used cryptography, amid growing concerns over a reported weakness in ellipt…",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/"
+  },
+  {
+   "d": "2026-12-08T22:35+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
+   "x": "December's release included patches for two zero-days under active exploitation and a critical .Net flaw dubbed \"NemesIIS.\"",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes"
+  },
+  {
+   "d": "2026-12-08T22:26+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
+   "x": "A threat actor using an LLM-assisted attack framework compromised three organizations running Apereo Central Authentication Service (CAS), an open-source single sign-on (SSO) solution. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/"
+  },
+  {
+   "d": "2026-12-08T21:55+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "AGCO cyberattack disrupts manufacturing, delays customer orders",
+   "x": "AGCO Corporation disclosed a cybersecurity incident affecting PTx, its precision agriculture technology business, disrupting manufacturing operations and delaying customer orders. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/"
+  },
+  {
+   "d": "2026-12-08T21:46+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Final Patch Tuesday of 2026 puts Microsoft on the naughty list with 1,329 CVEs, 2 zero-days",
+   "x": "Record-setting year for Redmond's security flaws",
+   "f": "The Register",
+   "u": "https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419"
+  },
+  {
+   "d": "2026-12-08T21:38+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Média",
+   "h": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
+   "x": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem"
+  },
+  {
+   "d": "2026-12-08T21:19+00:00",
+   "r": "Global",
+   "t": "Malware / Botnet",
+   "s": "Crítica",
+   "h": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
+   "x": "A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months"
+  },
+  {
+   "d": "2026-12-08T20:55+00:00",
+   "r": "América do Norte",
+   "t": "Geral",
+   "s": "Média",
+   "h": "ExtendThemes supply chain attack creates rogue WordPress admins",
+   "x": "A supply-chain attack poisoned the notification feeds of eight WordPress plugins from ExtendThemes to execute malicious JavaScript and create rogue administrator accounts. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/"
+  },
+  {
+   "d": "2026-12-08T19:55+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Média",
+   "h": "Microsoft releases Windows 10 KB5134642 extended security update",
+   "x": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/"
+  },
+  {
+   "d": "2026-12-08T19:34+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "Texas Workforce Commission down for days amid account hijack reports",
+   "x": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hi…",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/"
+  },
+  {
+   "d": "2026-12-08T19:03+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
+   "x": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"
+  },
+  {
+   "d": "2026-12-08T18:58+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day",
+   "x": "Two of the vulnerabilities fixed with the latest Patch Tuesday updates have been publicly disclosed. The post Microsoft’s December Patches Fix 1,300 Flaws but Not the Exchange Zero-Day appeared first on SecurityWeek .",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/"
+  },
+  {
+   "d": "2026-12-08T18:55+00:00",
+   "r": "Global",
+   "t": "Malware / Botnet",
+   "s": "Média",
+   "h": "New macOS malware hides remote access behind virtual display",
+   "x": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/"
+  },
   {
    "d": "2026-12-08T18:46+00:00",
    "r": "Global",
@@ -392,16 +552,6 @@
    "u": "https://www.infosecurity-magazine.com/news/south-african-port-transnet-force/"
   },
   {
-   "d": "2026-12-08T08:57+00:00",
-   "r": "Global",
-   "t": "Vazamento de dados",
-   "s": "Crítica",
-   "h": "274 Million Emails Potentially Impacted by DoorDash Data Breach",
-   "x": "A threat actor has published a sample of 6.9 million records allegedly stolen from DoorDash. The post 274 Million Emails Potentially Impacted by DoorDash Data Breach appeared first on SecurityWeek .",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/274-million-emails-potentially-impacted-by-doordash-data-breach/"
-  },
-  {
    "d": "2026-12-08T08:48+00:00",
    "r": "Global",
    "t": "Geral",
@@ -472,16 +622,6 @@
    "u": "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179"
   },
   {
-   "d": "2026-12-08T01:25+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "AARP takes systems offline over AI-related security concerns",
-   "x": "AARP has taken some of its online systems offline to strengthen security safeguards amid what it describes as rapid changes in artificial intelligence, disrupting access to member accounts and services. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/"
-  },
-  {
    "d": "2026-12-07T22:53+00:00",
    "r": "América do Norte",
    "t": "Vulnerabilidade",
@@ -502,26 +642,6 @@
    "u": "https://www.theregister.com/security/2026/12/07/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/5315159"
   },
   {
-   "d": "2026-12-07T22:32+00:00",
-   "r": "Global",
-   "t": "Phishing / Golpes",
-   "s": "Média",
-   "h": "Hackers flood GitHub with fake Windows apps to spread infostealers",
-   "x": "Threat actors are flooding GitHub with hundreds of fake repositories impersonating popular Windows applications to distribute information-stealing malware in ClickFix attacks. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/"
-  },
-  {
-   "d": "2026-12-07T22:15+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
-   "x": "Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting vulnerabilities in NVIDIA GPU drivers. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/"
-  },
-  {
    "d": "2026-12-07T21:35+00:00",
    "r": "América do Norte",
    "t": "Geral",
@@ -530,16 +650,6 @@
    "x": "A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures"
-  },
-  {
-   "d": "2026-12-07T20:30+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "LG Energy Solution cyberattack disrupts global production",
-   "x": "LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a cyberattack over the weekend. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/"
   },
   {
    "d": "2026-12-07T20:03+00:00",
@@ -570,16 +680,6 @@
    "x": "Race to patch before attackers develop exploits is on",
    "f": "The Register",
    "u": "https://www.theregister.com/security/2026/12/07/max-severity-teamviewer-bug-chain-gives-attackers-rce-patch-now/5315077"
-  },
-  {
-   "d": "2026-12-07T18:25+00:00",
-   "r": "Global",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "HashiCorp GitHub breach exposes keys used to publish software",
-   "x": "Hackers compromised two HashiCorp bot accounts to run credential-stealing workflows across 12 repositories, including Vault and major Terraform providers, likely stealing release-signing credentials. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
   },
   {
    "d": "2026-12-07T18:20+00:00",
@@ -664,32 +764,12 @@
   {
    "d": "2026-12-07T15:00+00:00",
    "r": "Global",
-   "t": "Malware / Botnet",
-   "s": "Alta",
-   "h": "Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem",
-   "x": "Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and deploy remote access malware. Flare examines the cybercrime ecosystem surrounding the game's launch and how comp…",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/"
-  },
-  {
-   "d": "2026-12-07T15:00+00:00",
-   "r": "Global",
    "t": "Vulnerabilidade",
    "s": "Média",
    "h": "OpenAI and Anthropic Find Weaknesses in Internet Cryptography",
    "x": "OpenAI and Anthropic said they found flaws in widely used encryption as browsers move off P-256",
    "f": "Infosecurity Magazine",
    "u": "https://www.infosecurity-magazine.com/news/openai-anthropic-crypto-weaknesses/"
-  },
-  {
-   "d": "2026-12-07T14:51+00:00",
-   "r": "Global",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "DoorDash hack allegedly exposed 274 million email addresses",
-   "x": "Breach notification service Have I Been Pwned (HIBP) received 274 million unique email addresses allegedly obtained from the DoorDash hack disclosed last week. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/"
   },
   {
    "d": "2026-12-07T14:45+00:00",
@@ -730,16 +810,6 @@
    "x": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CV…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html"
-  },
-  {
-   "d": "2026-12-07T12:21+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "TeamViewer urges customers to patch max severity RCE chain",
-   "x": "Remote access software company TeamViewer warned customers on Monday to immediately patch a chain of vulnerabilities that can let attackers execute code remotely on unpatched systems. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/"
   },
   {
    "d": "2026-12-07T12:00+00:00",
@@ -1430,76 +1500,6 @@
    "x": "Ofcom is set to enforce rules on fraudulent online advertising from 2027",
    "f": "Infosecurity Magazine",
    "u": "https://www.infosecurity-magazine.com/news/government-ofcom-crackdown-social/"
-  },
-  {
-   "d": "2026-12-03T09:33+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-   "x": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and nam…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html"
-  },
-  {
-   "d": "2026-12-03T09:00+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Baixa",
-   "h": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
-   "x": "Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms"
-  },
-  {
-   "d": "2026-12-03T09:00+00:00",
-   "r": "Global",
-   "t": "Cripto",
-   "s": "Média",
-   "h": "NSA Calls for “Immediate” Transition to Post-Quantum Cryptography",
-   "x": "The NSA urges national security system providers to accelerate their PQC plans",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/nsa-immediate-postquantum/"
-  },
-  {
-   "d": "2026-12-03T08:56+00:00",
-   "r": "Global",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-   "x": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early …",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
-  },
-  {
-   "d": "2026-12-03T07:03+00:00",
-   "r": "América do Norte",
-   "t": "Cripto",
-   "s": "Média",
-   "h": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
-   "x": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately. Frontier AI companies have p…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html"
-  },
-  {
-   "d": "2026-12-03T06:44+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-   "x": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents. The vulnerability, tracked as C…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html"
-  },
-  {
-   "d": "2026-12-03T05:44+00:00",
-   "r": "América do Norte",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
-   "x": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K. The activity has bee…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html"
   }
  ]
 }
