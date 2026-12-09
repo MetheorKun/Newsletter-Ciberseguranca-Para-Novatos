@@ -1,6 +1,376 @@
 {
- "updated": "2026-12-09T03:59:41+00:00",
+ "updated": "2026-12-09T17:48:10+00:00",
  "items": [
+  {
+   "d": "2026-12-09T16:58+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "'Dolos' AI Attack Hides Malicious Instructions Inside Images",
+   "x": "The steganographic threat vector represents the next, obfuscated phase of prompt-injection-style attacks that can derail AI agents.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images"
+  },
+  {
+   "d": "2026-12-09T16:00+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Média",
+   "h": "Kong MCP Flaw Let Attackers Steal Secrets via AI Coding Tools",
+   "x": "Planted log entries could trick AI coding assistants into sending Kong credentials to attackers",
+   "f": "Infosecurity Magazine",
+   "u": "https://www.infosecurity-magazine.com/news/kong-mcp-flaw-ai-coding-secrets/"
+  },
+  {
+   "d": "2026-12-09T15:52+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+   "x": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under…",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/"
+  },
+  {
+   "d": "2026-12-09T15:41+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Linux Bug Enables Sandbox Escape in Claude Cowork",
+   "x": "Your AI agent can be just as useful to an attacker as it is to you, allowing them to quietly run code on your machine while you're not looking.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork"
+  },
+  {
+   "d": "2026-12-09T15:01+00:00",
+   "r": "América do Norte",
+   "t": "Phishing / Golpes",
+   "s": "Média",
+   "h": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+   "x": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations…",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/"
+  },
+  {
+   "d": "2026-12-09T14:54+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Média",
+   "h": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+   "x": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with m…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html"
+  },
+  {
+   "d": "2026-12-09T14:30+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Cobalt Strike Returns Online After AI-Driven Cyber Incident",
+   "x": "Fortra took the Cobalt Strike download server offline for several days following an AI-driven cyber incident",
+   "f": "Infosecurity Magazine",
+   "u": "https://www.infosecurity-magazine.com/news/cobalt-strike-returns-online-ai/"
+  },
+  {
+   "d": "2026-12-09T14:27+00:00",
+   "r": "Global",
+   "t": "Malware / Botnet",
+   "s": "Média",
+   "h": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+   "x": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at wa…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html"
+  },
+  {
+   "d": "2026-12-09T14:23+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light",
+   "x": "A honeypot captured an Ivanti ITSM exploit attempt a day after a CVSS 10 flaw was disclosed, but the targeted bug remains unclear. The post Hackers Target Ivanti ITSM a Day After Max-Severity Flaw Comes to Light appeared…",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/"
+  },
+  {
+   "d": "2026-12-09T14:00+00:00",
+   "r": "Global",
+   "t": "Malware / Botnet",
+   "s": "Média",
+   "h": "StormStealer Infostealer Hides Payload Inside Playable MP4 Video",
+   "x": "StormStealer pulls its final stage from a video that plays as a short black clip",
+   "f": "Infosecurity Magazine",
+   "u": "https://www.infosecurity-magazine.com/news/stormstealer-malware-mp4/"
+  },
+  {
+   "d": "2026-12-09T13:59+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "Australia Post Data Breach Impacts 5.3 Million People",
+   "x": "The hackers accessed personal, contact, and employment information, but no banking or credit card details. The post Australia Post Data Breach Impacts 5.3 Million People appeared first on SecurityWeek .",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/"
+  },
+  {
+   "d": "2026-12-09T13:39+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Média",
+   "h": "ICS Patch Tuesday: Siemens, Schneider Close Out the Year",
+   "x": "Siemens and Schneider Electric published over a dozen advisories on December’s Patch Tuesday, with some Siemens flaws still unpatched. The post ICS Patch Tuesday: Siemens, Schneider Close Out the Year appeared first on S…",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/ics-patch-tuesday-siemens-schneider-close-out-the-year/"
+  },
+  {
+   "d": "2026-12-09T13:23+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "Microsoft issues a hotpatch for a hotpatch on the same day",
+   "x": "October certificate update left some Windows Server 2025 systems without December's RCE fix",
+   "f": "The Register",
+   "u": "https://www.theregister.com/on-prem/2026/12/09/microsoft-issues-a-hotpatch-for-a-hotpatch-on-the-same-day/5315494"
+  },
+  {
+   "d": "2026-12-09T12:41+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident",
+   "x": "The incident, which Fortra describes as AI-driven, also forced it to take email security and brand protection services offline. The post Cobalt Strike Licenses Revoked After Mysterious Fortra Security Incident appeared f…",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/cobalt-strike-licenses-revoked-after-mysterious-fortra-security-incident/"
+  },
+  {
+   "d": "2026-12-09T12:40+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+   "x": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discov…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html"
+  },
+  {
+   "d": "2026-12-09T12:01+00:00",
+   "r": "Europa",
+   "t": "Geral",
+   "s": "Média",
+   "h": "UK plans new powers to keep suspected hackers on a tight leash",
+   "x": "Computer Misuse Act overhaul also promises a statutory defense for legitimate security research",
+   "f": "The Register",
+   "u": "https://www.theregister.com/security/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/5315534"
+  },
+  {
+   "d": "2026-12-09T11:56+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Média",
+   "h": "Microsoft resolves SQL Server issues caused by Windows updates",
+   "x": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/"
+  },
+  {
+   "d": "2026-12-09T11:41+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
+   "x": "Tracked as CVE-2026-142748, the security defect could allow unauthenticated attackers to execute code remotely. The post Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure appeared first on SecurityW…",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/microsoft-nemesiis-vulnerability-exploited-within-hours-of-disclosure/"
+  },
+  {
+   "d": "2026-12-09T11:30+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Alta",
+   "h": "The Top 5 Predictions for AI Penetration Testing in 2027",
+   "x": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer t…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html"
+  },
+  {
+   "d": "2026-12-09T11:30+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Chrome, Firefox Updates Patch 387 Vulnerabilities",
+   "x": "The browser updates resolve nearly 170 critical and high-severity flaws. None of them have been exploited in the wild. The post Chrome, Firefox Updates Patch 387 Vulnerabilities appeared first on SecurityWeek .",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/chrome-firefox-updates-patch-387-vulnerabilities/"
+  },
+  {
+   "d": "2026-12-09T11:26+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+   "x": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (C…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html"
+  },
+  {
+   "d": "2026-12-09T11:07+00:00",
+   "r": "América do Norte",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+   "x": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScr…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html"
+  },
+  {
+   "d": "2026-12-09T11:00+00:00",
+   "r": "Global",
+   "t": "Ransomware",
+   "s": "Alta",
+   "h": "Emperador ransomware uses new SystemKiller tool to disable security",
+   "x": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/"
+  },
+  {
+   "d": "2026-12-09T10:54+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Cyberattacks Hit Several Munich Re Group Companies",
+   "x": "The reinsurance giant took its internet-facing systems offline worldwide and is investigating whether customer data was compromised. The post Cyberattacks Hit Several Munich Re Group Companies appeared first on SecurityW…",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/cyberattacks-hit-several-munich-re-group-companies/"
+  },
+  {
+   "d": "2026-12-09T10:50+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "Ivanti warns of max-severity ITSM remote code execution flaw",
+   "x": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/"
+  },
+  {
+   "d": "2026-12-09T09:44+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Microsoft fixes boot issues caused by recent Windows updates",
+   "x": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/"
+  },
+  {
+   "d": "2026-12-09T09:35+00:00",
+   "r": "Europa",
+   "t": "Ransomware",
+   "s": "Alta",
+   "h": "UK Government Unveils National Cyber Action Plan with Urgent Call to Action",
+   "x": "The UK's National Cyber Action Plan includes ransomware payment ban and legislative reforms",
+   "f": "Infosecurity Magazine",
+   "u": "https://www.infosecurity-magazine.com/news/government-unveils-national-cyber/"
+  },
+  {
+   "d": "2026-12-09T09:11+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Média",
+   "h": "Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities",
+   "x": "Adobe, Arista, Fortra, Ivanti, Nvidia, and WatchGuard released their Patch Tuesday security advisories. The post Enterprise Patch Tuesday: Adobe, Fortra, Ivanti, Nvidia Fix Vulnerabilities appeared first on SecurityWeek …",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/enterprise-patch-tuesday-adobe-fortra-ivanti-nvidia-fix-vulnerabilities/"
+  },
+  {
+   "d": "2026-12-09T09:00+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+   "x": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applica…",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/"
+  },
+  {
+   "d": "2026-12-09T09:00+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Microsoft Ends Year with Patches for 1541 CVEs Including Four Zero Days",
+   "x": "Microsoft fixed 1541 vulnerabilities in its final Patch Tuesday of 2026, including four zero-days, taking the year's total security fixes beyond 6600",
+   "f": "Infosecurity Magazine",
+   "u": "https://www.infosecurity-magazine.com/news/microsoft-ends-year-patches-1541/"
+  },
+  {
+   "d": "2026-12-09T08:25+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+   "x": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/"
+  },
+  {
+   "d": "2026-12-09T07:04+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+   "x": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated …",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html"
+  },
+  {
+   "d": "2026-12-09T06:42+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+   "x": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET e…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
+  },
+  {
+   "d": "2026-12-09T06:22+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+   "x": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 sec…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html"
+  },
+  {
+   "d": "2026-12-09T06:22+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+   "x": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe …",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html"
+  },
+  {
+   "d": "2026-12-09T06:17+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "OpenWrt shrinks security support window, citing its small and part-time team",
+   "x": "This is not great news, given the open-source router OS is widely used by commercial vendors",
+   "f": "The Register",
+   "u": "https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472"
+  },
+  {
+   "d": "2026-12-09T04:52+00:00",
+   "r": "Global",
+   "t": "Cripto",
+   "s": "Média",
+   "h": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+   "x": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting …",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html"
+  },
   {
    "d": "2026-12-09T02:00+00:00",
    "r": "Ásia",
@@ -152,16 +522,6 @@
    "u": "https://www.securityweek.com/microsofts-december-patches-fix-1300-flaws-but-not-the-exchange-zero-day/"
   },
   {
-   "d": "2026-12-08T18:55+00:00",
-   "r": "Global",
-   "t": "Malware / Botnet",
-   "s": "Média",
-   "h": "New macOS malware hides remote access behind virtual display",
-   "x": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/"
-  },
-  {
    "d": "2026-12-08T18:46+00:00",
    "r": "Global",
    "t": "Geral",
@@ -170,16 +530,6 @@
    "x": "Here's hoping you're in a kernel update-level holiday lull right about now",
    "f": "The Register",
    "u": "https://www.theregister.com/security/2026/12/08/nine-year-old-linux-kernel-bug-could-let-attackers-snoop-hijack-network-traffic/5315371"
-  },
-  {
-   "d": "2026-12-08T18:41+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Média",
-   "h": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
-   "x": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/"
   },
   {
    "d": "2026-12-08T18:37+00:00",
@@ -212,16 +562,6 @@
    "u": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html"
   },
   {
-   "d": "2026-12-08T16:41+00:00",
-   "r": "Global",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "Nestlé investigates cyberattack claimed by two hacking groups",
-   "x": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/"
-  },
-  {
    "d": "2026-12-08T16:29+00:00",
    "r": "Global",
    "t": "Geral",
@@ -230,16 +570,6 @@
    "x": "The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure. The post Kora Security Emerges From Stealth Mode With $20 Million in Funding appeared first…",
    "f": "SecurityWeek",
    "u": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/"
-  },
-  {
-   "d": "2026-12-08T16:00+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Crítica",
-   "h": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
-   "x": "As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security. The post Cyberattack…",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/"
   },
   {
    "d": "2026-12-08T15:35+00:00",
@@ -262,26 +592,6 @@
    "u": "https://www.infosecurity-magazine.com/news/lawfulrat-mac-malware-hidden/"
   },
   {
-   "d": "2026-12-08T15:02+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "SAP Patches Critical Flaws on December 2026 Patch Day",
-   "x": "The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities. The post SAP Patches Critical Flaws on December 2026 Patch Day appeared first on SecurityWeek .",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/sap-patches-critical-flaws-on-december-2026-patch-day/"
-  },
-  {
-   "d": "2026-12-08T15:01+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-   "x": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain att…",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/"
-  },
-  {
    "d": "2026-12-08T14:30+00:00",
    "r": "Global",
    "t": "Vazamento de dados",
@@ -302,16 +612,6 @@
    "u": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html"
   },
   {
-   "d": "2026-12-08T13:29+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "HashiCorp Restricts Software Releases Following Cyberattack",
-   "x": "Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases. The post HashiCorp Restricts Software Releases Following Cyberattack appeared first on Sec…",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/"
-  },
-  {
    "d": "2026-12-08T12:50+00:00",
    "r": "Global",
    "t": "Geral",
@@ -330,16 +630,6 @@
    "x": "The attacker likely used large language models to adapt to its environment at machine speed, while retaining human control of key commands",
    "f": "Infosecurity Magazine",
    "u": "https://www.infosecurity-magazine.com/news/attacker-ai-target-companies-via/"
-  },
-  {
-   "d": "2026-12-08T12:00+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack",
-   "x": "Transnet Port Terminals said a key operating system was taken offline after the attack. The post South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack appeared first on SecurityWe…",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/"
   },
   {
    "d": "2026-12-08T12:00+00:00",
@@ -432,16 +722,6 @@
    "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06"
   },
   {
-   "d": "2026-12-08T11:53+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Cybersecurity M&A Roundup: 31 Deals Announced in November 2026",
-   "x": "CrowdStrike, Palo Alto Networks, IBM, Cogent and Cohere announced significant cybersecurity deals. The post Cybersecurity M&A Roundup: 31 Deals Announced in November 2026 appeared first on SecurityWeek .",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/cybersecurity-ma-roundup-31-deals-announced-in-november-2026/"
-  },
-  {
    "d": "2026-12-08T11:39+00:00",
    "r": "Global",
    "t": "Vulnerabilidade",
@@ -450,16 +730,6 @@
    "x": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting to…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html"
-  },
-  {
-   "d": "2026-12-08T11:35+00:00",
-   "r": "América do Norte",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
-   "x": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"
   },
   {
    "d": "2026-12-08T11:30+00:00",
@@ -482,16 +752,6 @@
    "u": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html"
   },
   {
-   "d": "2026-12-08T10:50+00:00",
-   "r": "Ásia",
-   "t": "Geral",
-   "s": "Média",
-   "h": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack",
-   "x": "LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”. The post South Korean Battery Maker LG Energy Solu…",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/"
-  },
-  {
    "d": "2026-12-08T10:49+00:00",
    "r": "Global",
    "t": "Geral",
@@ -502,26 +762,6 @@
    "u": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html"
   },
   {
-   "d": "2026-12-08T10:40+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Média",
-   "h": "Researcher Earns $75,000 for Google.com Vulnerability",
-   "x": "A server-side template injection bug allowed the researcher to execute code and potentially access internal Google services. The post Researcher Earns $75,000 for Google.com Vulnerability appeared first on SecurityWeek .",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/researcher-earns-75000-for-google-com-vulnerability/"
-  },
-  {
-   "d": "2026-12-08T10:30+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Crítica",
-   "h": "Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft",
-   "x": "Two hacking groups have claimed the theft of more than 987,000 employee and partner records from the company. The post Nestle Investigating Potential Cyberattack as Hackers Claim Data Theft appeared first on SecurityWeek…",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/nestle-investigating-potential-cyberattack-as-hackers-claim-data-theft/"
-  },
-  {
    "d": "2026-12-08T10:30+00:00",
    "r": "Global",
    "t": "Geral",
@@ -530,16 +770,6 @@
    "x": "LG Energy says it has restarted production at 10 out of 15 plants following a cyber-attack",
    "f": "Infosecurity Magazine",
    "u": "https://www.infosecurity-magazine.com/news/lg-energy-recovers-cyberattack/"
-  },
-  {
-   "d": "2026-12-08T09:57+00:00",
-   "r": "Global",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "Australia Post discloses data breach affecting 5 million customers",
-   "x": "Australia Post has disclosed a data breach after attackers stole the data of 5 million customers and 335,000 current and former employees. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"
   },
   {
    "d": "2026-12-08T09:30+00:00",
@@ -562,16 +792,6 @@
    "u": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html"
   },
   {
-   "d": "2026-12-08T08:38+00:00",
-   "r": "Global",
-   "t": "Vazamento de dados",
-   "s": "Crítica",
-   "h": "Woolworths shuts down website, online shopping after new breach",
-   "x": "Retail giant Woolworths, which operates Australia's largest supermarket chain, has shut down its website and online shopping after a new security breach. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/"
-  },
-  {
    "d": "2026-12-08T07:53+00:00",
    "r": "Global",
    "t": "Vulnerabilidade",
@@ -590,16 +810,6 @@
    "x": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know m…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html"
-  },
-  {
-   "d": "2026-12-08T07:36+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Fortra revokes all Cobalt Strike license keys after cyberattack",
-   "x": "Fortra has taken the Cobalt Strike download server offline and revoked all license keys after what it described as an \"AI-driven cybersecurity event.\" [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/"
   },
   {
    "d": "2026-12-08T06:10+00:00",
@@ -1290,216 +1500,6 @@
    "x": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks.",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account"
-  },
-  {
-   "d": "2026-12-03T20:07+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Nvidia ransomed again, crew claims execs didn’t care",
-   "x": "Proprietary chip-related software, Meta and other customer projects, and Vera Rubin platform details purportedly swiped",
-   "f": "The Register",
-   "u": "https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398"
-  },
-  {
-   "d": "2026-12-03T19:08+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Média",
-   "h": "Socket polishes RubyGems to make packages nearly flawless",
-   "x": "Not every flaw can be fixed, and not every fix is free",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/03/socket-polishes-rubygems-to-make-packages-nearly-flawless/5314385"
-  },
-  {
-   "d": "2026-12-03T18:23+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-   "x": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block. The bug, tracked as CVE-202…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html"
-  },
-  {
-   "d": "2026-12-03T17:45+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-   "x": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it.…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html"
-  },
-  {
-   "d": "2026-12-03T17:43+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-   "x": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. T…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html"
-  },
-  {
-   "d": "2026-12-03T17:24+00:00",
-   "r": "Global",
-   "t": "Malware / Botnet",
-   "s": "Média",
-   "h": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-   "x": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html"
-  },
-  {
-   "d": "2026-12-03T17:04+00:00",
-   "r": "Global",
-   "t": "Malware / Botnet",
-   "s": "Baixa",
-   "h": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-   "x": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Ligh…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html"
-  },
-  {
-   "d": "2026-12-03T17:00+00:00",
-   "r": "Europa",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Lunex Stealer Targets European Hospitality With New Script Chain",
-   "x": "ThreatDown finds Lunex Stealer swapping MSI installers for a five-stage script chain",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/lunex-stealer-hospitality-script/"
-  },
-  {
-   "d": "2026-12-03T16:33+00:00",
-   "r": "Europa",
-   "t": "Cripto",
-   "s": "Média",
-   "h": "CTO at UK cyber-agency: There IS an undisclosed issue with current cryptography, but no immediate threat",
-   "x": "Expert calms infosec's jets after a series of advisories and comments sent industry into panic mode",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346"
-  },
-  {
-   "d": "2026-12-03T16:30+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Amazon watched AI agent complete a 94-action intrusion attempt in 12.7 minutes",
-   "x": "Luckily, it was a honeypot sensor - not a real MCP server - but it shows the threat is very, very, real",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115"
-  },
-  {
-   "d": "2026-12-03T14:44+00:00",
-   "r": "Europa",
-   "t": "Ransomware",
-   "s": "Crítica",
-   "h": "UK tells public services to stop paying the ransomware racket",
-   "x": "Critical infrastructure operators also face ban, alongside mandatory attack reporting for medium-sized and large businesses",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266"
-  },
-  {
-   "d": "2026-12-03T14:13+00:00",
-   "r": "Europa",
-   "t": "Malware / Botnet",
-   "s": "Média",
-   "h": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-   "x": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality s…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html"
-  },
-  {
-   "d": "2026-12-03T14:01+00:00",
-   "r": "Global",
-   "t": "Ransomware",
-   "s": "Média",
-   "h": "Foxconn confirms cyberattack as extortion crew demands $15M",
-   "x": "Apple supplier insists it's business as usual as WhiteArmor claims to have swiped 55 GB of sensitive data",
-   "f": "The Register",
-   "u": "https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238"
-  },
-  {
-   "d": "2026-12-03T14:00+00:00",
-   "r": "Global",
-   "t": "Ransomware",
-   "s": "Crítica",
-   "h": "Ransomware Attacks Hit Record Monthly High in November",
-   "x": "Comparitech recorded 1122 claimed ransomware attacks in November, a 7.4% increase from October, with N0n emerging as the most active group",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/ransomware-attacks-record-november/"
-  },
-  {
-   "d": "2026-12-03T12:34+00:00",
-   "r": "Global",
-   "t": "Phishing / Golpes",
-   "s": "Alta",
-   "h": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-   "x": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into givin…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html"
-  },
-  {
-   "d": "2026-12-03T12:03+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "Patches Take Weeks, Here's What to Do Until Then",
-   "x": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers a…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html"
-  },
-  {
-   "d": "2026-12-03T12:00+00:00",
-   "r": "América do Norte",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "CISA Adds One Known Exploited Vulnerability to Catalog",
-   "x": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-87887 Acronis Backup Incorrect Authorization Vulnerability This type of vulne…",
-   "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog"
-  },
-  {
-   "d": "2026-12-03T11:30+00:00",
-   "r": "Europa",
-   "t": "Ransomware",
-   "s": "Alta",
-   "h": "UK Plans Ransomware Payment Ban and Mandatory Reporting For Firms",
-   "x": "Public bodies and CNI face a ransom payment ban, while medium and large firms must report attacks",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/uk-ransomware-payment-ban-1/"
-  },
-  {
-   "d": "2026-12-03T10:45+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "AI-Powered Attacker Bombards Perplexity with 48,000 Requests in Just 13 Minutes",
-   "x": "An attacker targeted Perplexity’s infrastructure using Cairn, an AI-driven offensive tool",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/attacker-bombards-perplexity-ai/"
-  },
-  {
-   "d": "2026-12-03T10:30+00:00",
-   "r": "Global",
-   "t": "Phishing / Golpes",
-   "s": "Média",
-   "h": "IT guy emailed passwords to his wife, who promptly lost them in a phishing attack",
-   "x": "The company lost millions of dollars",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/03/it-guy-emailed-passwords-to-his-wife-who-promptly-lost-them-in-a-phishing-attack/5314101"
-  },
-  {
-   "d": "2026-12-03T10:00+00:00",
-   "r": "Europa",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "UK Government Backs Ofcom Crackdown on Social Media Fraud",
-   "x": "Ofcom is set to enforce rules on fraudulent online advertising from 2027",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/government-ofcom-crackdown-social/"
   }
  ]
 }
