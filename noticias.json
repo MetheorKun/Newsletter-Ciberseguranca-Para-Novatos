@@ -1,6 +1,126 @@
 {
- "updated": "2026-12-09T17:48:10+00:00",
+ "updated": "2026-12-10T07:19:28+00:00",
  "items": [
+  {
+   "d": "2026-12-10T06:20+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+   "x": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"
+  },
+  {
+   "d": "2026-12-10T02:21+00:00",
+   "r": "América do Norte",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Australian minister likens cyberattacks to wildfires: manageable but inevitable",
+   "x": "More hacks roil nation after Woolworths closed web stores and told people to shop with DoorDash … which got attacked",
+   "f": "The Register",
+   "u": "https://www.theregister.com/security/2026/12/10/australian-minister-likens-cyberattacks-to-wildfires-manageable-but-inevitable/5315760"
+  },
+  {
+   "d": "2026-12-10T00:08+00:00",
+   "r": "Global",
+   "t": "Ransomware",
+   "s": "Alta",
+   "h": "Nvidia blames ransomware gang's leak on third-party supplier",
+   "x": "The Gentlemen came calling and the AI chipmaker didn't answer",
+   "f": "The Register",
+   "u": "https://www.theregister.com/security/2026/12/10/nvidia-blames-ransomware-gangs-leak-on-third-party-supplier/5315739"
+  },
+  {
+   "d": "2026-12-09T23:05+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "HashiCorp confirms Terraform cloud breach, suspends services",
+   "x": "IBM subsidiary HashiCorp has suspended its HCP Terraform cloud services after discovering that attackers gained unauthorized access to the environment, as the company continues to investigate a security breach disclosed …",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/"
+  },
+  {
+   "d": "2026-12-09T23:00+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "The Hidden Cost of Bias in Cybersecurity",
+   "x": "Incomplete telemetry, untested controls, and headline-driven priorities can give security teams false confidence and divert resources from the risks their organizations actually face. The post The Hidden Cost of Bias in …",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/the-hidden-cost-of-bias-in-cybersecurity/"
+  },
+  {
+   "d": "2026-12-09T22:52+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
+   "x": "CVE-2026-142748, a remote code execution flaw affecting Microsoft's Internet Information Services (IIS), could have a broad reach across the tech ecosystem.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation"
+  },
+  {
+   "d": "2026-12-09T21:14+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Fortra Confirms Cobalt Strike Disruption Was a Cyberattack",
+   "x": "The company said an unspecified incident where it revoked all Cobalt Strike licenses and took its download server offline was a cyberattack with an AI-assisted component.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack"
+  },
+  {
+   "d": "2026-12-09T20:57+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "Bare metal host Latitude.sh breach led to customer server hacks",
+   "x": "Cloud infrastructure provider Latitude.sh was hit by a cyberattack that caused service disruption to the management platform and virtual machines. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/"
+  },
+  {
+   "d": "2026-12-09T20:52+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Crítica",
+   "h": "Critical Microsoft NemesIIS bug under widespread attack just hours after disclosure",
+   "x": "Thanks, AI",
+   "f": "The Register",
+   "u": "https://www.theregister.com/security/2026/12/09/critical-microsoft-nemesiis-bug-under-widespread-attack-just-hours-after-disclosure/5315704"
+  },
+  {
+   "d": "2026-12-09T20:11+00:00",
+   "r": "Global",
+   "t": "Phishing / Golpes",
+   "s": "Média",
+   "h": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+   "x": "A ClickFix campaign targeting cryptocurrency users abuses the legitimate OpenCode app to deliver malicious instructions to AI agents through scripts installed on compromised Windows systems. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/"
+  },
+  {
+   "d": "2026-12-09T17:59+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "Hargreaves Lansdown breach exposes investor details and holdings balances",
+   "x": "Investment platform says funds are safe, but won't say how many clients were affected",
+   "f": "The Register",
+   "u": "https://www.theregister.com/security/2026/12/09/hargreaves-lansdown-breach-exposes-investor-details-and-holdings-balances/5315649"
+  },
+  {
+   "d": "2026-12-09T17:28+00:00",
+   "r": "Ásia",
+   "t": "Espionagem",
+   "s": "Alta",
+   "h": "Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign",
+   "x": "Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point …",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html"
+  },
   {
    "d": "2026-12-09T16:58+00:00",
    "r": "Global",
@@ -160,6 +280,16 @@
    "x": "Computer Misuse Act overhaul also promises a statutory defense for legitimate security research",
    "f": "The Register",
    "u": "https://www.theregister.com/security/2026/12/09/uk-plans-new-powers-to-keep-suspected-hackers-on-a-tight-leash/5315534"
+  },
+  {
+   "d": "2026-12-09T12:00+00:00",
+   "r": "América do Norte",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+   "x": "CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability CVE-2…",
+   "f": "CISA",
+   "u": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog"
   },
   {
    "d": "2026-12-09T11:56+00:00",
@@ -417,7 +547,7 @@
    "t": "Vulnerabilidade",
    "s": "Crítica",
    "h": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
-   "x": "December's release included patches for two zero-days under active exploitation and a critical .Net flaw dubbed \"NemesIIS.\"",
+   "x": "December's release included patches for two zero-days under active exploitation and a critical .NET flaw dubbed \"NemesIIS.\"",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes"
   },
@@ -482,36 +612,6 @@
    "u": "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/"
   },
   {
-   "d": "2026-12-08T19:55+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Média",
-   "h": "Microsoft releases Windows 10 KB5134642 extended security update",
-   "x": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/"
-  },
-  {
-   "d": "2026-12-08T19:34+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "Texas Workforce Commission down for days amid account hijack reports",
-   "x": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hi…",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/"
-  },
-  {
-   "d": "2026-12-08T19:03+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-   "x": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/"
-  },
-  {
    "d": "2026-12-08T18:58+00:00",
    "r": "Global",
    "t": "Vulnerabilidade",
@@ -560,16 +660,6 @@
    "x": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tri…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html"
-  },
-  {
-   "d": "2026-12-08T16:29+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Kora Security Emerges From Stealth Mode With $20 Million in Funding",
-   "x": "The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure. The post Kora Security Emerges From Stealth Mode With $20 Million in Funding appeared first…",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/"
   },
   {
    "d": "2026-12-08T15:35+00:00",
@@ -636,56 +726,6 @@
    "r": "Europa",
    "t": "Vulnerabilidade",
    "s": "Crítica",
-   "h": "Siemens Mendix OIDC Provider",
-   "x": "View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to upd…",
-   "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08"
-  },
-  {
-   "d": "2026-12-08T12:00+00:00",
-   "r": "América do Norte",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "CISA Malcolm",
-   "x": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The foll…",
-   "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02"
-  },
-  {
-   "d": "2026-12-08T12:00+00:00",
-   "r": "América do Norte",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Hitachi Energy RTU500 series CMU",
-   "x": "View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability …",
-   "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03"
-  },
-  {
-   "d": "2026-12-08T12:00+00:00",
-   "r": "Europa",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Siemens Desigo CC, Siveillance Control",
-   "x": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Ja…",
-   "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05"
-  },
-  {
-   "d": "2026-12-08T12:00+00:00",
-   "r": "Europa",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "CEFALY Connected",
-   "x": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device. The following versions of CEFALY Connected are a…",
-   "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01"
-  },
-  {
-   "d": "2026-12-08T12:00+00:00",
-   "r": "Europa",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
    "h": "Siemens Industrial Edge Management Pro/Virtual",
    "x": "View CSAF Summary Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be …",
    "f": "CISA",
@@ -696,10 +736,20 @@
    "r": "Europa",
    "t": "Vulnerabilidade",
    "s": "Crítica",
-   "h": "Schneider Electric Oracle Java SE and OpenJDK",
-   "x": "View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used so…",
+   "h": "Siemens Mendix OIDC Provider",
+   "x": "View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to upd…",
    "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04"
+   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08"
+  },
+  {
+   "d": "2026-12-08T12:00+00:00",
+   "r": "Europa",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "CEFALY Connected",
+   "x": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device. The following versions of CEFALY Connected are a…",
+   "f": "CISA",
+   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01"
   },
   {
    "d": "2026-12-08T12:00+00:00",
@@ -720,6 +770,46 @@
    "x": "View CSAF Summary Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommend…",
    "f": "CISA",
    "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06"
+  },
+  {
+   "d": "2026-12-08T12:00+00:00",
+   "r": "Europa",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Schneider Electric Oracle Java SE and OpenJDK",
+   "x": "View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used so…",
+   "f": "CISA",
+   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04"
+  },
+  {
+   "d": "2026-12-08T12:00+00:00",
+   "r": "Europa",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Siemens Desigo CC, Siveillance Control",
+   "x": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Ja…",
+   "f": "CISA",
+   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05"
+  },
+  {
+   "d": "2026-12-08T12:00+00:00",
+   "r": "América do Norte",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Hitachi Energy RTU500 series CMU",
+   "x": "View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability …",
+   "f": "CISA",
+   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03"
+  },
+  {
+   "d": "2026-12-08T12:00+00:00",
+   "r": "América do Norte",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "CISA Malcolm",
+   "x": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The foll…",
+   "f": "CISA",
+   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02"
   },
   {
    "d": "2026-12-08T11:39+00:00",
@@ -1410,96 +1500,6 @@
    "x": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednes…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html"
-  },
-  {
-   "d": "2026-12-04T07:08+00:00",
-   "r": "Global",
-   "t": "Ransomware",
-   "s": "Crítica",
-   "h": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-   "x": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html"
-  },
-  {
-   "d": "2026-12-04T07:03+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Woolworths suspends loyalty program as 14 million members’ PII compromised",
-   "x": "Due to a cyberattack that giant Australian retailer warns may put precious loyalty points at risk",
-   "f": "The Register",
-   "u": "https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540"
-  },
-  {
-   "d": "2026-12-04T04:19+00:00",
-   "r": "América do Norte",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-   "x": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension f…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html"
-  },
-  {
-   "d": "2026-12-03T22:51+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Upgrading encryption is Y2K without a deadline – but even more painful",
-   "x": "No organization can live like this, making AI regulation imperative",
-   "f": "The Register",
-   "u": "https://www.theregister.com/ai-and-ml/2026/12/03/upgrading-encryption-is-y2k-without-a-deadline-but-even-more-painful/5314456"
-  },
-  {
-   "d": "2026-12-03T22:51+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
-   "x": "Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are likely to be slow to arrive.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought"
-  },
-  {
-   "d": "2026-12-03T22:27+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Crítica",
-   "h": "Game Consoles, Smartwatches Lurk on Critical Networks",
-   "x": "A new study found tens of thousands of consumer devices on OT and healthcare networks, creating potential entry points for attackers.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks"
-  },
-  {
-   "d": "2026-12-03T21:47+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "AWS Announces New Continuum Capabilities to Boost AI Security",
-   "x": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent"
-  },
-  {
-   "d": "2026-12-03T21:23+00:00",
-   "r": "Europa",
-   "t": "Geral",
-   "s": "Baixa",
-   "h": "UK to Ban Ransom Payments & Mandate Incident Reporting",
-   "x": "Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting"
-  },
-  {
-   "d": "2026-12-03T20:50+00:00",
-   "r": "América do Norte",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "What We Missed: 1Password Breached Via GitHub Account",
-   "x": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account"
   }
  ]
 }
