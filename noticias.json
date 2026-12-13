@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-12T23:57:19+00:00",
+ "updated": "2026-12-13T12:07:23+00:00",
  "items": [
+  {
+   "d": "2026-12-13T06:14+00:00",
+   "r": "Ásia",
+   "t": "Phishing / Golpes",
+   "s": "Alta",
+   "h": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+   "x": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
+  },
   {
    "d": "2026-12-12T17:50+00:00",
    "r": "Global",
@@ -1490,16 +1500,6 @@
    "x": "Transnet declared a major incident impacting its NAVIS terminal operating system",
    "f": "Infosecurity Magazine",
    "u": "https://www.infosecurity-magazine.com/news/south-african-port-transnet-force/"
-  },
-  {
-   "d": "2026-12-08T08:48+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
-   "x": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure …",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html"
   }
  ]
 }
