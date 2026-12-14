@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-13T12:07:23+00:00",
+ "updated": "2026-12-14T03:55:19+00:00",
  "items": [
+  {
+   "d": "2026-12-14T01:08+00:00",
+   "r": "Ásia",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks",
+   "x": "PLUS: MH 370 search resumes; Chinese and Korean AI chips challenge; and more",
+   "f": "The Register",
+   "u": "https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291"
+  },
+  {
+   "d": "2026-12-13T15:26+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+   "x": "Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court order requiring it to block access to copyright-infringing websites. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/"
+  },
   {
    "d": "2026-12-13T06:14+00:00",
    "r": "Ásia",
@@ -157,7 +177,7 @@
    "t": "Geral",
    "s": "Alta",
    "h": "GitHub Tightens Security For Development Workflows, But Threats Persist",
-   "x": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
+   "x": "GitHub closes one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist"
   },
@@ -530,16 +550,6 @@
    "x": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), …",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html"
-  },
-  {
-   "d": "2026-12-10T23:15+00:00",
-   "r": "Global",
-   "t": "Ransomware",
-   "s": "Alta",
-   "h": "Exposed ransomware server reveals 238 compromised FortiGate firewalls",
-   "x": "An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware…",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"
   },
   {
    "d": "2026-12-10T21:43+00:00",
@@ -1490,16 +1500,6 @@
    "x": "LG Energy says it has restarted production at 10 out of 15 plants following a cyber-attack",
    "f": "Infosecurity Magazine",
    "u": "https://www.infosecurity-magazine.com/news/lg-energy-recovers-cyberattack/"
-  },
-  {
-   "d": "2026-12-08T09:30+00:00",
-   "r": "Global",
-   "t": "Malware / Botnet",
-   "s": "Média",
-   "h": "South African Port Giant Transnet Reboots After Malware Incident",
-   "x": "Transnet declared a major incident impacting its NAVIS terminal operating system",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/south-african-port-transnet-force/"
   }
  ]
 }
