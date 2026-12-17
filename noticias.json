@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-17T18:48:55+00:00",
+ "updated": "2026-12-17T22:38:59+00:00",
  "items": [
+  {
+   "d": "2026-12-17T22:28+00:00",
+   "r": "América do Norte",
+   "t": "Ransomware",
+   "s": "Média",
+   "h": "Inception joins the ARTEX hacking party",
+   "x": "Unit 42 spotted the extortionists using the AI framework to target orgs",
+   "f": "The Register",
+   "u": "https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534"
+  },
+  {
+   "d": "2026-12-17T22:02+00:00",
+   "r": "Global",
+   "t": "Malware / Botnet",
+   "s": "Alta",
+   "h": "Spyware maker vibe coded a zero-click exploit in WeChat",
+   "x": "'First public signal' that spyware companies are using commercial LLMs to develop attack chains",
+   "f": "The Register",
+   "u": "https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501"
+  },
+  {
+   "d": "2026-12-17T21:30+00:00",
+   "r": "Ásia",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "What We Missed: Chinese Code Found in Air Force's Platform One",
+   "x": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one"
+  },
+  {
+   "d": "2026-12-17T21:06+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements",
+   "x": "Thumb movements spill secrets while shredded Epstein documents pieced back together",
+   "f": "The Register",
+   "u": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387"
+  },
+  {
+   "d": "2026-12-17T20:32+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Imagine a social network without the surveillance",
+   "x": "Nodle deploys Mutual Contact Discovery protocol to bring contacts together in private",
+   "f": "The Register",
+   "u": "https://www.theregister.com/security/2026/12/17/nodle-uses-mutual-contact-discovery-mcd-protocol-to-create-a-social-network-without-the-surveillance/5317494"
+  },
+  {
+   "d": "2026-12-17T20:19+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "Booking.com warns of third-party breach exposing ID verification data",
+   "x": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/"
+  },
+  {
+   "d": "2026-12-17T19:48+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+   "x": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
+  },
+  {
+   "d": "2026-12-17T19:24+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "Redis suffers security breach exposing customer database backups",
+   "x": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+  },
+  {
+   "d": "2026-12-17T18:55+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+   "x": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather goo…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
+  },
   {
    "d": "2026-12-17T18:35+00:00",
    "r": "Global",
@@ -303,6 +393,16 @@
   },
   {
    "d": "2026-12-17T12:00+00:00",
+   "r": "América do Norte",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "x": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerab…",
+   "f": "CISA",
+   "u": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+  },
+  {
+   "d": "2026-12-17T12:00+00:00",
    "r": "Ásia",
    "t": "Vulnerabilidade",
    "s": "Crítica",
@@ -602,16 +702,6 @@
    "u": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/"
   },
   {
-   "d": "2026-12-16T20:42+00:00",
-   "r": "América do Norte",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-   "x": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
-  },
-  {
    "d": "2026-12-16T20:38+00:00",
    "r": "Global",
    "t": "Malware / Botnet",
@@ -630,16 +720,6 @@
    "x": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host unde…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
-  },
-  {
-   "d": "2026-12-16T19:04+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-   "x": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices…",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
   },
   {
    "d": "2026-12-16T18:49+00:00",
@@ -1173,6 +1253,16 @@
   },
   {
    "d": "2026-12-15T12:00+00:00",
+   "r": "Europa",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Siemens WIBU CodeMeter Runtime",
+   "x": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Si…",
+   "f": "CISA",
+   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17"
+  },
+  {
+   "d": "2026-12-15T12:00+00:00",
    "r": "Ásia",
    "t": "Vulnerabilidade",
    "s": "Crítica",
@@ -1183,13 +1273,13 @@
   },
   {
    "d": "2026-12-15T12:00+00:00",
-   "r": "América do Norte",
+   "r": "Europa",
    "t": "Vulnerabilidade",
    "s": "Crítica",
-   "h": "CISA Malcolm",
-   "x": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to access unauthorized information, obtain credentials, and cause a denial-of-service condition. The following versions of CISA M…",
+   "h": "Siemens Polarion",
+   "x": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polari…",
    "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01"
+   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08"
   },
   {
    "d": "2026-12-15T12:00+00:00",
@@ -1236,10 +1326,20 @@
    "r": "Europa",
    "t": "Vulnerabilidade",
    "s": "Crítica",
-   "h": "Siemens WIBU CodeMeter Runtime",
-   "x": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Si…",
+   "h": "Siemens SIMATIC S7 PLCs Web Server",
+   "x": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when t…",
    "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17"
+   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14"
+  },
+  {
+   "d": "2026-12-15T12:00+00:00",
+   "r": "Europa",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Siemens debsbom",
+   "x": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation …",
+   "f": "CISA",
+   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18"
   },
   {
    "d": "2026-12-15T12:00+00:00",
@@ -1256,10 +1356,10 @@
    "r": "Europa",
    "t": "Vulnerabilidade",
    "s": "Crítica",
-   "h": "Siemens SIMATIC S7 PLCs Web Server",
-   "x": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when t…",
+   "h": "Siemens Tecnomatix Plant Simulation",
+   "x": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious fi…",
    "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14"
+   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16"
   },
   {
    "d": "2026-12-15T12:00+00:00",
@@ -1270,6 +1370,16 @@
    "x": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP N…",
    "f": "CISA",
    "u": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01"
+  },
+  {
+   "d": "2026-12-15T12:00+00:00",
+   "r": "Europa",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Siemens Building X Access for Android/iOS",
+   "x": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized …",
+   "f": "CISA",
+   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06"
   },
   {
    "d": "2026-12-15T12:00+00:00",
@@ -1310,46 +1420,6 @@
    "x": "View CSAF Summary SCALANCE LPE9403 and LPE9423 with Firmware ≤ V5.0 contain memory corruption vulnerabilities. This could allow an unauthenticated attacker with adjacent network access to cause a denial-of-service condit…",
    "f": "CISA",
    "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10"
-  },
-  {
-   "d": "2026-12-15T12:00+00:00",
-   "r": "Europa",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Siemens debsbom",
-   "x": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation …",
-   "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18"
-  },
-  {
-   "d": "2026-12-15T12:00+00:00",
-   "r": "Europa",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Siemens Polarion",
-   "x": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polari…",
-   "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08"
-  },
-  {
-   "d": "2026-12-15T12:00+00:00",
-   "r": "Europa",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Siemens Building X Access for Android/iOS",
-   "x": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized …",
-   "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06"
-  },
-  {
-   "d": "2026-12-15T12:00+00:00",
-   "r": "Europa",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Siemens Tecnomatix Plant Simulation",
-   "x": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious fi…",
-   "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16"
   },
   {
    "d": "2026-12-15T11:15+00:00",
@@ -1430,76 +1500,6 @@
    "x": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks"
-  },
-  {
-   "d": "2026-12-14T21:15+00:00",
-   "r": "Ásia",
-   "t": "Vulnerabilidade",
-   "s": "Média",
-   "h": "Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw",
-   "x": "From break-in to webshell and SYSTEM-level execution in under 13 hours",
-   "f": "The Register",
-   "u": "https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528"
-  },
-  {
-   "d": "2026-12-14T20:49+00:00",
-   "r": "Ásia",
-   "t": "Phishing / Golpes",
-   "s": "Alta",
-   "h": "StormBamboo Uses Nepali Disaster to Phish Tibetans",
-   "x": "The China-linked group exploited the deadly Nepal-Tibet floods in spear-phishing emails, deploying a malware chain that delivers the Sliver C2 implant to Tibetan targets.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/cyberattacks-data-breaches/stormbamboo-nepali-disaster-phish-tibetans"
-  },
-  {
-   "d": "2026-12-14T20:36+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Hostile AI agents are like teenage boys – easily distracted by a video game",
-   "x": "The play's the thing, wherein we'll catch the model thinking",
-   "f": "The Register",
-   "u": "https://www.theregister.com/research/2026/12/14/hostile-ai-agents-are-like-teenage-boys-easily-distracted-by-a-video-game/5316535"
-  },
-  {
-   "d": "2026-12-14T17:10+00:00",
-   "r": "Europa",
-   "t": "Operação policial",
-   "s": "Média",
-   "h": "Cops seize $3M in ransoms, disrupt 300+ servers and domains in Akira crackdown dubbed 'Operation Dystopia'",
-   "x": "Law enforcement across the globe involved in years-long effort - with Russia notably absent, of course",
-   "f": "The Register",
-   "u": "https://www.theregister.com/cyber-crime/2026/12/14/cops-seize-3m-in-ransoms-disrupt-300-servers-and-domains-in-akira-crackdown-dubbed-operation-dystopia/5316494"
-  },
-  {
-   "d": "2026-12-14T17:01+00:00",
-   "r": "América do Norte",
-   "t": "Vulnerabilidade",
-   "s": "Média",
-   "h": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-   "x": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks …",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
-  },
-  {
-   "d": "2026-12-14T16:52+00:00",
-   "r": "Europa",
-   "t": "Ransomware",
-   "s": "Alta",
-   "h": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-   "x": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of million…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html"
-  },
-  {
-   "d": "2026-12-14T16:34+00:00",
-   "r": "América do Norte",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "'Without them, Predator was useless': Researchers finger US vendor as spyware strain's 0-day source",
-   "x": "Predator spyware has been central to egregious digital privacy violations worldwide",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/14/without-them-predator-was-useless-researchers-finger-us-vendor-as-spyware-strains-0-day-source/5316424"
   }
  ]
 }
