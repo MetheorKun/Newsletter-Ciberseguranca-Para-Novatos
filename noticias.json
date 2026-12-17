@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-17T00:28:09+00:00",
+ "updated": "2026-12-17T06:25:06+00:00",
  "items": [
+  {
+   "d": "2026-12-17T06:00+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "UAE, Saudi Institutions Targeted by Hackers for Hire",
+   "x": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire"
+  },
+  {
+   "d": "2026-12-17T05:31+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Irregular Bags $200 Million at $1.5 Billion Valuation",
+   "x": "The company will invest in more talent across its research and engineering teams, and in compute and training infrastructure. The post Irregular Bags $200 Million at $1.5 Billion Valuation appeared first on SecurityWeek …",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/irregular-bags-200-million-at-1-5-billion-valuation/"
+  },
+  {
+   "d": "2026-12-17T05:16+00:00",
+   "r": "América do Norte",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
+   "x": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the G…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
+  },
+  {
+   "d": "2026-12-17T03:56+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Redis recovering after attackers creamed creds, boosted backups",
+   "x": "Database outfit confident this didn’t escalate to a supply chain attack",
+   "f": "The Register",
+   "u": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186"
+  },
+  {
+   "d": "2026-12-17T01:34+00:00",
+   "r": "América do Norte",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "US Justice Department confirms cyberattack amid AI hacking wave",
+   "x": "The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency communications system in an AI-powered cyberattack exploiting the critical NemesIIS vulnerability. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/"
+  },
   {
    "d": "2026-12-16T22:32+00:00",
    "r": "Global",
@@ -622,16 +672,6 @@
    "u": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365"
   },
   {
-   "d": "2026-12-15T20:53+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
-   "x": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/"
-  },
-  {
    "d": "2026-12-15T19:44+00:00",
    "r": "Global",
    "t": "Vulnerabilidade",
@@ -670,16 +710,6 @@
    "x": "Email client maker patches supply chain compromise but can't rule out data theft",
    "f": "The Register",
    "u": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702"
-  },
-  {
-   "d": "2026-12-15T17:26+00:00",
-   "r": "Global",
-   "t": "Phishing / Golpes",
-   "s": "Média",
-   "h": "Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round",
-   "x": "Doppel’s platform protects companies and individuals from AI impersonation, deception, phishing, and fraud. The post Doppel Hits $1.25 Billion Valuation With $150 Million Series D Round appeared first on SecurityWeek .",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/doppel-hits-1-25-billion-valuation-with-150-million-series-d-round/"
   },
   {
    "d": "2026-12-15T16:22+00:00",
@@ -1470,36 +1500,6 @@
    "x": "GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist"
-  },
-  {
-   "d": "2026-12-11T17:56+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "GitLab caught prompt-injecting its users with instructions to use its tools, follow rules",
-   "x": "Repo slinger softens prompt language but leaves admins without an opt-out",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189"
-  },
-  {
-   "d": "2026-12-11T16:41+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-   "x": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) f…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html"
-  },
-  {
-   "d": "2026-12-11T15:48+00:00",
-   "r": "América do Norte",
-   "t": "Geral",
-   "s": "Média",
-   "h": "ShinyHunters FBI data raid affected 100,000+ people, congressman reveals",
-   "x": "Jamie Raskin tears into director Kash Patel for litany of failures related to cybersecurity and broader conduct",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143"
   }
  ]
 }
