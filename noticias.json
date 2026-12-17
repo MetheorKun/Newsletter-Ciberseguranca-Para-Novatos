@@ -1,6 +1,236 @@
 {
- "updated": "2026-12-17T06:25:06+00:00",
+ "updated": "2026-12-17T13:36:57+00:00",
  "items": [
+  {
+   "d": "2026-12-17T13:24+00:00",
+   "r": "Europa",
+   "t": "Vazamento de dados",
+   "s": "Crítica",
+   "h": "TikTok fined $2 bilion in Europe over addictive design",
+   "x": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/"
+  },
+  {
+   "d": "2026-12-17T13:00+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Crítica",
+   "h": "ARTEX-Like Frameworks Account for Third of Critical Incidents",
+   "x": "ReliaQuest says one in three of the critical incidents it investigated in the past three months was linked to ARTEX",
+   "f": "Infosecurity Magazine",
+   "u": "https://www.infosecurity-magazine.com/news/artexlike-frameworks-third/"
+  },
+  {
+   "d": "2026-12-17T12:57+00:00",
+   "r": "Global",
+   "t": "Malware / Botnet",
+   "s": "Média",
+   "h": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+   "x": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, dis…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html"
+  },
+  {
+   "d": "2026-12-17T12:40+00:00",
+   "r": "América do Norte",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+   "x": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendousl…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html"
+  },
+  {
+   "d": "2026-12-17T12:34+00:00",
+   "r": "América do Norte",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
+   "x": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first o…",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/"
+  },
+  {
+   "d": "2026-12-17T12:30+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations",
+   "x": "Google said the new frontier AI model has already helped find over 100 zero-day vulnerabilities in critical internet systems",
+   "f": "Infosecurity Magazine",
+   "u": "https://www.infosecurity-magazine.com/news/google-gemini-titanium-ai-model/"
+  },
+  {
+   "d": "2026-12-17T12:27+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "MySQL database dump left online for anyone to download",
+   "x": "Don't put your .sql backups in the public web root",
+   "f": "The Register",
+   "u": "https://www.theregister.com/security/2026/12/17/mysql-database-dump-left-online-for-anyone-to-download/5317143"
+  },
+  {
+   "d": "2026-12-17T12:21+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Microsoft: Users may need to reinstall Windows to fix update failures",
+   "x": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/"
+  },
+  {
+   "d": "2026-12-17T11:53+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability",
+   "x": "Tracked as CVE-2026-145705, the HTTP.sys driver flaw allows remote, unauthenticated attackers to view memory from a privileged process. The post Microsoft Flags In-the-Wild Exploitation of IIS2Bleed Vulnerability appeare…",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/microsoft-flags-in-the-wild-exploitation-of-iis2bleed-vulnerability/"
+  },
+  {
+   "d": "2026-12-17T11:43+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "Hackers net Liverpool FC fans' personal data in Yotpo break-in",
+   "x": "Wimbledon also hit as e-commerce outfit urges customers to rotate API keys",
+   "f": "The Register",
+   "u": "https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253"
+  },
+  {
+   "d": "2026-12-17T11:30+00:00",
+   "r": "América do Norte",
+   "t": "Geral",
+   "s": "Crítica",
+   "h": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+   "x": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlem…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html"
+  },
+  {
+   "d": "2026-12-17T11:20+00:00",
+   "r": "Global",
+   "t": "Ransomware",
+   "s": "Alta",
+   "h": "N0n Group Makes Up Quarter of Ransomware Attacks in November",
+   "x": "NCC Group highlighted N0n’s extensive investment in AI tooling to help it emerge as the most active ransomware group in November",
+   "f": "Infosecurity Magazine",
+   "u": "https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/"
+  },
+  {
+   "d": "2026-12-17T11:19+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+   "x": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"
+  },
+  {
+   "d": "2026-12-17T10:54+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "Abbott Data Breach Reportedly Impacts 14.5 Million People",
+   "x": "Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences. The post Abbott Data Breach Reportedly Impacts 14.5 Million People appeared first on SecurityWe…",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/"
+  },
+  {
+   "d": "2026-12-17T10:37+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "Code Execution Flaw in Cisco Firewalls Exploited in Attacks",
+   "x": "CVE-2026-131524 allows remote attackers to execute code with root privileges on ASA and FTD firewall appliances. The post Code Execution Flaw in Cisco Firewalls Exploited in Attacks appeared first on SecurityWeek .",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/code-execution-flaw-in-cisco-firewalls-exploited-in-attacks/"
+  },
+  {
+   "d": "2026-12-17T10:00+00:00",
+   "r": "Global",
+   "t": "Phishing / Golpes",
+   "s": "Alta",
+   "h": "New GhostBroker Android malware uses 133 exploits to root devices",
+   "x": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/"
+  },
+  {
+   "d": "2026-12-17T09:30+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "Kids' card details caught up in HyperJar payment processor breach",
+   "x": "Prepaid provider won't name affected partner or say how many customers were exposed",
+   "f": "The Register",
+   "u": "https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049"
+  },
+  {
+   "d": "2026-12-17T08:47+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
+   "x": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
+  },
+  {
+   "d": "2026-12-17T08:36+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
+   "x": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filt…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
+  },
+  {
+   "d": "2026-12-17T08:30+00:00",
+   "r": "Global",
+   "t": "Phishing / Golpes",
+   "s": "Alta",
+   "h": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+   "x": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html"
+  },
+  {
+   "d": "2026-12-17T08:23+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "ICO Fines NHS Dumfries & Galloway After 4.7TB Data Theft",
+   "x": "The ICO has fined NHS Dumfries & Galloway following the theft of personal data on nearly half a million people",
+   "f": "Infosecurity Magazine",
+   "u": "https://www.infosecurity-magazine.com/news/ico-fines-nhs-dumfries-galloway/"
+  },
+  {
+   "d": "2026-12-17T08:01+00:00",
+   "r": "América do Norte",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
+   "x": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases ar…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
+  },
+  {
+   "d": "2026-12-17T07:14+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
+   "x": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site cont…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
+  },
   {
    "d": "2026-12-17T06:00+00:00",
    "r": "Global",
@@ -392,36 +622,6 @@
    "u": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
   },
   {
-   "d": "2026-12-16T11:18+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
-   "x": "CVE-2026-120017 is a missing authentication bug that could allow unauthenticated attackers to fully compromise vulnerable systems. The post Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks appeared first on …",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/max-severity-sap-netweaver-vulnerability-exploited-in-attacks/"
-  },
-  {
-   "d": "2026-12-16T11:08+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems",
-   "x": "The cyberattacks across the country hit several states’ unemployment insurance portals. The post Governors of Missouri and Virginia Announce Actions Over Cyberattacks on Unemployment Systems appeared first on SecurityWee…",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/governors-of-missouri-and-virginia-announce-actions-over-cyberattacks-on-unemployment-systems/"
-  },
-  {
-   "d": "2026-12-16T10:54+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Microsoft fixes Windows Hello issues caused by December updates",
-   "x": "Microsoft has resolved a known issue that caused Windows Hello sign-in problems after installing the December 2026 Windows security updates. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/"
-  },
-  {
    "d": "2026-12-16T10:24+00:00",
    "r": "Global",
    "t": "Vulnerabilidade",
@@ -462,26 +662,6 @@
    "u": "https://www.theregister.com/cyber-crime/2026/12/16/airbuss-all-hands-bug-alarms-go-off-65-times-as-ai-flaw-finding-goes-into-overdrive/5316379"
   },
   {
-   "d": "2026-12-16T09:34+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Crítica",
-   "h": "Allstate blames service disruptions on AI-driven cyberattacks",
-   "x": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/"
-  },
-  {
-   "d": "2026-12-16T09:30+00:00",
-   "r": "América do Norte",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day",
-   "x": "The critical vulnerability allows remote, unauthenticated attackers to execute arbitrary commands. The post CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day appeared first on SecurityWeek .",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/cisa-urges-immediate-patching-of-onlyoffice-flaw-exploited-as-zero-day/"
-  },
-  {
    "d": "2026-12-16T09:00+00:00",
    "r": "Global",
    "t": "Cripto",
@@ -500,36 +680,6 @@
    "x": "Until we adopt radical transparency, the security beatings will continue",
    "f": "The Register",
    "u": "https://www.theregister.com/security/2026/12/16/security-through-obscurity-is-over-all-software-must-now-be-open-source/5316906"
-  },
-  {
-   "d": "2026-12-16T08:29+00:00",
-   "r": "América do Norte",
-   "t": "Ransomware",
-   "s": "Alta",
-   "h": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-   "x": "Ransomware gangs are now actively exploiting a VMware Tools authentication bypass flaw, the US Cybersecurity and Infrastructure Security Agency (CISA) warned on Tuesday. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/"
-  },
-  {
-   "d": "2026-12-16T08:18+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Critical VMware vCenter Flaw Exploited in AI-Assisted Attack",
-   "x": "A threat actor cloned public PoC code and started exploiting the bug on November 29, five days after public disclosure. The post Critical VMware vCenter Flaw Exploited in AI-Assisted Attack appeared first on SecurityWeek…",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/critical-vmware-vcenter-flaw-exploited-in-ai-assisted-attack/"
-  },
-  {
-   "d": "2026-12-16T07:19+00:00",
-   "r": "América do Norte",
-   "t": "Vazamento de dados",
-   "s": "Crítica",
-   "h": "Insurance giant MetLife discloses breach of groups benefits portals",
-   "x": "MetLife, one of the world's largest financial services companies, confirmed Tuesday that it was forced to take some of its systems offline after a breach of its US group benefits portals. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/"
   },
   {
    "d": "2026-12-16T07:14+00:00",
@@ -1350,156 +1500,6 @@
    "x": "The Indian government has ordered major instant messaging apps like WhatsApp, Telegram, and Signal to allow new accounts to be created only with SIM binding starting January 1, 2027. \"Effective 1 January 2027, the app pr…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/india-orders-whatsapp-telegram-and.html"
-  },
-  {
-   "d": "2026-12-14T08:57+00:00",
-   "r": "Ásia",
-   "t": "Geral",
-   "s": "Alta",
-   "h": "Scores of US Government Sites Compromised by NemesIIS and ARTEX",
-   "x": "A Chinese threat actor has accessed 80+ US government sites exploiting NemesIIS with ARTEX",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/us-govt-sites-compromised-nemesiis/"
-  },
-  {
-   "d": "2026-12-14T07:57+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-   "x": "Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Clau…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
-  },
-  {
-   "d": "2026-12-14T07:48+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches",
-   "x": "Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html"
-  },
-  {
-   "d": "2026-12-14T06:29+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Consultant replaced flying toasters screensaver with flying password humiliation",
-   "x": "Microsoft's shabby security and a manager’s outsized ego added up to an irresistible opportunity",
-   "f": "The Register",
-   "u": "https://www.theregister.com/software/2026/12/14/consultant-replaced-flying-toasters-screensaver-with-flying-password-humiliation/5316010"
-  },
-  {
-   "d": "2026-12-14T01:08+00:00",
-   "r": "Ásia",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Australian supermarket Woolworths using ‘manual procedures’ to get food into stores after cyberattacks",
-   "x": "PLUS: MH 370 search resumes; Chinese and Korean AI chips challenge; and more",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291"
-  },
-  {
-   "d": "2026-12-13T06:14+00:00",
-   "r": "Ásia",
-   "t": "Phishing / Golpes",
-   "s": "Alta",
-   "h": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-   "x": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html"
-  },
-  {
-   "d": "2026-12-12T11:48+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Média",
-   "h": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-   "x": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger …",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html"
-  },
-  {
-   "d": "2026-12-12T10:53+00:00",
-   "r": "Global",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-   "x": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terra…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
-  },
-  {
-   "d": "2026-12-12T10:10+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Média",
-   "h": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-   "x": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server,…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html"
-  },
-  {
-   "d": "2026-12-12T09:44+00:00",
-   "r": "Europa",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-   "x": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft …",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html"
-  },
-  {
-   "d": "2026-12-11T21:14+00:00",
-   "r": "Europa",
-   "t": "Cripto",
-   "s": "Média",
-   "h": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
-   "x": "New limits on AI-assisted cryptanalysis hinder legitimate security research, signatories say in open letter",
-   "f": "The Register",
-   "u": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228"
-  },
-  {
-   "d": "2026-12-11T21:13+00:00",
-   "r": "Global",
-   "t": "Ransomware",
-   "s": "Alta",
-   "h": "International Police Take Down Chaos Ransomware, Arrest 4",
-   "x": "It's the second takedown of the group in two years. This time, authorities seized less money but managed to apprehend a handful of members.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4"
-  },
-  {
-   "d": "2026-12-11T19:31+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
-   "x": "'One of the most dangerous vulnerabilities I’ve seen in my career,' ThreatLocker CEO tells The Reg",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222"
-  },
-  {
-   "d": "2026-12-11T18:26+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "NemesIIS Exploitation Surges as Attackers Hunt for ASP.NET Keys",
-   "x": "The critical flaw impacting Microsoft Internet Information Services (IIS) has been exploited in several thousand attacks so far, and patching may not be enough to fully mitigate the threat.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys"
-  },
-  {
-   "d": "2026-12-11T18:24+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Alta",
-   "h": "GitHub Tightens Security for Development Workflows, but Threats Persist",
-   "x": "GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist"
   }
  ]
 }
