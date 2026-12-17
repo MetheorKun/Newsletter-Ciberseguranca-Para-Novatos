@@ -1,6 +1,116 @@
 {
- "updated": "2026-12-16T18:12:39+00:00",
+ "updated": "2026-12-17T00:28:09+00:00",
  "items": [
+  {
+   "d": "2026-12-16T22:32+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+   "x": "Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/"
+  },
+  {
+   "d": "2026-12-16T22:23+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Alta",
+   "h": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+   "x": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks"
+  },
+  {
+   "d": "2026-12-16T21:37+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "Hostelworld data breach exposes guest bookings, contact details",
+   "x": "Online booking platform Hostelworld is notifying customers about a data breach in which attackers exploited a vulnerability in its IT systems to access guest booking information. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/"
+  },
+  {
+   "d": "2026-12-16T20:46+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Resy dining reservation service taken offline after security incident",
+   "x": "Resy has confirmed it's investigating suspicious activity on its systems that knocked its restaurant booking service offline for more than seven hours on Wednesday. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/"
+  },
+  {
+   "d": "2026-12-16T20:42+00:00",
+   "r": "América do Norte",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
+   "x": "Hackers are exploiting a critical Fortinet FortiWeb authentication bypass vulnerability to create backdoor administrator accounts, steal device configurations, and gain access to internal applications. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/"
+  },
+  {
+   "d": "2026-12-16T20:38+00:00",
+   "r": "Global",
+   "t": "Malware / Botnet",
+   "s": "Média",
+   "h": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
+   "x": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem"
+  },
+  {
+   "d": "2026-12-16T19:26+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+   "x": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host unde…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html"
+  },
+  {
+   "d": "2026-12-16T19:04+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
+   "x": "Cisco is warning of a maximum-severity remote code execution vulnerability in its Secure Firewall ASA and FTD software that is being actively exploited and could allow hackers to take complete control of affected devices…",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
+  },
+  {
+   "d": "2026-12-16T18:49+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+   "x": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login acc…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html"
+  },
+  {
+   "d": "2026-12-16T18:26+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Critical Fortinet authentication bypass flaw under attack",
+   "x": "The vendor disclosed CVE-2026-142383 last week. Six days later, researchers spotted exploitation in the wild",
+   "f": "The Register",
+   "u": "https://www.theregister.com/security/2026/12/16/critical-fortinet-authentication-bypass-flaw-under-attack/5317115"
+  },
+  {
+   "d": "2026-12-16T18:15+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
+   "x": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/"
+  },
   {
    "d": "2026-12-16T17:00+00:00",
    "r": "Europa",
@@ -157,7 +267,7 @@
    "t": "Geral",
    "s": "Média",
    "h": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-   "x": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis…",
+   "x": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of th…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html"
   },
@@ -180,6 +290,16 @@
    "x": "Sensitive data of Trend Micro customers, including names, email addresses and passwords, has leaked following a cyber-attack",
    "f": "Infosecurity Magazine",
    "u": "https://www.infosecurity-magazine.com/news/trend-micro-hack-nemesiis/"
+  },
+  {
+   "d": "2026-12-16T12:00+00:00",
+   "r": "América do Norte",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+   "x": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022…",
+   "f": "CISA",
+   "u": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
   },
   {
    "d": "2026-12-16T11:46+00:00",
@@ -457,7 +577,7 @@
    "t": "Cripto",
    "s": "Média",
    "h": "IBM Resets PQC Timeline, Moves Trust Roots Up",
-   "x": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration roadmap to accelerate work on identity, digital signatures, and public/private keys.",
+   "x": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys.",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots"
   },
@@ -510,16 +630,6 @@
    "x": "Spanish payment processor Redsys disclosed that attackers breached part of its e-commerce payment gateway, reportedly exposing data for 500,000 payment cards. [...]",
    "f": "BleepingComputer",
    "u": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/"
-  },
-  {
-   "d": "2026-12-15T20:00+00:00",
-   "r": "Global",
-   "t": "Malware / Botnet",
-   "s": "Média",
-   "h": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
-   "x": "Hundreds of organizations have been affected by a supply-chain attack that compromised the update infrastructure for SerDia, software used to diagnose DEUTZ engines, and delivered information-stealing malware. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/"
   },
   {
    "d": "2026-12-15T19:44+00:00",
@@ -582,16 +692,6 @@
    "u": "https://thehackernews.com/2026/12/bex-supply-chain-attack-dumps.html"
   },
   {
-   "d": "2026-12-15T16:18+00:00",
-   "r": "Global",
-   "t": "Phishing / Golpes",
-   "s": "Média",
-   "h": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-   "x": "A phishing kit called Hostile Harbor has been used to automate more than 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/"
-  },
-  {
    "d": "2026-12-15T16:10+00:00",
    "r": "Global",
    "t": "Vulnerabilidade",
@@ -600,16 +700,6 @@
    "x": "Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to work out 678 Bitcoin Taproot private keys, according to a study dated late last week. Those keys held about 102.8…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html"
-  },
-  {
-   "d": "2026-12-15T16:00+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "Trend Micro discloses data breach after NemesIIS attacks",
-   "x": "Cybersecurity company Trend Micro warns it suffered a data breach after threat actors exploited the widely targeted Microsoft IIS NemesIIS vulnerability to steal customer information, including partner portal credentials…",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/"
   },
   {
    "d": "2026-12-15T16:00+00:00",
@@ -630,16 +720,6 @@
    "x": "Siri Recap and Live Rewind remain in beta as New Hampshire reviews consent and privacy concerns",
    "f": "The Register",
    "u": "https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696"
-  },
-  {
-   "d": "2026-12-15T15:01+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Cloud security: Credentials can be rotated, but trust can't",
-   "x": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organ…",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/"
   },
   {
    "d": "2026-12-15T15:00+00:00",
@@ -912,16 +992,6 @@
    "u": "https://www.infosecurity-magazine.com/news/attackers-exploit-legacy/"
   },
   {
-   "d": "2026-12-15T11:14+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Baixa",
-   "h": "Woolworths reports $180 million sales loss after cyberattacks",
-   "x": "Australian retail giant Woolworths reported $180 million in sales losses after a cyberattack forced it to shut down online shopping last week. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/"
-  },
-  {
    "d": "2026-12-15T11:00+00:00",
    "r": "Global",
    "t": "Geral",
@@ -950,16 +1020,6 @@
    "x": "The world’s top crypto experts want access to AI models to study encryption weaknesses",
    "f": "Infosecurity Magazine",
    "u": "https://www.infosecurity-magazine.com/news/top-cryptographers-call-loosening/"
-  },
-  {
-   "d": "2026-12-15T09:54+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Microsoft warns of freezes, performance issues on PCs without TPM",
-   "x": "Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/"
   },
   {
    "d": "2026-12-15T09:28+00:00",
@@ -1440,66 +1500,6 @@
    "x": "Jamie Raskin tears into director Kash Patel for litany of failures related to cybersecurity and broader conduct",
    "f": "The Register",
    "u": "https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143"
-  },
-  {
-   "d": "2026-12-11T14:01+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Crítica",
-   "h": "VIP passports exposed by Swiss cheese border security",
-   "x": "Researcher accessed millions of records from 6 countries, including docs of world leaders, tech bosses, and royals",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083"
-  },
-  {
-   "d": "2026-12-11T13:37+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
-   "x": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CV…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html"
-  },
-  {
-   "d": "2026-12-11T13:15+00:00",
-   "r": "Ásia",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "China-Linked Hackers Exploit Microsoft SharePoint Bug Two Months Before Patch",
-   "x": "Google Cloud researchers attributed a series of intrusions into North American and European organizations to a China-nexus group it tracks as Plume Castle",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/china-hackers-exploit-microsoft/"
-  },
-  {
-   "d": "2026-12-11T13:07+00:00",
-   "r": "Europa",
-   "t": "Malware / Botnet",
-   "s": "Média",
-   "h": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-   "x": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. …",
-   "f": "Krebs on Security",
-   "u": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/"
-  },
-  {
-   "d": "2026-12-11T12:40+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Inside Pentera Apps: How an AI Agent Reasons Through an Attack",
-   "x": "Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would ac…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html"
-  },
-  {
-   "d": "2026-12-11T12:00+00:00",
-   "r": "Global",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-   "x": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported.…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html"
   }
  ]
 }
