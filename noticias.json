@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-18T14:38:57+00:00",
+ "updated": "2026-12-18T19:27:54+00:00",
  "items": [
+  {
+   "d": "2026-12-18T18:38+00:00",
+   "r": "América do Norte",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+   "x": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack"
+  },
+  {
+   "d": "2026-12-18T18:06+00:00",
+   "r": "América do Norte",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
+   "x": "Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon",
+   "f": "The Register",
+   "u": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773"
+  },
+  {
+   "d": "2026-12-18T17:45+00:00",
+   "r": "Global",
+   "t": "Phishing / Golpes",
+   "s": "Alta",
+   "h": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+   "x": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is de…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
+  },
+  {
+   "d": "2026-12-18T17:44+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+   "x": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help custom…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
+  },
+  {
+   "d": "2026-12-18T15:00+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Chatbots Are Your Frontline and Your Biggest Risk",
+   "x": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing…",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/"
+  },
+  {
+   "d": "2026-12-18T15:00+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Crítica",
+   "h": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
+   "x": "If your team can't report time to ownership, you need to build that metric.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk"
+  },
+  {
+   "d": "2026-12-18T14:36+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft",
+   "x": "Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw. The post In Other News: Deloitte Breach Affects 390k, Google’s Gemini Tit…",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/"
+  },
   {
    "d": "2026-12-18T14:31+00:00",
    "r": "Global",
@@ -237,7 +307,7 @@
    "t": "Geral",
    "s": "Crítica",
    "h": "Three critical VMware vulns allow attackers to execute code on the host",
-   "x": "One’s a VM escape made possibly by a virtual SVGA device",
+   "x": "One’s a VM escape made possible by a virtual SVGA device",
    "f": "The Register",
    "u": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592"
   },
@@ -320,6 +390,16 @@
    "x": "CVE-2026-131524 allows attackers to get root and run rampant",
    "f": "The Register",
    "u": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544"
+  },
+  {
+   "d": "2026-12-17T22:55+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
+   "x": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean"
   },
   {
    "d": "2026-12-17T22:35+00:00",
@@ -632,16 +712,6 @@
    "u": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html"
   },
   {
-   "d": "2026-12-17T12:34+00:00",
-   "r": "América do Norte",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "US Justice Department Reportedly Hacked via NemesIIS Vulnerability",
-   "x": "Hackers reportedly exploited NemesIIS to breach a DOJ crisis communications system and steal backups of eight of its databases. The post US Justice Department Reportedly Hacked via NemesIIS Vulnerability appeared first o…",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/"
-  },
-  {
    "d": "2026-12-17T12:30+00:00",
    "r": "Global",
    "t": "Vulnerabilidade",
@@ -830,16 +900,6 @@
    "x": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
    "f": "BleepingComputer",
    "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"
-  },
-  {
-   "d": "2026-12-17T10:00+00:00",
-   "r": "Global",
-   "t": "Phishing / Golpes",
-   "s": "Alta",
-   "h": "New GhostBroker Android malware uses 133 exploits to root devices",
-   "x": "A new Android malware called GhostBroker, distributed through a fraudulent investment platform, is packing more than 100 exploits to root devices. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/"
   },
   {
    "d": "2026-12-17T09:30+00:00",
@@ -1440,66 +1500,6 @@
    "x": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped H…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html"
-  },
-  {
-   "d": "2026-12-15T13:45+00:00",
-   "r": "Europa",
-   "t": "Geral",
-   "s": "Média",
-   "h": "EU Sanctions Iranian Hacking Group Over Fridge Cyber-Attacks in France and Europe",
-   "x": "Elite hacking group Shahid Kaveh and three of its key operators have been sanctioned by the EU over the sabotage attacks on supermarket refrigeration systems",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/eu-sanctions-iranian-fridge/"
-  },
-  {
-   "d": "2026-12-15T12:40+00:00",
-   "r": "Global",
-   "t": "Phishing / Golpes",
-   "s": "Média",
-   "h": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-   "x": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important …",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html"
-  },
-  {
-   "d": "2026-12-15T12:35+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-   "x": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS sc…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
-  },
-  {
-   "d": "2026-12-15T12:00+00:00",
-   "r": "Europa",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Siemens WIBU CodeMeter Runtime",
-   "x": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Si…",
-   "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17"
-  },
-  {
-   "d": "2026-12-15T12:00+00:00",
-   "r": "Ásia",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Mitsubishi Electric GX Works3",
-   "x": "View CSAF Summary A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by …",
-   "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02"
-  },
-  {
-   "d": "2026-12-15T12:00+00:00",
-   "r": "Europa",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Siemens Polarion",
-   "x": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polari…",
-   "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08"
   }
  ]
 }
