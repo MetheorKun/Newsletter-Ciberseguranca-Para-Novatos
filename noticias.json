@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-18T01:55:05+00:00",
+ "updated": "2026-12-18T07:42:08+00:00",
  "items": [
+  {
+   "d": "2026-12-18T06:11+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Crítica",
+   "h": "Three critical VMware vulns allow attackers to execute code on the host",
+   "x": "One’s a VM escape made possibly by a virtual SVGA device",
+   "f": "The Register",
+   "u": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592"
+  },
+  {
+   "d": "2026-12-18T06:04+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Crítica",
+   "h": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+   "x": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in tw…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+  },
+  {
+   "d": "2026-12-18T06:00+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+   "x": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalatio…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
+  },
+  {
+   "d": "2026-12-18T05:21+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+   "x": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (C…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
+  },
+  {
+   "d": "2026-12-18T05:21+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+   "x": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-1…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
+  },
+  {
+   "d": "2026-12-18T05:18+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+   "x": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbit…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
+  },
   {
    "d": "2026-12-18T01:00+00:00",
    "r": "Global",
@@ -77,7 +137,7 @@
    "t": "Geral",
    "s": "Média",
    "h": "OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements",
-   "x": "Thumb movements spill secrets while shredded Epstein documents pieced back together",
+   "x": "Small test hints at shoulder-surfing risks while shredded Epstein documents pieced back together",
    "f": "The Register",
    "u": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387"
   },
@@ -1440,66 +1500,6 @@
    "x": "View CSAF Summary Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products.…",
    "f": "CISA",
    "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04"
-  },
-  {
-   "d": "2026-12-15T12:00+00:00",
-   "r": "Europa",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Schneider Electric Google Brotli Decoder",
-   "x": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerab…",
-   "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03"
-  },
-  {
-   "d": "2026-12-15T12:00+00:00",
-   "r": "Europa",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Siemens SCALANCE LPE9403 and LPE9423",
-   "x": "View CSAF Summary SCALANCE LPE9403 and LPE9423 with Firmware ≤ V5.0 contain memory corruption vulnerabilities. This could allow an unauthenticated attacker with adjacent network access to cause a denial-of-service condit…",
-   "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10"
-  },
-  {
-   "d": "2026-12-15T11:15+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "Attackers Ramp Up Exploit Attempts of Legacy Vulnerabilities",
-   "x": "Fastly reported that 13 of the 20 most widely probed flaws in Q3 2026 were disclosed before 2024, with exploits like Log4Shell remaining common targets",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/attackers-exploit-legacy/"
-  },
-  {
-   "d": "2026-12-15T11:00+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-   "x": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your ris…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html"
-  },
-  {
-   "d": "2026-12-15T10:30+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "G7 Issues New Advice to Boost SME Cybersecurity",
-   "x": "G7 Cybersecurity Working Group calls for coordinated action to improve the cyber resilience of SMEs",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/g7-new-advice-boost-sme/"
-  },
-  {
-   "d": "2026-12-15T10:00+00:00",
-   "r": "Global",
-   "t": "Cripto",
-   "s": "Média",
-   "h": "Top Cryptographers Call for Loosening of AI Research Restrictions",
-   "x": "The world’s top crypto experts want access to AI models to study encryption weaknesses",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/top-cryptographers-call-loosening/"
   }
  ]
 }
