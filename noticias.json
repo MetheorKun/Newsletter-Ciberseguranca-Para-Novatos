@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-18T19:27:54+00:00",
+ "updated": "2026-12-18T22:59:03+00:00",
  "items": [
+  {
+   "d": "2026-12-18T22:41+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "x": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/"
+  },
+  {
+   "d": "2026-12-18T21:36+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Crítica",
+   "h": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+   "x": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption"
+  },
+  {
+   "d": "2026-12-18T21:11+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "FreshBooks takes accounting platform offline after security threat",
+   "x": "Cloud-based accounting and invoicing platform FreshBooks took its systems offline on Thursday after detecting a security threat, leaving customers unable to access their accounts for more than 24 hours. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/"
+  },
+  {
+   "d": "2026-12-18T20:12+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Polish energy giants hit by cyberattacks disrupting gas station sales",
+   "x": "Two major Polish energy firms, Orlen and Tauron, have been hit by cyberattacks that disrupted operations and may have compromised data. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/"
+  },
+  {
+   "d": "2026-12-18T19:54+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Média",
+   "h": "Side-channel attack could leak 1Password vault data to any site",
+   "x": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"
+  },
   {
    "d": "2026-12-18T18:38+00:00",
    "r": "América do Norte",
@@ -150,6 +200,16 @@
    "x": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers dis…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
+  },
+  {
+   "d": "2026-12-18T12:00+00:00",
+   "r": "América do Norte",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+   "x": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCo…",
+   "f": "CISA",
+   "u": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
   },
   {
    "d": "2026-12-18T11:45+00:00",
@@ -622,16 +682,6 @@
    "u": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/"
   },
   {
-   "d": "2026-12-17T14:27+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
-   "x": "Attackers are now exploiting a maximum-severity SAP NetWeaver vulnerability that lets them bypass authentication and impersonate other users. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"
-  },
-  {
    "d": "2026-12-17T14:24+00:00",
    "r": "Global",
    "t": "Cripto",
@@ -670,16 +720,6 @@
    "x": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto'…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html"
-  },
-  {
-   "d": "2026-12-17T13:24+00:00",
-   "r": "Europa",
-   "t": "Vazamento de dados",
-   "s": "Crítica",
-   "h": "TikTok fined $2 bilion in Europe over addictive design",
-   "x": "The European Commission has fined TikTok a record €1.91 billion (approximately $2 billion) for breaching the EU's Digital Services Act (DSA) by failing to address how its addictive design affects users' well-being. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/"
   },
   {
    "d": "2026-12-17T13:00+00:00",
@@ -730,16 +770,6 @@
    "x": "Don't put your .sql backups in the public web root",
    "f": "The Register",
    "u": "https://www.theregister.com/security/2026/12/17/mysql-database-dump-left-online-for-anyone-to-download/5317143"
-  },
-  {
-   "d": "2026-12-17T12:21+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Microsoft: Users may need to reinstall Windows to fix update failures",
-   "x": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/"
   },
   {
    "d": "2026-12-17T12:00+00:00",
@@ -846,20 +876,20 @@
    "r": "América do Norte",
    "t": "Vulnerabilidade",
    "s": "Crítica",
-   "h": "Oxford Instruments Imaris Viewer",
-   "x": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Im…",
+   "h": "LPD-MAX LPD-503",
+   "x": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affe…",
    "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02"
+   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04"
   },
   {
    "d": "2026-12-17T12:00+00:00",
    "r": "América do Norte",
    "t": "Vulnerabilidade",
    "s": "Crítica",
-   "h": "LPD-MAX LPD-503",
-   "x": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affe…",
+   "h": "Oxford Instruments Imaris Viewer",
+   "x": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Im…",
    "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04"
+   "u": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02"
   },
   {
    "d": "2026-12-17T11:43+00:00",
@@ -890,16 +920,6 @@
    "x": "NCC Group highlighted N0n’s extensive investment in AI tooling to help it emerge as the most active ransomware group in November",
    "f": "Infosecurity Magazine",
    "u": "https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/"
-  },
-  {
-   "d": "2026-12-17T11:19+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
-   "x": "Microsoft warned customers on Wednesday that attackers are now exploiting a high-severity flaw recently patched in the Windows HTTP.sys kernel driver. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/"
   },
   {
    "d": "2026-12-17T09:30+00:00",
@@ -1480,26 +1500,6 @@
    "x": "ESET found a worm picking NemesIIS targets by country, and ThreatDown saw ransomware within a minute",
    "f": "Infosecurity Magazine",
    "u": "https://www.infosecurity-magazine.com/news/nemesiis-worm-ransomware-iis/"
-  },
-  {
-   "d": "2026-12-15T14:51+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Data-grabbing grinches target Sainsbury's Christmas food orders",
-   "x": "Customer details may have been exposed, but you'll still get your turkey, says supermarket",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/15/data-grabbing-grinches-target-sainsburys-christmas-food-orders/5316723"
-  },
-  {
-   "d": "2026-12-15T14:27+00:00",
-   "r": "Global",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses",
-   "x": "Apple has reintroduced the iCloud Private Relay IP address leak bug with the latest release of iOS. The iPhone maker, on Monday, shipped iOS 27.3 with numerous security fixes, along with an improved Siri AI, a revamped H…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html"
   }
  ]
 }
