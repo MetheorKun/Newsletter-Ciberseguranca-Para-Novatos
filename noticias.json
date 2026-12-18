@@ -1,6 +1,46 @@
 {
- "updated": "2026-12-17T22:38:59+00:00",
+ "updated": "2026-12-18T01:55:05+00:00",
  "items": [
+  {
+   "d": "2026-12-18T01:00+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Média",
+   "h": "How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'",
+   "x": "SPONSORED EXPLAINER: Closing the dual exposure window",
+   "f": "The Register",
+   "u": "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061"
+  },
+  {
+   "d": "2026-12-18T00:01+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Secure hybrid clouds and AI workloads with next-gen software firewalls",
+   "x": "SPONSORED EXPLAINER: More threats, unified protection",
+   "f": "The Register",
+   "u": "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072"
+  },
+  {
+   "d": "2026-12-17T23:32+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Média",
+   "h": "Cisco inferno: 10.0-rated firewall flaw already under attack",
+   "x": "CVE-2026-131524 allows attackers to get root and run rampant",
+   "f": "The Register",
+   "u": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544"
+  },
+  {
+   "d": "2026-12-17T22:35+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+   "x": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall"
+  },
   {
    "d": "2026-12-17T22:28+00:00",
    "r": "América do Norte",
@@ -1460,46 +1500,6 @@
    "x": "The world’s top crypto experts want access to AI models to study encryption weaknesses",
    "f": "Infosecurity Magazine",
    "u": "https://www.infosecurity-magazine.com/news/top-cryptographers-call-loosening/"
-  },
-  {
-   "d": "2026-12-15T09:28+00:00",
-   "r": "Global",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "AJ Bell admits intruder accessed customer account information",
-   "x": "Another British investment platform falls victim to a security breach in less than a week",
-   "f": "The Register",
-   "u": "https://www.theregister.com/cyber-crime/2026/12/15/aj-bell-admits-intruder-accessed-customer-account-information/5316432"
-  },
-  {
-   "d": "2026-12-15T09:27+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-   "x": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-14274…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html"
-  },
-  {
-   "d": "2026-12-15T08:46+00:00",
-   "r": "América Latina",
-   "t": "Geral",
-   "s": "Média",
-   "h": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
-   "x": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official ad…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html"
-  },
-  {
-   "d": "2026-12-14T22:32+00:00",
-   "r": "América do Norte",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
-   "x": "The campaign, powered by the Artex penetration-testing framework, is one of several that have targeted the critical Microsoft vulnerability in recent days.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks"
   }
  ]
 }
