@@ -1,6 +1,26 @@
 {
- "updated": "2026-12-19T01:57:29+00:00",
+ "updated": "2026-12-19T07:33:47+00:00",
  "items": [
+  {
+   "d": "2026-12-19T06:57+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+   "x": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help persona…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
+  },
+  {
+   "d": "2026-12-19T06:49+00:00",
+   "r": "América do Norte",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+   "x": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Ex…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+  },
   {
    "d": "2026-12-18T22:41+00:00",
    "r": "Global",
@@ -1480,26 +1500,6 @@
    "x": "Bitdefender found the Rust malware in UK and Italian intrusions, built to resist analysis",
    "f": "Infosecurity Magazine",
    "u": "https://www.infosecurity-magazine.com/news/pendlock-rust-backdoor-attacker/"
-  },
-  {
-   "d": "2026-12-15T15:46+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Apple delays Watch features that overheard more than wearers bargained for",
-   "x": "Siri Recap and Live Rewind remain in beta as New Hampshire reviews consent and privacy concerns",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/15/apple-delays-watch-features-that-overheard-more-than-wearers-bargained-for/5316696"
-  },
-  {
-   "d": "2026-12-15T15:00+00:00",
-   "r": "Global",
-   "t": "Ransomware",
-   "s": "Alta",
-   "h": "NemesIIS Attacks Escalate as Worm Hunts Vulnerable IIS Servers",
-   "x": "ESET found a worm picking NemesIIS targets by country, and ThreatDown saw ransomware within a minute",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/nemesiis-worm-ransomware-iis/"
   }
  ]
 }
