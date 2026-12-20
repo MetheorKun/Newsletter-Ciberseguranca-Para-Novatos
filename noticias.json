@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-20T05:28:30+00:00",
+ "updated": "2026-12-20T11:02:54+00:00",
  "items": [
+  {
+   "d": "2026-12-20T11:00+00:00",
+   "r": "América do Norte",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+   "x": "CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days. The post Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm appeared first on Security…",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/"
+  },
   {
    "d": "2026-12-19T15:26+00:00",
    "r": "Global",
@@ -410,16 +420,6 @@
    "x": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on…",
    "f": "SecurityWeek",
    "u": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
-  },
-  {
-   "d": "2026-12-18T09:06+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Média",
-   "h": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
-   "x": "An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance’s configuration and take over the operating system. The post SonicWall Fixes SMA 1000 Flaw After Suspected Attacks appeared fi…",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/"
   },
   {
    "d": "2026-12-18T08:56+00:00",
