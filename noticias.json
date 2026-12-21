@@ -1,6 +1,126 @@
 {
- "updated": "2026-12-21T03:47:23+00:00",
+ "updated": "2026-12-21T11:29:19+00:00",
  "items": [
+  {
+   "d": "2026-12-21T11:17+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
+   "x": "OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude. The post OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities ap…",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/"
+  },
+  {
+   "d": "2026-12-21T11:14+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
+   "x": "Theresa Lanowitz of Omdia explains how AI accelerates vulnerability exploitation, why traditional pen testing falls short and how continuous, outcome-driven security builds true cyber resilience.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience"
+  },
+  {
+   "d": "2026-12-21T11:05+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
+   "x": "Rik Turner, Chief Analyst at Omdia, examines AI's dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks"
+  },
+  {
+   "d": "2026-12-21T10:40+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "British Tax Agency Data Breach Impacts 8.5 Million",
+   "x": "HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch. The post British Tax Agency Data Breach Impacts 8.5 Million appeared first on SecurityWeek .",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/"
+  },
+  {
+   "d": "2026-12-21T10:10+00:00",
+   "r": "Ásia",
+   "t": "Geral",
+   "s": "Crítica",
+   "h": "Japanese Gaming Giant Konami Reveals Theft of Over Eight Million Records",
+   "x": "Konami says hackers stole millions of customer registration and shipping records",
+   "f": "Infosecurity Magazine",
+   "u": "https://www.infosecurity-magazine.com/news/japanese-game-konami-theft-eight/"
+  },
+  {
+   "d": "2026-12-21T09:50+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "Guitar Center Data Breach Hits Nearly 4.4 Million People",
+   "x": "Guitar Center told Oregon regulators that nearly 4.4 million people were affected by an incident that exposed payment card data. The post Guitar Center Data Breach Hits Nearly 4.4 Million People appeared first on Securit…",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/guitar-center-data-breach-hits-nearly-4-4-million-people/"
+  },
+  {
+   "d": "2026-12-21T09:15+00:00",
+   "r": "Europa",
+   "t": "Vazamento de dados",
+   "s": "Crítica",
+   "h": "ICO Warns of Record Year for Cyber-Related Data Breaches",
+   "x": "UK’s data protection regulator the ICO records 3270 cyber incidents resulting in a personal data breaches",
+   "f": "Infosecurity Magazine",
+   "u": "https://www.infosecurity-magazine.com/news/ico-record-year-cyberrelated-data/"
+  },
+  {
+   "d": "2026-12-21T09:00+00:00",
+   "r": "América do Norte",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "VulnCheck Flags Sharp Rise in Exploited Bugs, Exceeding CISA Figures",
+   "x": "VulnCheck reports a near-doubling of exploited vulnerabilities in 2026, outpacing figures from the US federal cybersecurity agency",
+   "f": "Infosecurity Magazine",
+   "u": "https://www.infosecurity-magazine.com/news/vulncheck-rise-kev-cve-2026-cisa/"
+  },
+  {
+   "d": "2026-12-21T08:37+00:00",
+   "r": "Ásia",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations",
+   "x": "Congress is rushing to clamp down on national security risks in the aftermath of Nvidia’s technology making its way to China. The post Congress Rushes to Tighten AI Export Controls in Aftermath of Nvidia Investigations a…",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations/"
+  },
+  {
+   "d": "2026-12-21T08:26+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Crítica",
+   "h": "Konami Data Breach May Affect 2.2 Million Records",
+   "x": "Hackers compromised the Konami Style online service and potentially leaked account data, including personal information. The post Konami Data Breach May Affect 2.2 Million Records appeared first on SecurityWeek .",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/konami-data-breach-may-affect-2-2-million-records/"
+  },
+  {
+   "d": "2026-12-21T07:27+00:00",
+   "r": "Ásia",
+   "t": "Cripto",
+   "s": "Média",
+   "h": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
+   "x": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting develo…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"
+  },
+  {
+   "d": "2026-12-21T03:53+00:00",
+   "r": "América do Norte",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Critical Keycloak flaw reportedly exploited to hijack accounts",
+   "x": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or …",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
+  },
   {
    "d": "2026-12-20T15:26+00:00",
    "r": "Europa",
@@ -272,26 +392,6 @@
    "u": "https://www.infosecurity-magazine.com/news/critical-cisco-vulnerability/"
   },
   {
-   "d": "2026-12-18T12:53+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Microsoft Security Scan Triggered Major Azure Outage",
-   "x": "An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions. The post Microsoft Security Scan Triggered Major Azure Outage appeared first on SecurityWeek .",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/"
-  },
-  {
-   "d": "2026-12-18T12:20+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Baixa",
-   "h": "Palo Alto Networks Confirms Clutch Security Deal Following Reported $500M Talks",
-   "x": "Clutch Security’s AI agent discovery and identity protection capabilities will be integrated into Palo Alto Networks’ Prisma AIRS and Idira platforms. The post Palo Alto Networks Confirms Clutch Security Deal Following R…",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/palo-alto-networks-confirms-clutch-security-deal-following-reported-500m-talks/"
-  },
-  {
    "d": "2026-12-18T12:05+00:00",
    "r": "Ásia",
    "t": "Malware / Botnet",
@@ -330,16 +430,6 @@
    "x": "South Cambridgeshire restores services while Cambridge and Huntingdonshire work through remaining outages",
    "f": "The Register",
    "u": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639"
-  },
-  {
-   "d": "2026-12-18T11:41+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Critical Ping Identity Vulnerability Exploited in Attacks",
-   "x": "An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access. The post Critical Ping Identity Vulnerability Exploited in Attacks appeared firs…",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/"
   },
   {
    "d": "2026-12-18T11:37+00:00",
@@ -382,16 +472,6 @@
    "u": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html"
   },
   {
-   "d": "2026-12-18T11:04+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
-   "x": "CVE-2026-154269 lets unauthenticated attackers read restricted data through Drupal’s JSON:API module and is being exploited. The post Second Anthropic-Found Drupal Flaw Comes Under Attack appeared first on SecurityWeek .",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/"
-  },
-  {
    "d": "2026-12-18T10:20+00:00",
    "r": "Global",
    "t": "Vazamento de dados",
@@ -430,16 +510,6 @@
    "x": "SonicWall warned customers that attackers are targeting a critical SMA1000 authentication bypass vulnerability patched on Thursday. [...]",
    "f": "BleepingComputer",
    "u": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/"
-  },
-  {
-   "d": "2026-12-18T09:12+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "Barracuda Warns of Third Exploited ESG Vulnerability Since November",
-   "x": "Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files. The post Barracuda Warns of Third Exploited ESG Vulnerability Since November appeared first on…",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/"
   },
   {
    "d": "2026-12-18T08:56+00:00",
@@ -670,16 +740,6 @@
    "x": "Oracle24Shell allows code execution without credentials as NHS England warns exploitation is likely",
    "f": "The Register",
    "u": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373"
-  },
-  {
-   "d": "2026-12-17T17:32+00:00",
-   "r": "Europa",
-   "t": "Malware / Botnet",
-   "s": "Alta",
-   "h": "Germany sends Android device alerts to Keenadu malware victims",
-   "x": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/"
   },
   {
    "d": "2026-12-17T15:34+00:00",
@@ -1440,66 +1500,6 @@
    "x": "Attackers used an Artex-like offensive framework to revise and redistribute credential-stealing malware seven times in less than two hours, affecting hundreds of organizations.",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain"
-  },
-  {
-   "d": "2026-12-15T21:58+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Baixa",
-   "h": "Researcher forfeits bug bounty, publishes iOS sandbox escape zero day",
-   "x": "Bug hunter claims Apple has been sitting on their report since summer, so they're going public before someone beats them to it",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/15/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/5316850"
-  },
-  {
-   "d": "2026-12-15T21:06+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Média",
-   "h": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
-   "x": "Attackers chained four legitimate Microsoft 365 features together to send tens of millions of emails impersonating GitHub, Cisco, Hilton, and dozens more.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365"
-  },
-  {
-   "d": "2026-12-15T19:44+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Média",
-   "h": "NemesIIS worm comes alive, hunts and infects unpatched Microsoft IIS servers",
-   "x": "Crims put victim discovery on autopilot",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/15/nemesiis-worm-comes-alive-hunts-and-infects-unpatched-microsoft-iis-servers/5316807"
-  },
-  {
-   "d": "2026-12-15T17:59+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "MacBook jiggles caught on sensors let researchers log keystrokes",
-   "x": "Wanna snoop on someone's typing? IMU data accessible without a permission prompt could help",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/15/macbook-jiggles-caught-on-sensors-let-researchers-log-keystrokes/5316780"
-  },
-  {
-   "d": "2026-12-15T17:46+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Self-Spreading NemesIIS Worm Targeting Vulnerable Servers",
-   "x": "AutoHunt NemesIIS could speed up attacks on the critical Microsoft .NET flaw that is already under widespread exploitation.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/vulnerabilities-threats/self-spreading-nemesiis-worm-vulnerable-servers"
-  },
-  {
-   "d": "2026-12-15T17:33+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Média",
-   "h": "Mailbird tells Windows users to reinstall OS after malware found in official downloads",
-   "x": "Email client maker patches supply chain compromise but can't rule out data theft",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/15/mailbird-tells-windows-users-to-reinstall-os-after-malware-found-in-official-downloads/5316702"
   }
  ]
 }
