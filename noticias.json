@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-22T17:03:14+00:00",
+ "updated": "2026-12-22T22:16:21+00:00",
  "items": [
+  {
+   "d": "2026-12-22T21:25+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Crítica",
+   "h": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+   "x": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
+  },
+  {
+   "d": "2026-12-22T19:22+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+   "x": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages"
+  },
+  {
+   "d": "2026-12-22T18:50+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "German police investigate teen behind AI-built Prime Market drug platform",
+   "x": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/"
+  },
+  {
+   "d": "2026-12-22T17:42+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+   "x": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account pass…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+  },
+  {
+   "d": "2026-12-22T17:31+00:00",
+   "r": "Global",
+   "t": "Phishing / Golpes",
+   "s": "Baixa",
+   "h": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+   "x": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor au…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
+  },
   {
    "d": "2026-12-22T16:33+00:00",
    "r": "Global",
@@ -150,6 +200,16 @@
    "x": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its M…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html"
+  },
+  {
+   "d": "2026-12-22T12:00+00:00",
+   "r": "América do Norte",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+   "x": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-1454…",
+   "f": "CISA",
+   "u": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
   },
   {
    "d": "2026-12-22T11:52+00:00",
@@ -316,8 +376,8 @@
    "r": "Global",
    "t": "Geral",
    "s": "Média",
-   "h": "AI Auditors Are Training Up to Find Proof of Governance In Action",
-   "x": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
+   "h": "AI Auditors Are Training Up to Find Proof of Governance in Action",
+   "x": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement"
   },
@@ -552,16 +612,6 @@
    "u": "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
   },
   {
-   "d": "2026-12-21T11:38+00:00",
-   "r": "Europa",
-   "t": "Vazamento de dados",
-   "s": "Crítica",
-   "h": "European railway operator Eurostar discloses data breach",
-   "x": "Eurostar, the operator of the largest high-speed rail network in Western Europe, disclosed a data breach after hackers stole the information of an undisclosed number of customers. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
-  },
-  {
    "d": "2026-12-21T11:30+00:00",
    "r": "Global",
    "t": "Phishing / Golpes",
@@ -650,16 +700,6 @@
    "x": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting develo…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"
-  },
-  {
-   "d": "2026-12-21T03:53+00:00",
-   "r": "América do Norte",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-   "x": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or …",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
   },
   {
    "d": "2026-12-19T10:39+00:00",
@@ -1323,16 +1363,6 @@
   },
   {
    "d": "2026-12-17T12:00+00:00",
-   "r": "Ásia",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Netis Systems MW5360",
-   "x": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following…",
-   "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06"
-  },
-  {
-   "d": "2026-12-17T12:00+00:00",
    "r": "América do Norte",
    "t": "Vulnerabilidade",
    "s": "Crítica",
@@ -1350,6 +1380,16 @@
    "x": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Im…",
    "f": "CISA",
    "u": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02"
+  },
+  {
+   "d": "2026-12-17T12:00+00:00",
+   "r": "Ásia",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Netis Systems MW5360",
+   "x": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following…",
+   "f": "CISA",
+   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06"
   },
   {
    "d": "2026-12-17T11:43+00:00",
@@ -1460,46 +1500,6 @@
    "x": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire"
-  },
-  {
-   "d": "2026-12-17T05:16+00:00",
-   "r": "América do Norte",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-   "x": "A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the G…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html"
-  },
-  {
-   "d": "2026-12-17T03:56+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Redis recovering after attackers creamed creds, boosted backups",
-   "x": "Database outfit confident this didn’t escalate to a supply chain attack",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/17/redis-recovering-after-attackers-creamed-creds-boosted-backups/5317186"
-  },
-  {
-   "d": "2026-12-16T22:23+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Alta",
-   "h": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
-   "x": "Allstate, MetLife, and other insurers are valuable targets for AI-enabled attackers looking to steal vast amounts of sensitive data and exploit complex business interconnections.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks"
-  },
-  {
-   "d": "2026-12-16T20:38+00:00",
-   "r": "Global",
-   "t": "Malware / Botnet",
-   "s": "Média",
-   "h": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
-   "x": "An Iran-aligned group called Rusty Boots deployed a novel destructive malware, but a botched deployment suggests limited sophistication.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem"
   }
  ]
 }
