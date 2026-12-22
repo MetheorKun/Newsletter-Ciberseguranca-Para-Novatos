@@ -1,6 +1,66 @@
 {
- "updated": "2026-12-21T20:24:02+00:00",
+ "updated": "2026-12-22T02:17:20+00:00",
  "items": [
+  {
+   "d": "2026-12-22T00:02+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter",
+   "x": "All of those 'we don't hurt people' claims seem a little suspect",
+   "f": "The Register",
+   "u": "https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089"
+  },
+  {
+   "d": "2026-12-21T23:05+00:00",
+   "r": "Europa",
+   "t": "Ransomware",
+   "s": "Média",
+   "h": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+   "x": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader o…",
+   "f": "Krebs on Security",
+   "u": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/"
+  },
+  {
+   "d": "2026-12-21T23:00+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "Yazio data breach exposes personal data of 26.5 million users",
+   "x": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
+  },
+  {
+   "d": "2026-12-21T21:48+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "1Password Breach Illustrates the Dangers of Fake Interviews",
+   "x": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews"
+  },
+  {
+   "d": "2026-12-21T21:18+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Alta",
+   "h": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
+   "x": "The model is the problem and the solution",
+   "f": "The Register",
+   "u": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047"
+  },
+  {
+   "d": "2026-12-21T21:02+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+   "x": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/"
+  },
   {
    "d": "2026-12-21T19:31+00:00",
    "r": "Global",
@@ -512,16 +572,6 @@
    "u": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans"
   },
   {
-   "d": "2026-12-18T19:54+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Média",
-   "h": "Side-channel attack could leak 1Password vault data to any site",
-   "x": "A vulnerability in the 1Password browser extension, in its default configuration, could leak email addresses, users' names, and credit card data to any website users visit with their password vault is unlocked. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/"
-  },
-  {
    "d": "2026-12-18T18:38+00:00",
    "r": "América do Norte",
    "t": "Vulnerabilidade",
@@ -560,16 +610,6 @@
    "x": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help custom…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
-  },
-  {
-   "d": "2026-12-18T15:00+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Chatbots Are Your Frontline and Your Biggest Risk",
-   "x": "AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users. Anaconda explains why organizations need automated security testing…",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/"
   },
   {
    "d": "2026-12-18T15:00+00:00",
@@ -1460,46 +1500,6 @@
    "x": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and …",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/rebuild-planet.html"
-  },
-  {
-   "d": "2026-12-16T11:45+00:00",
-   "r": "Global",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "Cybercrooks go shopping for customer data at The Range, Homebase, and Wilko",
-   "x": "Retail group urges password changes as breach exposes personal, order, and limited card details",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/16/cybercrooks-go-shopping-for-customer-data-at-the-range-homebase-and-wilko/5316969"
-  },
-  {
-   "d": "2026-12-16T11:24+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
-   "x": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerabil…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html"
-  },
-  {
-   "d": "2026-12-16T10:24+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-   "x": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS scor…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
-  },
-  {
-   "d": "2026-12-16T10:14+00:00",
-   "r": "Europa",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Downing Street's 'first' Russian cyberattack claim needs some explaining",
-   "x": "UK has previously attributed energy sector intrusions to the same FSB unit, leaving questions over what makes this case different",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656"
   }
  ]
 }
