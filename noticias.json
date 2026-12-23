@@ -1,6 +1,206 @@
 {
- "updated": "2026-12-23T09:30:41+00:00",
+ "updated": "2026-12-23T16:59:24+00:00",
  "items": [
+  {
+   "d": "2027-02-09T16:00+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
+   "x": "",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats"
+  },
+  {
+   "d": "2026-12-23T16:50+00:00",
+   "r": "Ásia",
+   "t": "Malware / Botnet",
+   "s": "Média",
+   "h": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+   "x": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html"
+  },
+  {
+   "d": "2026-12-23T16:09+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+   "x": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the …",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
+  },
+  {
+   "d": "2026-12-23T15:43+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
+   "x": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an …",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
+  },
+  {
+   "d": "2026-12-23T15:29+00:00",
+   "r": "Europa",
+   "t": "Malware / Botnet",
+   "s": "Média",
+   "h": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
+   "x": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download we…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
+  },
+  {
+   "d": "2026-12-23T15:00+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
+   "x": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/"
+  },
+  {
+   "d": "2026-12-23T15:00+00:00",
+   "r": "Global",
+   "t": "Malware / Botnet",
+   "s": "Média",
+   "h": "MOTT Botnet Targets Exposed Android Devices in 83 Countries",
+   "x": "An open attacker server revealed a botnet targeting Android phones and TV boxes left exposed",
+   "f": "Infosecurity Magazine",
+   "u": "https://www.infosecurity-magazine.com/news/mott-botnet-android-phones-tv-boxes/"
+  },
+  {
+   "d": "2026-12-23T14:00+00:00",
+   "r": "América do Norte",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix",
+   "x": "Agencies must fix the critical flaw by December 25 and check whether attackers got in first",
+   "f": "Infosecurity Magazine",
+   "u": "https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow/"
+  },
+  {
+   "d": "2026-12-23T13:54+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "Game marketplace itch.io discloses data breach affecting early users",
+   "x": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
+  },
+  {
+   "d": "2026-12-23T13:49+00:00",
+   "r": "Europa",
+   "t": "Geral",
+   "s": "Média",
+   "h": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
+   "x": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared …",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/"
+  },
+  {
+   "d": "2026-12-23T12:56+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Média",
+   "h": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+   "x": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed …",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html"
+  },
+  {
+   "d": "2026-12-23T12:16+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Média",
+   "h": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+   "x": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user t…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html"
+  },
+  {
+   "d": "2026-12-23T12:09+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+   "x": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the …",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
+  },
+  {
+   "d": "2026-12-23T11:49+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Crítica",
+   "h": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
+   "x": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek .",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/"
+  },
+  {
+   "d": "2026-12-23T11:43+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Why Helpdesk Verification Has to Work Both Ways",
+   "x": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html"
+  },
+  {
+   "d": "2026-12-23T11:41+00:00",
+   "r": "América Latina",
+   "t": "Cripto",
+   "s": "Crítica",
+   "h": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+   "x": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html"
+  },
+  {
+   "d": "2026-12-23T10:40+00:00",
+   "r": "América do Norte",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "Financial services giant Voya discloses data breach affecting advisors",
+   "x": "American financial services company Voya Financial disclosed a data breach after attackers breached its online portals and stole the personal information of thousands of financial advisors. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
+  },
+  {
+   "d": "2026-12-23T10:00+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+   "x": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the d…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html"
+  },
+  {
+   "d": "2026-12-23T10:00+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Ivanti Takes ITSM Service Offline After ARTEX Attack",
+   "x": "Ivanti has been forced to pull its IT service management offering after a AI-assisted cyber-attack",
+   "f": "Infosecurity Magazine",
+   "u": "https://www.infosecurity-magazine.com/news/ivanti-takes-itsm-service-offline/"
+  },
+  {
+   "d": "2026-12-23T09:34+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "ServiceNow warns of AI Platform zero-day exploited in attacks",
+   "x": "ServiceNow warned customers to patch a critical-severity zero-day vulnerability in its AI Platform that threat actors have been exploiting in the wild. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+  },
   {
    "d": "2026-12-23T09:22+00:00",
    "r": "América do Norte",
@@ -100,6 +300,16 @@
    "x": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted"
+  },
+  {
+   "d": "2026-12-22T21:30+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Identity Security 2027: Four Predictions and Recommendations",
+   "x": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations"
   },
   {
    "d": "2026-12-22T21:25+00:00",
@@ -253,16 +463,6 @@
   },
   {
    "d": "2026-12-22T12:18+00:00",
-   "r": "América do Norte",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
-   "x": "AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools. The post Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners appeared fi…",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/"
-  },
-  {
-   "d": "2026-12-22T12:18+00:00",
    "r": "Global",
    "t": "Vulnerabilidade",
    "s": "Crítica",
@@ -310,16 +510,6 @@
    "x": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-1454…",
    "f": "CISA",
    "u": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
-  },
-  {
-   "d": "2026-12-22T11:52+00:00",
-   "r": "Europa",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "US Charges Two Suspected ShinyHunters Hackers Held in France",
-   "x": "Adel Zohair El Mainy and Rafael Lenoir allegedly participated in ShinyHunters operations starting in 2020 and established BreachForums v2 in 2023. The post US Charges Two Suspected ShinyHunters Hackers Held in France app…",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/"
   },
   {
    "d": "2026-12-22T11:26+00:00",
@@ -492,16 +682,6 @@
    "u": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047"
   },
   {
-   "d": "2026-12-21T21:02+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
-   "x": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/"
-  },
-  {
    "d": "2026-12-21T19:31+00:00",
    "r": "Global",
    "t": "Phishing / Golpes",
@@ -510,16 +690,6 @@
    "x": "The threat actors behind AuroraEx, a cryptocurrency investment scam, have found new ways to steal funds from unsuspecting victims.",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains"
-  },
-  {
-   "d": "2026-12-21T19:02+00:00",
-   "r": "Ásia",
-   "t": "Geral",
-   "s": "Média",
-   "h": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-   "x": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/"
   },
   {
    "d": "2026-12-21T18:53+00:00",
@@ -562,16 +732,6 @@
    "u": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html"
   },
   {
-   "d": "2026-12-21T16:01+00:00",
-   "r": "Global",
-   "t": "Phishing / Golpes",
-   "s": "Média",
-   "h": "LastPass warns of new phishing attacks targeting master passwords",
-   "x": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/"
-  },
-  {
    "d": "2026-12-21T16:00+00:00",
    "r": "Global",
    "t": "Phishing / Golpes",
@@ -590,16 +750,6 @@
    "x": "Four years after setting out to improve SOX compliance, the $1.6 billion insurance marketplace has realized broader security and operational benefits.",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control"
-  },
-  {
-   "d": "2026-12-21T15:26+00:00",
-   "r": "Global",
-   "t": "Vazamento de dados",
-   "s": "Crítica",
-   "h": "Coinbase discloses vendor data breach exposing KYC verification info",
-   "x": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information.…",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
   },
   {
    "d": "2026-12-21T15:10+00:00",
@@ -1222,26 +1372,6 @@
    "u": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
   },
   {
-   "d": "2026-12-17T14:49+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
-   "x": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence …",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
-  },
-  {
-   "d": "2026-12-17T14:24+00:00",
-   "r": "Global",
-   "t": "Cripto",
-   "s": "Média",
-   "h": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
-   "x": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human …",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html"
-  },
-  {
    "d": "2026-12-17T14:20+00:00",
    "r": "Global",
    "t": "Geral",
@@ -1262,16 +1392,6 @@
    "u": "https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/"
   },
   {
-   "d": "2026-12-17T13:51+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
-   "x": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto'…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html"
-  },
-  {
    "d": "2026-12-17T13:00+00:00",
    "r": "Global",
    "t": "Geral",
@@ -1280,26 +1400,6 @@
    "x": "ReliaQuest says one in three of the critical incidents it investigated in the past three months was linked to ARTEX",
    "f": "Infosecurity Magazine",
    "u": "https://www.infosecurity-magazine.com/news/artexlike-frameworks-third/"
-  },
-  {
-   "d": "2026-12-17T12:57+00:00",
-   "r": "Global",
-   "t": "Malware / Botnet",
-   "s": "Média",
-   "h": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
-   "x": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). \"It serves malicious JavaScript from the genuine jsDelivr CDN, dis…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html"
-  },
-  {
-   "d": "2026-12-17T12:40+00:00",
-   "r": "América do Norte",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-   "x": "AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry. While this is a big area of concern, it is also tremendousl…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html"
   },
   {
    "d": "2026-12-17T12:30+00:00",
@@ -1400,106 +1500,6 @@
    "x": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and exe…",
    "f": "CISA",
    "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09"
-  },
-  {
-   "d": "2026-12-17T12:00+00:00",
-   "r": "Europa",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "OFFIS DCMTK",
-   "x": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit CVSS…",
-   "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01"
-  },
-  {
-   "d": "2026-12-17T12:00+00:00",
-   "r": "América do Norte",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "LPD-MAX LPD-503",
-   "x": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affe…",
-   "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04"
-  },
-  {
-   "d": "2026-12-17T12:00+00:00",
-   "r": "América do Norte",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Oxford Instruments Imaris Viewer",
-   "x": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Im…",
-   "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02"
-  },
-  {
-   "d": "2026-12-17T12:00+00:00",
-   "r": "Ásia",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Netis Systems MW5360",
-   "x": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following…",
-   "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06"
-  },
-  {
-   "d": "2026-12-17T11:43+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "Hackers net Liverpool FC fans' personal data in Yotpo break-in",
-   "x": "Wimbledon also hit as e-commerce outfit urges customers to rotate API keys",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/17/hackers-net-liverpool-fc-fans-personal-data-in-yotpo-break-in/5317253"
-  },
-  {
-   "d": "2026-12-17T11:30+00:00",
-   "r": "América do Norte",
-   "t": "Geral",
-   "s": "Crítica",
-   "h": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-   "x": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlem…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html"
-  },
-  {
-   "d": "2026-12-17T11:20+00:00",
-   "r": "Global",
-   "t": "Ransomware",
-   "s": "Alta",
-   "h": "N0n Group Makes Up Quarter of Ransomware Attacks in November",
-   "x": "NCC Group highlighted N0n’s extensive investment in AI tooling to help it emerge as the most active ransomware group in November",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/n0n-ransomware-attacks-november/"
-  },
-  {
-   "d": "2026-12-17T09:30+00:00",
-   "r": "Global",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "Kids' card details caught up in HyperJar payment processor breach",
-   "x": "Prepaid provider won't name affected partner or say how many customers were exposed",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/17/kids-card-details-caught-up-in-hyperjar-payment-processor-breach/5317049"
-  },
-  {
-   "d": "2026-12-17T08:47+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-   "x": "The maintainer of the PHP programming language issued an advisory on Wednesday announcing an upcoming critical security release. The security release, per the PHP Foundation, is scheduled for December 17, 2026, between 2…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html"
-  },
-  {
-   "d": "2026-12-17T08:36+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
-   "x": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filt…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
   }
  ]
 }
