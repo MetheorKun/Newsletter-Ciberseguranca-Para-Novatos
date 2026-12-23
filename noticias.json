@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:59:24+00:00",
+ "updated": "2026-12-23T21:52:34+00:00",
  "items": [
   {
    "d": "2027-02-09T16:00+00:00",
@@ -10,6 +10,76 @@
    "x": "",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats"
+  },
+  {
+   "d": "2026-12-23T20:56+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Crítica",
+   "h": "Casio says Yotpo breach exposed 1.35 million customer records",
+   "x": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/"
+  },
+  {
+   "d": "2026-12-23T20:19+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Australian agencies pause online services over holidays to thwart hackers",
+   "x": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/"
+  },
+  {
+   "d": "2026-12-23T20:00+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+   "x": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks"
+  },
+  {
+   "d": "2026-12-23T19:36+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+   "x": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
+  },
+  {
+   "d": "2026-12-23T18:33+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "W3C resets all account passwords after hackers breach its systems",
+   "x": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/"
+  },
+  {
+   "d": "2026-12-23T17:40+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+   "x": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/"
+  },
+  {
+   "d": "2026-12-23T17:05+00:00",
+   "r": "Global",
+   "t": "Phishing / Golpes",
+   "s": "Média",
+   "h": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+   "x": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza"
   },
   {
    "d": "2026-12-23T16:50+00:00",
@@ -130,6 +200,16 @@
    "x": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the …",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html"
+  },
+  {
+   "d": "2026-12-23T12:00+00:00",
+   "r": "América do Norte",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "x": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-…",
+   "f": "CISA",
+   "u": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
   },
   {
    "d": "2026-12-23T11:49+00:00",
@@ -522,26 +602,6 @@
    "u": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108"
   },
   {
-   "d": "2026-12-22T11:11+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
-   "x": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
-  },
-  {
-   "d": "2026-12-22T10:05+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Apple patches MobileBackup zero-day flaw exploited in attacks",
-   "x": "Apple has released security updates to fix a high-severity zero-day flaw exploited in \"extremely sophisticated\" targeted attacks against iOS devices. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/"
-  },
-  {
    "d": "2026-12-22T10:05+00:00",
    "r": "Global",
    "t": "Vulnerabilidade",
@@ -560,16 +620,6 @@
    "x": "The UK’s data protection regulator has chosen not to fine HMRC for a breach impacting 8.5 million taxpayers",
    "f": "Infosecurity Magazine",
    "u": "https://www.infosecurity-magazine.com/news/ico-reprimands-hmrc-sixyearold/"
-  },
-  {
-   "d": "2026-12-22T09:01+00:00",
-   "r": "América do Norte",
-   "t": "Ransomware",
-   "s": "Alta",
-   "h": "US charges ShinyHunters members with operating BreachForums hacker forum",
-   "x": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/"
   },
   {
    "d": "2026-12-22T08:51+00:00",
@@ -650,16 +700,6 @@
    "x": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader o…",
    "f": "Krebs on Security",
    "u": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/"
-  },
-  {
-   "d": "2026-12-21T23:00+00:00",
-   "r": "Global",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "Yazio data breach exposes personal data of 26.5 million users",
-   "x": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/"
   },
   {
    "d": "2026-12-21T21:48+00:00",
@@ -1362,16 +1402,6 @@
    "u": "https://www.infosecurity-magazine.com/news/darkapex-phishing-kit-ai-fraud/"
   },
   {
-   "d": "2026-12-17T14:55+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-   "x": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html"
-  },
-  {
    "d": "2026-12-17T14:20+00:00",
    "r": "Global",
    "t": "Geral",
@@ -1470,36 +1500,6 @@
    "x": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service. The following ver…",
    "f": "CISA",
    "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07"
-  },
-  {
-   "d": "2026-12-17T12:00+00:00",
-   "r": "América do Norte",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-   "x": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerab…",
-   "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog"
-  },
-  {
-   "d": "2026-12-17T12:00+00:00",
-   "r": "Ásia",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Tozed Kangwei ZLT X300 5G CPE Router",
-   "x": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router a…",
-   "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08"
-  },
-  {
-   "d": "2026-12-17T12:00+00:00",
-   "r": "América do Norte",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Tycon Systems TPDIN-SC48-20",
-   "x": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and exe…",
-   "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09"
   }
  ]
 }
