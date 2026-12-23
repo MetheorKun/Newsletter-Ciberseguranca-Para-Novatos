@@ -1,6 +1,36 @@
 {
- "updated": "2026-12-22T22:16:21+00:00",
+ "updated": "2026-12-23T02:41:44+00:00",
  "items": [
+  {
+   "d": "2026-12-22T22:48+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "If someone you love is freaking out about AI, have them read this article",
+   "x": "Before you believe the most outlandish claims about AI, consider who's making them and why",
+   "f": "The Register",
+   "u": "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208"
+  },
+  {
+   "d": "2026-12-22T22:32+00:00",
+   "r": "Ásia",
+   "t": "Vazamento de dados",
+   "s": "Crítica",
+   "h": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+   "x": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
+  },
+  {
+   "d": "2026-12-22T22:27+00:00",
+   "r": "Global",
+   "t": "Ransomware",
+   "s": "Alta",
+   "h": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+   "x": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted"
+  },
   {
    "d": "2026-12-22T21:25+00:00",
    "r": "Global",
@@ -580,16 +610,6 @@
    "x": "Microsoft moved its quantum-safe target up two years, warning AI may expose cryptographic flaws",
    "f": "Infosecurity Magazine",
    "u": "https://www.infosecurity-magazine.com/news/microsoft-post-quantum-target-2027/"
-  },
-  {
-   "d": "2026-12-21T12:56+00:00",
-   "r": "Global",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "Nestlé data breach exposed information of 1 million accounts",
-   "x": "Breach notification service Have I Been Pwned (HIBP) says attackers who breached the systems of Swiss food and beverage giant Nestlé stole the email addresses and other personal information of more than 1 million account…",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/"
   },
   {
    "d": "2026-12-21T12:29+00:00",
@@ -1480,26 +1500,6 @@
    "x": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases ar…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
-  },
-  {
-   "d": "2026-12-17T07:14+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-   "x": "Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday. The module gives applications a web interface to site cont…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html"
-  },
-  {
-   "d": "2026-12-17T06:00+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "UAE, Saudi Institutions Targeted by Hackers for Hire",
-   "x": "A mysterious threat group working on behalf of unknown clients is collecting data on Gulf region policies and investment strategies.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire"
   }
  ]
 }
