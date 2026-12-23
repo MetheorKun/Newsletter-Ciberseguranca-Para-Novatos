@@ -1,6 +1,76 @@
 {
- "updated": "2026-12-23T02:41:44+00:00",
+ "updated": "2026-12-23T09:30:41+00:00",
  "items": [
+  {
+   "d": "2026-12-23T09:22+00:00",
+   "r": "América do Norte",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
+   "x": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on Securit…",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/"
+  },
+  {
+   "d": "2026-12-23T09:15+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "Voya Financial Discloses Data Breach Impacting Thousands",
+   "x": "Hackers accessed two Voya portals in October and stole financial advisors’ personal data, including Social Security numbers. The post Voya Financial Discloses Data Breach Impacting Thousands appeared first on SecurityWee…",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/voya-financial-discloses-data-breach-impacting-thousands/"
+  },
+  {
+   "d": "2026-12-23T09:15+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Baixa",
+   "h": "Duke University and CMU Restrict Online Access After AI Attacks",
+   "x": "Duke University and Carnegie Mellon University have both reported AI-assisted cyber-attacks",
+   "f": "Infosecurity Magazine",
+   "u": "https://www.infosecurity-magazine.com/news/duke-university-cmu-restrict/"
+  },
+  {
+   "d": "2026-12-23T08:30+00:00",
+   "r": "Europa",
+   "t": "Cripto",
+   "s": "Crítica",
+   "h": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+   "x": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/"
+  },
+  {
+   "d": "2026-12-23T08:21+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Crítica",
+   "h": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+   "x": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with ne…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html"
+  },
+  {
+   "d": "2026-12-23T08:06+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Crítica",
+   "h": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+   "x": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. T…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
+  },
+  {
+   "d": "2026-12-23T06:47+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
+   "x": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on S…",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
+  },
   {
    "d": "2026-12-22T22:48+00:00",
    "r": "Global",
@@ -127,7 +197,7 @@
    "t": "Vulnerabilidade",
    "s": "Alta",
    "h": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-   "x": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, Sa…",
+   "x": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
   },
@@ -272,16 +342,6 @@
    "u": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
   },
   {
-   "d": "2026-12-22T10:50+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
-   "x": "Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense appeared f…",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/"
-  },
-  {
    "d": "2026-12-22T10:05+00:00",
    "r": "Global",
    "t": "Vulnerabilidade",
@@ -300,16 +360,6 @@
    "x": "Nexthink says a quarter of Windows devices hadn’t installed patches 20 days after release",
    "f": "Infosecurity Magazine",
    "u": "https://www.infosecurity-magazine.com/news/windows-updates-left-unpatched/"
-  },
-  {
-   "d": "2026-12-22T09:44+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
-   "x": "The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance. The post Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack appeared first…",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/"
   },
   {
    "d": "2026-12-22T09:15+00:00",
@@ -350,16 +400,6 @@
    "x": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 202…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html"
-  },
-  {
-   "d": "2026-12-22T07:06+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
-   "x": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on …",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/"
   },
   {
    "d": "2026-12-22T02:39+00:00",
@@ -570,16 +610,6 @@
    "x": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassu…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
-  },
-  {
-   "d": "2026-12-21T15:01+00:00",
-   "r": "Global",
-   "t": "Malware / Botnet",
-   "s": "Média",
-   "h": "Why Infostealer-Stolen Passwords Outlive the Infection",
-   "x": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations ca…",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/"
   },
   {
    "d": "2026-12-21T15:00+00:00",
@@ -1470,36 +1500,6 @@
    "x": "Attackers have exploited a critical flaw in Barracuda Email Security Gateway (ESG) appliances to gain root access, install persistent malicious files, and remove log entries, Barracuda said yesterday. The appliances filt…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/hackers-exploit-critical-barracuda-flaw.html"
-  },
-  {
-   "d": "2026-12-17T08:30+00:00",
-   "r": "Global",
-   "t": "Phishing / Golpes",
-   "s": "Alta",
-   "h": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
-   "x": "Cybersecurity researchers have disclosed details of an espionage-motivated threat cluster called TA393 that mainly singles out government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html"
-  },
-  {
-   "d": "2026-12-17T08:23+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "ICO Fines NHS Dumfries & Galloway After 4.7TB Data Theft",
-   "x": "The ICO has fined NHS Dumfries & Galloway following the theft of personal data on nearly half a million people",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/ico-fines-nhs-dumfries-galloway/"
-  },
-  {
-   "d": "2026-12-17T08:01+00:00",
-   "r": "América do Norte",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-   "x": "Hackers broke into a U.S. Justice Department system used to send emergency alerts to federal personnel, according to security researchers and people familiar with the incident. Files copied from the system's databases ar…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html"
   }
  ]
 }
