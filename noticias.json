@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:42:18+00:00",
+ "updated": "2026-12-24T21:48:28+00:00",
  "items": [
   {
    "d": "2027-02-09T16:00+00:00",
@@ -12,12 +12,42 @@
    "u": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats"
   },
   {
+   "d": "2026-12-24T20:35+00:00",
+   "r": "Ásia",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "Singapore healthcare data breach impacts 1.1 million people",
+   "x": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
+  },
+  {
+   "d": "2026-12-24T19:24+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
+   "x": "AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests",
+   "f": "The Register",
+   "u": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429"
+  },
+  {
+   "d": "2026-12-24T16:48+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "Apply mitigations now for this unpatched Windows SMB bug",
+   "x": "Publicly disclosed, but no known exploitation - yet",
+   "f": "The Register",
+   "u": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418"
+  },
+  {
    "d": "2026-12-24T16:02+00:00",
    "r": "Global",
-   "t": "Geral",
-   "s": "Alta",
-   "h": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
-   "x": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has bee…",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+   "x": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (A…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
   },
@@ -236,7 +266,7 @@
    "r": "Global",
    "t": "Geral",
    "s": "Crítica",
-   "h": "F5 Bets Agent Intent will Become a Critical Security Control",
+   "h": "F5 Bets Agent Intent Will Become a Critical Security Control",
    "x": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control"
@@ -630,16 +660,6 @@
    "x": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations"
-  },
-  {
-   "d": "2026-12-22T21:25+00:00",
-   "r": "Global",
-   "t": "Vazamento de dados",
-   "s": "Crítica",
-   "h": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-   "x": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
   },
   {
    "d": "2026-12-22T19:22+00:00",
@@ -1410,46 +1430,6 @@
    "x": "'First public signal' that spyware companies are using commercial LLMs to develop attack chains",
    "f": "The Register",
    "u": "https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501"
-  },
-  {
-   "d": "2026-12-17T21:30+00:00",
-   "r": "Ásia",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "What We Missed: Chinese Code Found in Air Force's Platform One",
-   "x": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one"
-  },
-  {
-   "d": "2026-12-17T21:06+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "OpenAI's GPT-6.3 Astra guesses iPhone PINs from videos of thumb movements",
-   "x": "Small test hints at shoulder-surfing risks while shredded Epstein documents pieced back together",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387"
-  },
-  {
-   "d": "2026-12-17T20:32+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Imagine a social network without the surveillance",
-   "x": "Nodle deploys Mutual Contact Discovery protocol to bring contacts together in private",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/17/nodle-uses-mutual-contact-discovery-mcd-protocol-to-create-a-social-network-without-the-surveillance/5317494"
-  },
-  {
-   "d": "2026-12-17T17:35+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Crítica",
-   "h": "Oracle squashes critical database bug that's been lurking since 2002",
-   "x": "Oracle24Shell allows code execution without credentials as NHS England warns exploitation is likely",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373"
   }
  ]
 }
