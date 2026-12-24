@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T09:07:08+00:00",
+ "updated": "2026-12-24T16:42:18+00:00",
  "items": [
   {
    "d": "2027-02-09T16:00+00:00",
@@ -10,6 +10,176 @@
    "x": "",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats"
+  },
+  {
+   "d": "2026-12-24T16:02+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Alta",
+   "h": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+   "x": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has bee…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+  },
+  {
+   "d": "2026-12-24T14:30+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
+   "x": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting"
+  },
+  {
+   "d": "2026-12-24T14:09+00:00",
+   "r": "América do Norte",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+   "x": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eigh…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
+  },
+  {
+   "d": "2026-12-24T14:06+00:00",
+   "r": "Global",
+   "t": "Malware / Botnet",
+   "s": "Média",
+   "h": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+   "x": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office h…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html"
+  },
+  {
+   "d": "2026-12-24T14:00+00:00",
+   "r": "Ásia",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+   "x": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
+  },
+  {
+   "d": "2026-12-24T14:00+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
+   "x": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk"
+  },
+  {
+   "d": "2026-12-24T13:30+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
+   "x": "The carrier didn’t ask for a PIN",
+   "f": "The Register",
+   "u": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323"
+  },
+  {
+   "d": "2026-12-24T13:02+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+   "x": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+  },
+  {
+   "d": "2026-12-24T12:34+00:00",
+   "r": "América do Norte",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days",
+   "x": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek .",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/"
+  },
+  {
+   "d": "2026-12-24T12:25+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "Three Movable Type Vulnerabilities Exploited in Attacks",
+   "x": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/"
+  },
+  {
+   "d": "2026-12-24T12:19+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
+   "x": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on Se…",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
+  },
+  {
+   "d": "2026-12-24T11:15+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Com-Linked Murder Plot Not an Isolated Incident, Researcher Warns",
+   "x": "Unit 221B researcher Allison Nixon says many peers have stopped working on cases involving The Com",
+   "f": "Infosecurity Magazine",
+   "u": "https://www.infosecurity-magazine.com/news/comlinked-murder-plot-not-isolated/"
+  },
+  {
+   "d": "2026-12-24T10:50+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Média",
+   "h": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+   "x": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
+  },
+  {
+   "d": "2026-12-24T10:30+00:00",
+   "r": "Global",
+   "t": "Operação policial",
+   "s": "Média",
+   "h": "HAECHI VII Operation Yields $142m in Seized Assets",
+   "x": "Over 5000 suspects identified in crackdown on cyber-enabled financial crime, known as HAECHI VII",
+   "f": "Infosecurity Magazine",
+   "u": "https://www.infosecurity-magazine.com/news/haechi-vii-operation-yields-142m/"
+  },
+  {
+   "d": "2026-12-24T09:49+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "MongoDB warns of critical flaw enabling admin password resets",
+   "x": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
+  },
+  {
+   "d": "2026-12-24T09:24+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+   "x": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, …",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html"
+  },
+  {
+   "d": "2026-12-24T09:24+00:00",
+   "r": "Europa",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+   "x": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-1…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
   },
   {
    "d": "2026-12-24T09:00+00:00",
@@ -62,6 +232,16 @@
    "u": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
   },
   {
+   "d": "2026-12-23T22:51+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Crítica",
+   "h": "F5 Bets Agent Intent will Become a Critical Security Control",
+   "x": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control"
+  },
+  {
    "d": "2026-12-23T20:56+00:00",
    "r": "Global",
    "t": "Vazamento de dados",
@@ -100,6 +280,16 @@
    "x": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
+  },
+  {
+   "d": "2026-12-23T18:49+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Healthcare Gets New AI-Focused Playbooks",
+   "x": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks"
   },
   {
    "d": "2026-12-23T18:33+00:00",
@@ -462,16 +652,6 @@
    "u": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages"
   },
   {
-   "d": "2026-12-22T18:50+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "German police investigate teen behind AI-built Prime Market drug platform",
-   "x": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/"
-  },
-  {
    "d": "2026-12-22T17:42+00:00",
    "r": "Global",
    "t": "Vulnerabilidade",
@@ -490,36 +670,6 @@
    "x": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor au…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
-  },
-  {
-   "d": "2026-12-22T16:33+00:00",
-   "r": "Global",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "Hackers Accessed Data of 26.5 Million Yazio Users",
-   "x": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWee…",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/"
-  },
-  {
-   "d": "2026-12-22T16:32+00:00",
-   "r": "Global",
-   "t": "Malware / Botnet",
-   "s": "Média",
-   "h": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-   "x": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions…",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/"
-  },
-  {
-   "d": "2026-12-22T15:36+00:00",
-   "r": "Global",
-   "t": "Ransomware",
-   "s": "Média",
-   "h": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-   "x": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
   },
   {
    "d": "2026-12-22T15:00+00:00",
@@ -542,16 +692,6 @@
    "u": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
   },
   {
-   "d": "2026-12-22T14:30+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Média",
-   "h": "Game Over: Continue?",
-   "x": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek .",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/game-over-continue/"
-  },
-  {
    "d": "2026-12-22T14:00+00:00",
    "r": "Global",
    "t": "Malware / Botnet",
@@ -562,16 +702,6 @@
    "u": "https://www.infosecurity-magazine.com/news/jfrog-fake-ai-agent-skills/"
   },
   {
-   "d": "2026-12-22T13:47+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
-   "x": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first…",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/"
-  },
-  {
    "d": "2026-12-22T12:18+00:00",
    "r": "Global",
    "t": "Vulnerabilidade",
@@ -580,16 +710,6 @@
    "x": "OpenAI and Citizen Lab credited with uncovering suspected in-the-wild exploit, but no sign of a fix for publicly disclosed sandbox escape",
    "f": "The Register",
    "u": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126"
-  },
-  {
-   "d": "2026-12-22T12:17+00:00",
-   "r": "Europa",
-   "t": "Operação policial",
-   "s": "Crítica",
-   "h": "Archetyp dark web marketplace admin gets nine years in prison",
-   "x": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/"
   },
   {
    "d": "2026-12-22T12:01+00:00",
@@ -1222,56 +1342,6 @@
    "u": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592"
   },
   {
-   "d": "2026-12-18T06:04+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Crítica",
-   "h": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-   "x": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in tw…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
-  },
-  {
-   "d": "2026-12-18T06:00+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
-   "x": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalatio…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html"
-  },
-  {
-   "d": "2026-12-18T05:21+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-   "x": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (C…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html"
-  },
-  {
-   "d": "2026-12-18T05:21+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-   "x": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-1…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html"
-  },
-  {
-   "d": "2026-12-18T05:18+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-   "x": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to exe…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html"
-  },
-  {
    "d": "2026-12-18T01:00+00:00",
    "r": "Global",
    "t": "Vulnerabilidade",
@@ -1380,126 +1450,6 @@
    "x": "Oracle24Shell allows code execution without credentials as NHS England warns exploitation is likely",
    "f": "The Register",
    "u": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373"
-  },
-  {
-   "d": "2026-12-17T15:34+00:00",
-   "r": "América do Norte",
-   "t": "Geral",
-   "s": "Baixa",
-   "h": "US Justice Department caught up in AI-powered NemesIIS hacking spree",
-   "x": "Feds take legacy alert system offline as researchers report possible theft of staff phone numbers and messages",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/17/us-justice-department-caught-up-in-ai-powered-nemesiis-hacking-spree/5317290"
-  },
-  {
-   "d": "2026-12-17T15:05+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "PHP Releases Patches Fixing New Series of Critical Vulnerabilities",
-   "x": "A new critical PHP security update addresses 15 new vulnerabilities, including five critical flaws in the programming language",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/php-patches-fixing-critical/"
-  },
-  {
-   "d": "2026-12-17T15:00+00:00",
-   "r": "Global",
-   "t": "Phishing / Golpes",
-   "s": "Alta",
-   "h": "DarkApex Kit Lets AI Draft Fraud Emails From Hijacked Inboxes",
-   "x": "Captured code showed the kit pulling payment threads from hijacked mailboxes for an AI email writer",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/darkapex-phishing-kit-ai-fraud/"
-  },
-  {
-   "d": "2026-12-17T14:20+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Happy New Year! Exchange Online to start blocking SMTP Basic Auth in January",
-   "x": "Redmond's festive sack contains temporary exemptions for up to 50 mailboxes – but no sympathy for blocked mail",
-   "f": "The Register",
-   "u": "https://www.theregister.com/saas/2026/12/17/happy-new-year-exchange-online-to-start-blocking-smtp-basic-auth-in-january/5317272"
-  },
-  {
-   "d": "2026-12-17T14:00+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Redis Swaps Signing Key After Attack on Its Build Systems",
-   "x": "Compromised GitHub tokens let an attacker run code on Redis build systems and copy customer backups",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/"
-  },
-  {
-   "d": "2026-12-17T13:00+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Crítica",
-   "h": "ARTEX-Like Frameworks Account for Third of Critical Incidents",
-   "x": "ReliaQuest says one in three of the critical incidents it investigated in the past three months was linked to ARTEX",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/artexlike-frameworks-third/"
-  },
-  {
-   "d": "2026-12-17T12:30+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Google Unveils Gemini Titanium AI Model for Advanced Cybersecurity Operations",
-   "x": "Google said the new frontier AI model has already helped find over 100 zero-day vulnerabilities in critical internet systems",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/google-gemini-titanium-ai-model/"
-  },
-  {
-   "d": "2026-12-17T12:27+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "MySQL database dump left online for anyone to download",
-   "x": "Don't put your .sql backups in the public web root",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/17/mysql-database-dump-left-online-for-anyone-to-download/5317143"
-  },
-  {
-   "d": "2026-12-17T12:00+00:00",
-   "r": "América do Norte",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Inductive Automation Ignition",
-   "x": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected…",
-   "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03"
-  },
-  {
-   "d": "2026-12-17T12:00+00:00",
-   "r": "América do Norte",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Lantronix Inc. EDS5000",
-   "x": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The follo…",
-   "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05"
-  },
-  {
-   "d": "2026-12-17T12:00+00:00",
-   "r": "América do Norte",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "DPS Telecom NetGuardian832-G5",
-   "x": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 >=v5.…",
-   "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02"
-  },
-  {
-   "d": "2026-12-17T12:00+00:00",
-   "r": "Ásia",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Crebri Technologies ERP",
-   "x": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026…",
-   "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
   }
  ]
 }
