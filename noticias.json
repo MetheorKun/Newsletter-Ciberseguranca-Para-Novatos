@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:11:23+00:00",
+ "updated": "2026-12-24T09:07:08+00:00",
  "items": [
   {
    "d": "2027-02-09T16:00+00:00",
@@ -10,6 +10,56 @@
    "x": "",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats"
+  },
+  {
+   "d": "2026-12-24T09:00+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Demon Cookies Kit Fakes Adobe Sign to Target Microsoft 365",
+   "x": "A fake Adobe page checked its own code before sending people to a bogus Microsoft login",
+   "f": "Infosecurity Magazine",
+   "u": "https://www.infosecurity-magazine.com/news/demon-cookies-fake-adobe-sign/"
+  },
+  {
+   "d": "2026-12-24T08:59+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Baixa",
+   "h": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
+   "x": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on…",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/"
+  },
+  {
+   "d": "2026-12-24T06:32+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Média",
+   "h": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+   "x": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a ses…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+  },
+  {
+   "d": "2026-12-24T06:29+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
+   "x": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared…",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/"
+  },
+  {
+   "d": "2026-12-24T05:48+00:00",
+   "r": "América do Norte",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+   "x": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, cit…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
   },
   {
    "d": "2026-12-23T20:56+00:00",
@@ -520,26 +570,6 @@
    "x": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first…",
    "f": "SecurityWeek",
    "u": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/"
-  },
-  {
-   "d": "2026-12-22T13:33+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
-   "x": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal Groups, Not State Actors,…",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/"
-  },
-  {
-   "d": "2026-12-22T12:26+00:00",
-   "r": "Global",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "1 Million Email Addresses Exposed in Nestle Data Breach",
-   "x": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek .",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/"
   },
   {
    "d": "2026-12-22T12:18+00:00",
@@ -1342,26 +1372,6 @@
    "u": "https://www.theregister.com/security/2026/12/17/nodle-uses-mutual-contact-discovery-mcd-protocol-to-create-a-social-network-without-the-surveillance/5317494"
   },
   {
-   "d": "2026-12-17T19:48+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-   "x": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html"
-  },
-  {
-   "d": "2026-12-17T18:55+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
-   "x": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather goo…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html"
-  },
-  {
    "d": "2026-12-17T17:35+00:00",
    "r": "Global",
    "t": "Geral",
@@ -1490,16 +1500,6 @@
    "x": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026…",
    "f": "CISA",
    "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01"
-  },
-  {
-   "d": "2026-12-17T12:00+00:00",
-   "r": "Ásia",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Tenda Technology Co. HG15",
-   "x": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service. The following ver…",
-   "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07"
   }
  ]
 }
