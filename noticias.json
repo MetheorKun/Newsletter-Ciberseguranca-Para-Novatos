@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:44:22+00:00",
+ "updated": "2026-12-25T21:48:18+00:00",
  "items": [
   {
    "d": "2027-02-09T16:00+00:00",
@@ -10,6 +10,36 @@
    "x": "",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats"
+  },
+  {
+   "d": "2026-12-25T18:28+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+   "x": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"T…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
+  },
+  {
+   "d": "2026-12-25T17:19+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+   "x": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
+  },
+  {
+   "d": "2026-12-25T15:53+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+   "x": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL co…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
   },
   {
    "d": "2026-12-25T15:21+00:00",
@@ -92,26 +122,6 @@
    "u": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
   },
   {
-   "d": "2026-12-24T19:24+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
-   "x": "AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429"
-  },
-  {
-   "d": "2026-12-24T16:48+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "Apply mitigations now for this unpatched Windows SMB bug",
-   "x": "Publicly disclosed, but no known exploitation - yet",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418"
-  },
-  {
    "d": "2026-12-24T16:02+00:00",
    "r": "Global",
    "t": "Vulnerabilidade",
@@ -170,16 +180,6 @@
    "x": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk"
-  },
-  {
-   "d": "2026-12-24T13:30+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
-   "x": "The carrier didn’t ask for a PIN",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323"
   },
   {
    "d": "2026-12-24T13:02+00:00",
@@ -682,16 +682,6 @@
    "u": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
   },
   {
-   "d": "2026-12-22T22:48+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "If someone you love is freaking out about AI, have them read this article",
-   "x": "Before you believe the most outlandish claims about AI, consider who's making them and why",
-   "f": "The Register",
-   "u": "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208"
-  },
-  {
    "d": "2026-12-22T22:27+00:00",
    "r": "Global",
    "t": "Ransomware",
@@ -772,16 +762,6 @@
    "u": "https://www.infosecurity-magazine.com/news/jfrog-fake-ai-agent-skills/"
   },
   {
-   "d": "2026-12-22T12:18+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Apple wraps up another iPhone zero-day just in time for Christmas",
-   "x": "OpenAI and Citizen Lab credited with uncovering suspected in-the-wild exploit, but no sign of a fix for publicly disclosed sandbox escape",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126"
-  },
-  {
    "d": "2026-12-22T12:01+00:00",
    "r": "Global",
    "t": "Geral",
@@ -810,16 +790,6 @@
    "x": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-1454…",
    "f": "CISA",
    "u": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
-  },
-  {
-   "d": "2026-12-22T11:26+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
-   "x": "Stolen application credentials used to rifle through customers' Microsoft environments, with no timeline for service restoration",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108"
   },
   {
    "d": "2026-12-22T10:05+00:00",
@@ -892,16 +862,6 @@
    "u": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
   },
   {
-   "d": "2026-12-22T00:02+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter",
-   "x": "All of those 'we don't hurt people' claims seem a little suspect",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089"
-  },
-  {
    "d": "2026-12-21T23:18+00:00",
    "r": "Global",
    "t": "Geral",
@@ -930,16 +890,6 @@
    "x": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews"
-  },
-  {
-   "d": "2026-12-21T21:18+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Alta",
-   "h": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
-   "x": "The model is the problem and the solution",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047"
   },
   {
    "d": "2026-12-21T19:31+00:00",
@@ -1162,16 +1112,6 @@
    "u": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"
   },
   {
-   "d": "2026-12-19T10:39+00:00",
-   "r": "América do Norte",
-   "t": "Malware / Botnet",
-   "s": "Média",
-   "h": "Never-before-seen cyberweapon used in US water system attacks",
-   "x": "Turntag is the tenth known strain of ICS malware",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848"
-  },
-  {
    "d": "2026-12-19T07:23+00:00",
    "r": "Global",
    "t": "Vulnerabilidade",
@@ -1190,76 +1130,6 @@
    "x": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help persona…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"
-  },
-  {
-   "d": "2026-12-19T06:49+00:00",
-   "r": "América do Norte",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-   "x": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Ex…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
-  },
-  {
-   "d": "2026-12-18T21:36+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Crítica",
-   "h": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
-   "x": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption"
-  },
-  {
-   "d": "2026-12-18T20:11+00:00",
-   "r": "Global",
-   "t": "Cripto",
-   "s": "Média",
-   "h": "How CISOs Are Compressing Post-Quantum Migration Plans",
-   "x": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans"
-  },
-  {
-   "d": "2026-12-18T18:38+00:00",
-   "r": "América do Norte",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
-   "x": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack"
-  },
-  {
-   "d": "2026-12-18T18:06+00:00",
-   "r": "América do Norte",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
-   "x": "Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773"
-  },
-  {
-   "d": "2026-12-18T17:45+00:00",
-   "r": "Global",
-   "t": "Phishing / Golpes",
-   "s": "Alta",
-   "h": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-   "x": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT. \"SUOMIRAT is de…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html"
-  },
-  {
-   "d": "2026-12-18T17:44+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-   "x": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help custom…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
   }
  ]
 }
