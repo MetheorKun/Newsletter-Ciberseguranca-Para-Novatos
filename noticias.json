@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:48:28+00:00",
+ "updated": "2026-12-25T02:06:51+00:00",
  "items": [
   {
    "d": "2027-02-09T16:00+00:00",
@@ -20,26 +20,6 @@
    "x": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
    "f": "BleepingComputer",
    "u": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
-  },
-  {
-   "d": "2026-12-24T19:24+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
-   "x": "AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429"
-  },
-  {
-   "d": "2026-12-24T16:48+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "Apply mitigations now for this unpatched Windows SMB bug",
-   "x": "Publicly disclosed, but no known exploitation - yet",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418"
   },
   {
    "d": "2026-12-24T16:02+00:00",
@@ -100,16 +80,6 @@
    "x": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk"
-  },
-  {
-   "d": "2026-12-24T13:30+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Hacker couple stole CEO's business phone number by sweet-talking the carrier's customer service agent",
-   "x": "The carrier didn’t ask for a PIN",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323"
   },
   {
    "d": "2026-12-24T13:02+00:00",
@@ -622,16 +592,6 @@
    "u": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
   },
   {
-   "d": "2026-12-22T22:48+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "If someone you love is freaking out about AI, have them read this article",
-   "x": "Before you believe the most outlandish claims about AI, consider who's making them and why",
-   "f": "The Register",
-   "u": "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208"
-  },
-  {
    "d": "2026-12-22T22:32+00:00",
    "r": "Ásia",
    "t": "Vazamento de dados",
@@ -722,16 +682,6 @@
    "u": "https://www.infosecurity-magazine.com/news/jfrog-fake-ai-agent-skills/"
   },
   {
-   "d": "2026-12-22T12:18+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Apple wraps up another iPhone zero-day just in time for Christmas",
-   "x": "OpenAI and Citizen Lab credited with uncovering suspected in-the-wild exploit, but no sign of a fix for publicly disclosed sandbox escape",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126"
-  },
-  {
    "d": "2026-12-22T12:01+00:00",
    "r": "Global",
    "t": "Geral",
@@ -760,16 +710,6 @@
    "x": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-1454…",
    "f": "CISA",
    "u": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
-  },
-  {
-   "d": "2026-12-22T11:26+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
-   "x": "Stolen application credentials used to rifle through customers' Microsoft environments, with no timeline for service restoration",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108"
   },
   {
    "d": "2026-12-22T10:05+00:00",
@@ -842,16 +782,6 @@
    "u": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html"
   },
   {
-   "d": "2026-12-22T00:02+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter",
-   "x": "All of those 'we don't hurt people' claims seem a little suspect",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089"
-  },
-  {
    "d": "2026-12-21T23:18+00:00",
    "r": "Global",
    "t": "Geral",
@@ -880,16 +810,6 @@
    "x": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews"
-  },
-  {
-   "d": "2026-12-21T21:18+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Alta",
-   "h": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
-   "x": "The model is the problem and the solution",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047"
   },
   {
    "d": "2026-12-21T19:31+00:00",
@@ -1112,16 +1032,6 @@
    "u": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"
   },
   {
-   "d": "2026-12-19T10:39+00:00",
-   "r": "América do Norte",
-   "t": "Malware / Botnet",
-   "s": "Média",
-   "h": "Never-before-seen cyberweapon used in US water system attacks",
-   "x": "Turntag is the tenth known strain of ICS malware",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848"
-  },
-  {
    "d": "2026-12-19T07:23+00:00",
    "r": "Global",
    "t": "Vulnerabilidade",
@@ -1182,16 +1092,6 @@
    "u": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack"
   },
   {
-   "d": "2026-12-18T18:06+00:00",
-   "r": "América do Norte",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
-   "x": "Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773"
-  },
-  {
    "d": "2026-12-18T17:45+00:00",
    "r": "Global",
    "t": "Phishing / Golpes",
@@ -1220,16 +1120,6 @@
    "x": "If your team can't report time to ownership, you need to build that metric.",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk"
-  },
-  {
-   "d": "2026-12-18T14:27+00:00",
-   "r": "Global",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
-   "x": "Password manager's postmortem reveals holes in endpoint security and software release controls",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
   },
   {
    "d": "2026-12-18T14:00+00:00",
@@ -1282,16 +1172,6 @@
    "u": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
   },
   {
-   "d": "2026-12-18T11:45+00:00",
-   "r": "Europa",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Three UK councils suffer disruption amid suspected NemesIIS fallout",
-   "x": "South Cambridgeshire restores services while Cambridge and Huntingdonshire work through remaining outages",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639"
-  },
-  {
    "d": "2026-12-18T11:37+00:00",
    "r": "Global",
    "t": "Malware / Botnet",
@@ -1332,16 +1212,6 @@
    "u": "https://www.infosecurity-magazine.com/news/employee-readiness-ai-threats/"
   },
   {
-   "d": "2026-12-18T09:30+00:00",
-   "r": "Global",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "Blue Badge holders' personal details exposed in parking supplier breach",
-   "x": "APCOA warns customers addresses, vehicle registrations, and transaction histories affected, but payment data untouched",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266"
-  },
-  {
    "d": "2026-12-18T08:56+00:00",
    "r": "América do Norte",
    "t": "Vulnerabilidade",
@@ -1350,86 +1220,6 @@
    "x": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabiliti…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html"
-  },
-  {
-   "d": "2026-12-18T06:11+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Crítica",
-   "h": "Three critical VMware vulns allow attackers to execute code on the host",
-   "x": "One’s a VM escape made possible by a virtual SVGA device",
-   "f": "The Register",
-   "u": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592"
-  },
-  {
-   "d": "2026-12-18T01:00+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Média",
-   "h": "How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'",
-   "x": "SPONSORED EXPLAINER: Closing the dual exposure window",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061"
-  },
-  {
-   "d": "2026-12-18T00:01+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Secure hybrid clouds and AI workloads with next-gen software firewalls",
-   "x": "SPONSORED EXPLAINER: More threats, unified protection",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/18/sponsored-secure-hybrid-clouds-and-ai-workloads-with-next-gen-software-firewalls/5317072"
-  },
-  {
-   "d": "2026-12-17T23:32+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Média",
-   "h": "Cisco inferno: 10.0-rated firewall flaw already under attack",
-   "x": "CVE-2026-131524 allows attackers to get root and run rampant",
-   "f": "The Register",
-   "u": "https://www.theregister.com/patches/2026/12/17/cisco-inferno-100-rated-firewall-flaw-already-under-attack/5317544"
-  },
-  {
-   "d": "2026-12-17T22:55+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "LG 조사로 인해 한국의 산업 사이버 방어 체계가 면밀히 검토되고 있다",
-   "x": "한국의 LG 계열사를 겨냥한 세 건의 사이버 공격이 발생해 15개 배터리 공장이 가동을 중단했으며, 이에 따라 정부와 수사 당국이 수사에 착수했다.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean"
-  },
-  {
-   "d": "2026-12-17T22:35+00:00",
-   "r": "Global",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
-   "x": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall"
-  },
-  {
-   "d": "2026-12-17T22:28+00:00",
-   "r": "América do Norte",
-   "t": "Ransomware",
-   "s": "Média",
-   "h": "Inception joins the ARTEX hacking party",
-   "x": "Unit 42 spotted the extortionists using the AI framework to target orgs",
-   "f": "The Register",
-   "u": "https://www.theregister.com/cyber-crime/2026/12/17/inception-joins-the-artex-hacking-party/5317534"
-  },
-  {
-   "d": "2026-12-17T22:02+00:00",
-   "r": "Global",
-   "t": "Malware / Botnet",
-   "s": "Alta",
-   "h": "Spyware maker vibe coded a zero-click exploit in WeChat",
-   "x": "'First public signal' that spyware companies are using commercial LLMs to develop attack chains",
-   "f": "The Register",
-   "u": "https://www.theregister.com/research/2026/12/17/spyware-maker-vibe-coded-a-zero-click-exploit-in-wechat/5317501"
   }
  ]
 }
