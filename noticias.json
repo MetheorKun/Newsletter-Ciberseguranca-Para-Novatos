@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:18:43+00:00",
+ "updated": "2026-12-25T16:44:22+00:00",
  "items": [
   {
    "d": "2027-02-09T16:00+00:00",
@@ -10,6 +10,46 @@
    "x": "",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats"
+  },
+  {
+   "d": "2026-12-25T15:21+00:00",
+   "r": "Global",
+   "t": "Malware / Botnet",
+   "s": "Alta",
+   "h": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "x": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+  },
+  {
+   "d": "2026-12-25T12:33+00:00",
+   "r": "Ásia",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+   "x": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polis…",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/"
+  },
+  {
+   "d": "2026-12-25T10:01+00:00",
+   "r": "Ásia",
+   "t": "Malware / Botnet",
+   "s": "Alta",
+   "h": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+   "x": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 20…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
+  },
+  {
+   "d": "2026-12-25T09:15+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Média",
+   "h": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+   "x": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
   },
   {
    "d": "2026-12-25T06:53+00:00",
@@ -642,16 +682,6 @@
    "u": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
   },
   {
-   "d": "2026-12-23T06:47+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Critical Trellix Vulnerabilities Linked to Zero-Day Attacks",
-   "x": "The cybersecurity firm has patched three HX appliance flaws, but it’s unclear how many of them were exploited before fixes arrived. The post Critical Trellix Vulnerabilities Linked to Zero-Day Attacks appeared first on S…",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/critical-trellix-vulnerabilities-linked-to-zero-day-attacks/"
-  },
-  {
    "d": "2026-12-22T22:48+00:00",
    "r": "Global",
    "t": "Geral",
@@ -660,16 +690,6 @@
    "x": "Before you believe the most outlandish claims about AI, consider who's making them and why",
    "f": "The Register",
    "u": "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208"
-  },
-  {
-   "d": "2026-12-22T22:32+00:00",
-   "r": "Ásia",
-   "t": "Vazamento de dados",
-   "s": "Crítica",
-   "h": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-   "x": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/"
   },
   {
    "d": "2026-12-22T22:27+00:00",
@@ -1240,116 +1260,6 @@
    "x": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help custom…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html"
-  },
-  {
-   "d": "2026-12-18T15:00+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Crítica",
-   "h": "Time to Ownership Is Your Largest Hidden Delay in Reducing Risk",
-   "x": "If your team can't report time to ownership, you need to build that metric.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk"
-  },
-  {
-   "d": "2026-12-18T14:27+00:00",
-   "r": "Global",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "1Password to ditch corporate Linux devices after bogus job interview led to breach",
-   "x": "Password manager's postmortem reveals holes in endpoint security and software release controls",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662"
-  },
-  {
-   "d": "2026-12-18T14:00+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Amid Increasing Attacks, Small Businesses Need More Government Support",
-   "x": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support"
-  },
-  {
-   "d": "2026-12-18T13:15+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Critical Cisco Vulnerability Under Active Exploitation",
-   "x": "A maximum-severity bug in Cisco products has been exploited for days before patches were made available",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/critical-cisco-vulnerability/"
-  },
-  {
-   "d": "2026-12-18T12:05+00:00",
-   "r": "Ásia",
-   "t": "Malware / Botnet",
-   "s": "Média",
-   "h": "North Korean Hackers Set Up Fake Company to Target Crypto Firms: FBI",
-   "x": "The FBI said the North Korean actor TraderTraitor lured crypto company developers into installing malware after advertising jobs under a fake company",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/north-korea-fake-company-crypto/"
-  },
-  {
-   "d": "2026-12-18T12:02+00:00",
-   "r": "América do Norte",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-   "x": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers dis…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
-  },
-  {
-   "d": "2026-12-18T12:00+00:00",
-   "r": "América do Norte",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-   "x": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCo…",
-   "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
-  },
-  {
-   "d": "2026-12-18T11:45+00:00",
-   "r": "Europa",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Three UK councils suffer disruption amid suspected NemesIIS fallout",
-   "x": "South Cambridgeshire restores services while Cambridge and Huntingdonshire work through remaining outages",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639"
-  },
-  {
-   "d": "2026-12-18T11:37+00:00",
-   "r": "Global",
-   "t": "Malware / Botnet",
-   "s": "Crítica",
-   "h": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-   "x": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is …",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html"
-  },
-  {
-   "d": "2026-12-18T09:45+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Baixa",
-   "h": "Employee Readiness for AI Cyber Threats Falls Short",
-   "x": "A Fortinet survey highlighted growing security concerns among IT leaders around employees use of AI tools, and ability to identify AI-driven attacks",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/employee-readiness-ai-threats/"
-  },
-  {
-   "d": "2026-12-18T09:30+00:00",
-   "r": "Global",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "Blue Badge holders' personal details exposed in parking supplier breach",
-   "x": "APCOA warns customers addresses, vehicle registrations, and transaction histories affected, but payment data untouched",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/18/blue-badge-holders-personal-details-exposed-in-parking-supplier-breach/5317266"
   }
  ]
 }
