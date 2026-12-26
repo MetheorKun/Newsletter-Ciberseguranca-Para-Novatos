@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T08:29:55+00:00",
+ "updated": "2026-12-26T15:11:05+00:00",
  "items": [
   {
    "d": "2027-02-09T16:00+00:00",
@@ -10,6 +10,26 @@
    "x": "",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats"
+  },
+  {
+   "d": "2026-12-26T14:31+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+   "x": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [..…",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/"
+  },
+  {
+   "d": "2026-12-26T08:47+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
+   "x": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, whic…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
   },
   {
    "d": "2026-12-26T06:46+00:00",
@@ -702,16 +722,6 @@
    "u": "https://www.infosecurity-magazine.com/news/duke-university-cmu-restrict/"
   },
   {
-   "d": "2026-12-23T08:30+00:00",
-   "r": "Europa",
-   "t": "Cripto",
-   "s": "Crítica",
-   "h": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-   "x": "A dual Israeli-Russian citizen has pleaded guilty to laundering nearly $3 million he stole in August 2022 in the Nomad Bridge cryptocurrency heist, one of the largest hacks in DeFi (decentralized finance) history. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/"
-  },
-  {
    "d": "2026-12-23T08:21+00:00",
    "r": "Global",
    "t": "Geral",
@@ -1200,26 +1210,6 @@
    "x": "VulnCheck reports a near-doubling of exploited vulnerabilities in 2026, outpacing figures from the US federal cybersecurity agency",
    "f": "Infosecurity Magazine",
    "u": "https://www.infosecurity-magazine.com/news/vulncheck-rise-kev-cve-2026-cisa/"
-  },
-  {
-   "d": "2026-12-21T07:27+00:00",
-   "r": "Ásia",
-   "t": "Cripto",
-   "s": "Média",
-   "h": "FBI Exposes North Korea-Linked Fake Blockchain Firm Linked to $6.3 Billion Binance Heist",
-   "x": "The U.S. Federal Bureau of Investigation (FBI) is warning of a malicious social engineering campaign orchestrated by the North Korea-linked TraderTraitor (aka Jade Sleet, Slow Pisces, and UNC4899) actors targeting develo…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html"
-  },
-  {
-   "d": "2026-12-19T10:39+00:00",
-   "r": "América do Norte",
-   "t": "Malware / Botnet",
-   "s": "Média",
-   "h": "Never-before-seen cyberweapon used in US water system attacks",
-   "x": "Turntag is the tenth known strain of ICS malware",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848"
   }
  ]
 }
