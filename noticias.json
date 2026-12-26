@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:00:16+00:00",
+ "updated": "2026-12-26T08:29:55+00:00",
  "items": [
   {
    "d": "2027-02-09T16:00+00:00",
@@ -10,6 +10,16 @@
    "x": "",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats"
+  },
+  {
+   "d": "2026-12-26T06:46+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+   "x": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to AB…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
   },
   {
    "d": "2026-12-25T22:10+00:00",
@@ -1210,16 +1220,6 @@
    "x": "Turntag is the tenth known strain of ICS malware",
    "f": "The Register",
    "u": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848"
-  },
-  {
-   "d": "2026-12-19T07:23+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-   "x": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is …",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"
   }
  ]
 }
