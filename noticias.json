@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T09:46:01+00:00",
+ "updated": "2026-12-27T16:46:44+00:00",
  "items": [
   {
    "d": "2027-02-09T16:00+00:00",
@@ -10,6 +10,36 @@
    "x": "",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats"
+  },
+  {
+   "d": "2026-12-27T16:40+00:00",
+   "r": "Europa",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "Vodafone data breach exposes banking details of some UK customers",
+   "x": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+  },
+  {
+   "d": "2026-12-27T15:37+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "Rogers warns of data breach impacting internet and TV customers",
+   "x": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/"
+  },
+  {
+   "d": "2026-12-27T14:28+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+   "x": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong",
+   "f": "The Register",
+   "u": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834"
   },
   {
    "d": "2026-12-26T16:49+00:00",
@@ -554,16 +584,6 @@
   {
    "d": "2026-12-23T15:00+00:00",
    "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "InfraTrust warns of exploited network device flaws, AI-powered attacks",
-   "x": "Eclypsium's December InfraTrust report warns of attacks targeting network appliances from Fortinet, F5, Cisco, and Palo Alto Networks, as threat actors increasingly use AI agents to exploit vulnerabilities. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/"
-  },
-  {
-   "d": "2026-12-23T15:00+00:00",
-   "r": "Global",
    "t": "Malware / Botnet",
    "s": "Média",
    "h": "MOTT Botnet Targets Exposed Android Devices in 83 Countries",
@@ -580,16 +600,6 @@
    "x": "Agencies must fix the critical flaw by December 25 and check whether attackers got in first",
    "f": "Infosecurity Magazine",
    "u": "https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow/"
-  },
-  {
-   "d": "2026-12-23T13:54+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "Game marketplace itch.io discloses data breach affecting early users",
-   "x": "Indie game marketplace itch.io disclosed a data breach after hackers stole information on accounts registered before April 2015 and website source code from an older server. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/"
   },
   {
    "d": "2026-12-23T13:49+00:00",
