@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:42:46+00:00",
+ "updated": "2026-12-29T02:44:34+00:00",
  "items": [
   {
    "d": "2027-02-09T16:00+00:00",
@@ -10,6 +10,56 @@
    "x": "",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats"
+  },
+  {
+   "d": "2026-12-28T22:51+00:00",
+   "r": "Ásia",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "Japan suspends some online services after My Number Portal breach",
+   "x": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
+  },
+  {
+   "d": "2026-12-28T22:03+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Anthropic under fire for hoovering up metadata on Claude users",
+   "x": "The Claudefather is watching",
+   "f": "The Register",
+   "u": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502"
+  },
+  {
+   "d": "2026-12-28T21:37+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "Blackboard confirms security breach behind global LMS outage",
+   "x": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
+  },
+  {
+   "d": "2026-12-28T20:40+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "Starlink praised for quick patch of RCE vuln in Dishy terminal",
+   "x": "Researchers gained full control of the device without needing physical access",
+   "f": "The Register",
+   "u": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495"
+  },
+  {
+   "d": "2026-12-28T19:59+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+   "x": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
   },
   {
    "d": "2026-12-28T17:00+00:00",
@@ -92,6 +142,16 @@
    "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/"
   },
   {
+   "d": "2026-12-28T14:30+00:00",
+   "r": "América do Norte",
+   "t": "Geral",
+   "s": "Média",
+   "h": "A Tour of Hacktivism in the United States",
+   "x": "Dark Reading Confidential Episode 24: Threat landscape experts offer an overview of hacktivism in the US, including what is and isn't hacktivism, and who needs to care about it.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states"
+  },
+  {
    "d": "2026-12-28T14:01+00:00",
    "r": "América do Norte",
    "t": "Vulnerabilidade",
@@ -140,6 +200,16 @@
    "x": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on Sec…",
    "f": "SecurityWeek",
    "u": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
+  },
+  {
+   "d": "2026-12-28T12:00+00:00",
+   "r": "América do Norte",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "x": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-15265…",
+   "f": "CISA",
+   "u": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
   },
   {
    "d": "2026-12-28T09:57+00:00",
@@ -503,16 +573,6 @@
   },
   {
    "d": "2026-12-24T14:00+00:00",
-   "r": "Ásia",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-   "x": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/"
-  },
-  {
-   "d": "2026-12-24T14:00+00:00",
    "r": "Global",
    "t": "Vulnerabilidade",
    "s": "Alta",
@@ -530,16 +590,6 @@
    "x": "The carrier didn’t ask for a PIN",
    "f": "The Register",
    "u": "https://www.theregister.com/security/2026/12/24/hacker-couple-stole-ceos-business-phone-number-by-sweet-talking-the-carriers-customer-service-agent/5318323"
-  },
-  {
-   "d": "2026-12-24T13:02+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-   "x": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
   },
   {
    "d": "2026-12-24T12:34+00:00",
@@ -580,16 +630,6 @@
    "x": "Unit 221B researcher Allison Nixon says many peers have stopped working on cases involving The Com",
    "f": "Infosecurity Magazine",
    "u": "https://www.infosecurity-magazine.com/news/comlinked-murder-plot-not-isolated/"
-  },
-  {
-   "d": "2026-12-24T10:50+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Média",
-   "h": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-   "x": "Microsoft warned customers of an unpatched flaw in the Server Message Block (SMB) network file-sharing protocol that can let attackers read, modify, or delete shared files without valid credentials. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/"
   },
   {
    "d": "2026-12-24T10:30+00:00",
@@ -1050,76 +1090,6 @@
    "x": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 202…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html"
-  },
-  {
-   "d": "2026-12-22T02:39+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-   "x": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts …",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html"
-  },
-  {
-   "d": "2026-12-22T02:28+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-   "x": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html"
-  },
-  {
-   "d": "2026-12-22T00:02+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Two more alleged ShinyHunters named while accusations fly of murder-for-hire plot against ex-Google threat hunter",
-   "x": "All of those 'we don't hurt people' claims seem a little suspect",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/22/two-more-alleged-shinyhunters-named-while-accusations-fly-of-murder-for-hire-plot-against-ex-google-threat-hunter/5318089"
-  },
-  {
-   "d": "2026-12-21T23:18+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "AI Auditors Are Training Up to Find Proof of Governance in Action",
-   "x": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement"
-  },
-  {
-   "d": "2026-12-21T23:05+00:00",
-   "r": "Europa",
-   "t": "Ransomware",
-   "s": "Média",
-   "h": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
-   "x": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader o…",
-   "f": "Krebs on Security",
-   "u": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/"
-  },
-  {
-   "d": "2026-12-21T21:48+00:00",
-   "r": "Global",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "1Password Breach Illustrates the Dangers of Fake Interviews",
-   "x": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews"
-  },
-  {
-   "d": "2026-12-21T21:18+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Alta",
-   "h": "GPT-6.2 Cyber is really good at make-me-root exploit chains",
-   "x": "The model is the problem and the solution",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/21/gpt-62-cyber-is-really-good-at-make-me-root-exploit-chains/5318047"
   }
  ]
 }
