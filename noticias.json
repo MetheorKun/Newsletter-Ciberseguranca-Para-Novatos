@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:12:06+00:00",
+ "updated": "2026-12-29T23:50:34+00:00",
  "items": [
   {
    "d": "2027-02-09T16:00+00:00",
@@ -10,6 +10,36 @@
    "x": "",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats"
+  },
+  {
+   "d": "2026-12-29T23:17+00:00",
+   "r": "América do Norte",
+   "t": "Geral",
+   "s": "Crítica",
+   "h": "Happy 17th Birthday to KrebsOnSecurity.com",
+   "x": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far few…",
+   "f": "Krebs on Security",
+   "u": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/"
+  },
+  {
+   "d": "2026-12-29T20:36+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "PaperCut patches seven flaws exploited in zero-day attacks",
+   "x": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
+  },
+  {
+   "d": "2026-12-29T19:17+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+   "x": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
   },
   {
    "d": "2026-12-29T17:58+00:00",
@@ -170,6 +200,16 @@
    "x": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Softwar…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html"
+  },
+  {
+   "d": "2026-12-29T12:00+00:00",
+   "r": "América do Norte",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "x": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vuln…",
+   "f": "CISA",
+   "u": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog"
   },
   {
    "d": "2026-12-29T10:56+00:00",
@@ -480,26 +520,6 @@
    "x": "A year after Dark Reading’s 2026 prediction roundup, the results show which cybersecurity trends accelerated, which stalled, and where AI changed the story without rewriting the fundamentals.",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation"
-  },
-  {
-   "d": "2026-12-28T13:28+00:00",
-   "r": "América do Norte",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Microsoft Teams now lets admins block custom file extensions",
-   "x": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/"
-  },
-  {
-   "d": "2026-12-28T12:23+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Academic publishing giant Springer Nature hit by cyberattack",
-   "x": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
   },
   {
    "d": "2026-12-28T12:15+00:00",
@@ -1020,46 +1040,6 @@
    "x": "Duke University and Carnegie Mellon University have both reported AI-assisted cyber-attacks",
    "f": "Infosecurity Magazine",
    "u": "https://www.infosecurity-magazine.com/news/duke-university-cmu-restrict/"
-  },
-  {
-   "d": "2026-12-22T22:48+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "If someone you love is freaking out about AI, have them read this article",
-   "x": "Before you believe the most outlandish claims about AI, consider who's making them and why",
-   "f": "The Register",
-   "u": "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208"
-  },
-  {
-   "d": "2026-12-22T22:27+00:00",
-   "r": "Global",
-   "t": "Ransomware",
-   "s": "Alta",
-   "h": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
-   "x": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted"
-  },
-  {
-   "d": "2026-12-22T21:30+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Identity Security 2027: Four Predictions and Recommendations",
-   "x": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations"
-  },
-  {
-   "d": "2026-12-22T19:22+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
-   "x": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages"
   }
  ]
 }
