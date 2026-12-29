@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:44:34+00:00",
+ "updated": "2026-12-29T10:23:19+00:00",
  "items": [
   {
    "d": "2027-02-09T16:00+00:00",
@@ -10,6 +10,126 @@
    "x": "",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats"
+  },
+  {
+   "d": "2026-12-29T09:16+00:00",
+   "r": "América do Norte",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "CISA confirms SonicWall auth bypass now exploited in attacks",
+   "x": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their sys…",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
+  },
+  {
+   "d": "2026-12-29T08:42+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "PaperCut Rolls Out Patches for Exploited Zero-Days",
+   "x": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek .",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/"
+  },
+  {
+   "d": "2026-12-29T08:22+00:00",
+   "r": "Global",
+   "t": "Ransomware",
+   "s": "Alta",
+   "h": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
+   "x": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first o…",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/"
+  },
+  {
+   "d": "2026-12-29T08:14+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "Citrix discloses breach, urges customers to rotate credentials",
+   "x": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+  },
+  {
+   "d": "2026-12-29T07:50+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "x": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 1…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+  },
+  {
+   "d": "2026-12-29T04:18+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+   "x": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerabilit…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html"
+  },
+  {
+   "d": "2026-12-29T04:07+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+   "x": "Lantern, a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that sig…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html"
+  },
+  {
+   "d": "2026-12-29T03:48+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+   "x": "An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, bu…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html"
+  },
+  {
+   "d": "2026-12-29T03:36+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+   "x": "PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versio…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html"
+  },
+  {
+   "d": "2026-12-29T03:18+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Alta",
+   "h": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+   "x": "At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and n…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html"
+  },
+  {
+   "d": "2026-12-29T03:17+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+   "x": "Attackers compromised Ansible Galaxy, the public registry where teams download shared Ansible automation code, and uploaded collections built to run on its servers and steal credentials, security company StepSecurity sai…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html"
+  },
+  {
+   "d": "2026-12-29T03:01+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+   "x": "Attackers are exploiting a flaw in SOGo, the webmail and calendar service that the open-source mail server suite mailcow turns on by default, the project warned yesterday after receiving reports of attacks. The bug lets …",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html"
   },
   {
    "d": "2026-12-28T22:51+00:00",
@@ -66,7 +186,7 @@
    "r": "Global",
    "t": "Vulnerabilidade",
    "s": "Crítica",
-   "h": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "h": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
    "x": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the c…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html"
@@ -77,7 +197,7 @@
    "t": "Geral",
    "s": "Média",
    "h": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-   "x": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal creden…",
+   "x": "Cybersecurity researchers have disclosed details of two campaigns that compromise LiteLLM deployments via different routes to target artificial intelligence (AI) provider credentials stored in the gateways. The activity,…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
   },
@@ -432,16 +552,6 @@
    "u": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
   },
   {
-   "d": "2026-12-25T15:21+00:00",
-   "r": "Global",
-   "t": "Malware / Botnet",
-   "s": "Alta",
-   "h": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-   "x": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
-  },
-  {
    "d": "2026-12-25T12:33+00:00",
    "r": "Ásia",
    "t": "Vulnerabilidade",
@@ -500,16 +610,6 @@
    "x": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in De…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
-  },
-  {
-   "d": "2026-12-24T20:35+00:00",
-   "r": "Ásia",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "Singapore healthcare data breach impacts 1.1 million people",
-   "x": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
   },
   {
    "d": "2026-12-24T19:24+00:00",
@@ -600,26 +700,6 @@
    "x": "The vulnerabilities could allow attackers to create administrator accounts and use them to access the application. The post CISA Orders Urgent Fixes for Two Quantum CatDV Zero-Days appeared first on SecurityWeek .",
    "f": "SecurityWeek",
    "u": "https://www.securityweek.com/cisa-orders-urgent-fixes-for-two-quantum-catdv-zero-days/"
-  },
-  {
-   "d": "2026-12-24T12:25+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "Three Movable Type Vulnerabilities Exploited in Attacks",
-   "x": "The vulnerabilities allow attackers to execute OS commands and obtain sensitive information. The post Three Movable Type Vulnerabilities Exploited in Attacks appeared first on SecurityWeek .",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/three-movable-type-vulnerabilities-exploited-in-attacks/"
-  },
-  {
-   "d": "2026-12-24T12:19+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
-   "x": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on Se…",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/"
   },
   {
    "d": "2026-12-24T11:15+00:00",
@@ -962,16 +1042,6 @@
    "u": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
   },
   {
-   "d": "2026-12-22T17:31+00:00",
-   "r": "Global",
-   "t": "Phishing / Golpes",
-   "s": "Baixa",
-   "h": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
-   "x": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor au…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html"
-  },
-  {
    "d": "2026-12-22T15:00+00:00",
    "r": "Global",
    "t": "Vazamento de dados",
@@ -980,16 +1050,6 @@
    "x": "One operator's skimmer moved card data over WebRTC, out of sight of request logs and CSP rules",
    "f": "Infosecurity Magazine",
    "u": "https://www.infosecurity-magazine.com/news/jscrambler-webrtc-card-skimmer/"
-  },
-  {
-   "d": "2026-12-22T14:53+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
-   "x": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html"
   },
   {
    "d": "2026-12-22T14:00+00:00",
@@ -1012,26 +1072,6 @@
    "u": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126"
   },
   {
-   "d": "2026-12-22T12:01+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
-   "x": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Cl…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
-  },
-  {
-   "d": "2026-12-22T12:00+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
-   "x": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its M…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html"
-  },
-  {
    "d": "2026-12-22T12:00+00:00",
    "r": "América do Norte",
    "t": "Vulnerabilidade",
@@ -1050,46 +1090,6 @@
    "x": "Stolen application credentials used to rifle through customers' Microsoft environments, with no timeline for service restoration",
    "f": "The Register",
    "u": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108"
-  },
-  {
-   "d": "2026-12-22T10:05+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Média",
-   "h": "Windows Updates Left Unpatched Weeks After Release",
-   "x": "Nexthink says a quarter of Windows devices hadn’t installed patches 20 days after release",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/windows-updates-left-unpatched/"
-  },
-  {
-   "d": "2026-12-22T09:15+00:00",
-   "r": "Europa",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw",
-   "x": "The UK’s data protection regulator has chosen not to fine HMRC for a breach impacting 8.5 million taxpayers",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/ico-reprimands-hmrc-sixyearold/"
-  },
-  {
-   "d": "2026-12-22T08:51+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
-   "x": "OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd, the web server e…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html"
-  },
-  {
-   "d": "2026-12-22T07:33+00:00",
-   "r": "Europa",
-   "t": "Ransomware",
-   "s": "Média",
-   "h": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
-   "x": "The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 202…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html"
   }
  ]
 }
