@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:31:07+00:00",
+ "updated": "2026-12-30T20:00:49+00:00",
  "items": [
   {
    "d": "2027-02-09T16:00+00:00",
@@ -10,6 +10,106 @@
    "x": "",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats"
+  },
+  {
+   "d": "2026-12-30T17:34+00:00",
+   "r": "América do Norte",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+   "x": "The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog. The post CISA Urges Immediate Patching of Seven Exploited Vulnerabilities appeared fir…",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/"
+  },
+  {
+   "d": "2026-12-30T16:31+00:00",
+   "r": "Global",
+   "t": "Phishing / Golpes",
+   "s": "Média",
+   "h": "Princess Cruises phishing emails use real customer booking data",
+   "x": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/"
+  },
+  {
+   "d": "2026-12-30T15:26+00:00",
+   "r": "Global",
+   "t": "Malware / Botnet",
+   "s": "Média",
+   "h": "Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes",
+   "x": "An attacker using variants of the SynkLoader malware in fake IT support campaigns exfiltrated more than 43GB of data from a single organization in about 80 minutes. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/"
+  },
+  {
+   "d": "2026-12-30T15:18+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+   "x": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on Decemb…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html"
+  },
+  {
+   "d": "2026-12-30T15:07+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+   "x": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-seve…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html"
+  },
+  {
+   "d": "2026-12-30T14:00+00:00",
+   "r": "América Latina",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
+   "x": "The two areas have vied for the questionable honor of riskiest region in 2026, with more than 3,400 attacks targeting organizations, on average, each week.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation"
+  },
+  {
+   "d": "2026-12-30T13:58+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "Apache Software Foundation discloses breach, resets credentials",
+   "x": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
+  },
+  {
+   "d": "2026-12-30T13:10+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Baixa",
+   "h": "Webinar: Why protecting passwords is no longer enough",
+   "x": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/"
+  },
+  {
+   "d": "2026-12-30T12:51+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Média",
+   "h": "26-year-old Linux glibc flaw gives hackers root on most distros",
+   "x": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/"
+  },
+  {
+   "d": "2026-12-30T12:00+00:00",
+   "r": "América do Norte",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+   "x": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-20…",
+   "f": "CISA",
+   "u": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
   },
   {
    "d": "2026-12-30T11:42+00:00",
@@ -362,26 +462,6 @@
    "u": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
   },
   {
-   "d": "2026-12-29T08:42+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-   "x": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek .",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/"
-  },
-  {
-   "d": "2026-12-29T08:14+00:00",
-   "r": "Global",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "Citrix discloses breach, urges customers to rotate credentials",
-   "x": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
-  },
-  {
    "d": "2026-12-29T07:50+00:00",
    "r": "Global",
    "t": "Vulnerabilidade",
@@ -462,16 +542,6 @@
    "u": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html"
   },
   {
-   "d": "2026-12-28T22:51+00:00",
-   "r": "Ásia",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "Japan suspends some online services after My Number Portal breach",
-   "x": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/"
-  },
-  {
    "d": "2026-12-28T22:03+00:00",
    "r": "Global",
    "t": "Geral",
@@ -482,16 +552,6 @@
    "u": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502"
   },
   {
-   "d": "2026-12-28T21:37+00:00",
-   "r": "Global",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "Blackboard confirms security breach behind global LMS outage",
-   "x": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/"
-  },
-  {
    "d": "2026-12-28T20:40+00:00",
    "r": "Global",
    "t": "Vulnerabilidade",
@@ -500,16 +560,6 @@
    "x": "Researchers gained full control of the device without needing physical access",
    "f": "The Register",
    "u": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495"
-  },
-  {
-   "d": "2026-12-28T19:59+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-   "x": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/"
   },
   {
    "d": "2026-12-28T17:00+00:00",
@@ -560,16 +610,6 @@
    "x": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves b…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html"
-  },
-  {
-   "d": "2026-12-28T15:45+00:00",
-   "r": "Global",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "Mistral AI discloses breach, asks users to rotate credentials",
-   "x": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
   },
   {
    "d": "2026-12-28T14:30+00:00",
@@ -940,86 +980,6 @@
    "x": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control"
-  },
-  {
-   "d": "2026-12-23T20:00+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
-   "x": "The campaigns prompted significant cyber defense overhauls for both institutions when it comes to their default security postures, signifying broader higher-ed changes to come.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks"
-  },
-  {
-   "d": "2026-12-23T19:36+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
-   "x": "Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html"
-  },
-  {
-   "d": "2026-12-23T18:49+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Healthcare Gets New AI-Focused Playbooks",
-   "x": "Two new playbooks from the Coalition for Health AI aim to help healthcare organizations defend against AI attacks and strengthen security operations.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks"
-  },
-  {
-   "d": "2026-12-23T17:05+00:00",
-   "r": "Global",
-   "t": "Phishing / Golpes",
-   "s": "Média",
-   "h": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
-   "x": "A single campaign combines credential-stealing malware, ClickFix attacks, and payment skimming to profit off compromised WordPress admins, visitors, and shoppers.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza"
-  },
-  {
-   "d": "2026-12-23T16:50+00:00",
-   "r": "Ásia",
-   "t": "Malware / Botnet",
-   "s": "Média",
-   "h": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-   "x": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html"
-  },
-  {
-   "d": "2026-12-23T16:09+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-   "x": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the …",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
-  },
-  {
-   "d": "2026-12-23T15:00+00:00",
-   "r": "Global",
-   "t": "Malware / Botnet",
-   "s": "Média",
-   "h": "MOTT Botnet Targets Exposed Android Devices in 83 Countries",
-   "x": "An open attacker server revealed a botnet targeting Android phones and TV boxes left exposed",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/mott-botnet-android-phones-tv-boxes/"
-  },
-  {
-   "d": "2026-12-23T14:00+00:00",
-   "r": "América do Norte",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix",
-   "x": "Agencies must fix the critical flaw by December 25 and check whether attackers got in first",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow/"
   }
  ]
 }
