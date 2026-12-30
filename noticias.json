@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:50:34+00:00",
+ "updated": "2026-12-30T04:46:19+00:00",
  "items": [
   {
    "d": "2027-02-09T16:00+00:00",
@@ -10,6 +10,26 @@
    "x": "",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats"
+  },
+  {
+   "d": "2026-12-30T02:38+00:00",
+   "r": "América do Norte",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
+   "x": "An intruder gained access to some of the Apache Software Foundation's internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo o…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html"
+  },
+  {
+   "d": "2026-12-30T02:00+00:00",
+   "r": "Ásia",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Why One-Size-Fits-All AI Governance Fails in APAC",
+   "x": "Global AI strategies often fall short in the Asia-Pacific region. In this video Q&A, IQSIGHT's Sudhir Tiku explains why localized governance, edge AI, and data sovereignty matter, and how to find a better approach.",
+   "f": "Dark Reading",
+   "u": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac"
   },
   {
    "d": "2026-12-29T23:17+00:00",
@@ -1000,16 +1020,6 @@
    "x": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed …",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html"
-  },
-  {
-   "d": "2026-12-23T12:16+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Média",
-   "h": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-   "x": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user t…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html"
   },
   {
    "d": "2026-12-23T12:00+00:00",
