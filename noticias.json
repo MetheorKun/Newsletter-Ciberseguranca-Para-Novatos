@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T04:46:19+00:00",
+ "updated": "2026-12-30T12:31:07+00:00",
  "items": [
   {
    "d": "2027-02-09T16:00+00:00",
@@ -10,6 +10,96 @@
    "x": "",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats"
+  },
+  {
+   "d": "2026-12-30T11:42+00:00",
+   "r": "Global",
+   "t": "Malware / Botnet",
+   "s": "Média",
+   "h": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+   "x": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat …",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html"
+  },
+  {
+   "d": "2026-12-30T09:16+00:00",
+   "r": "Global",
+   "t": "Cripto",
+   "s": "Crítica",
+   "h": "Coinbase says Christmas Day hack didn't affect customer funds",
+   "x": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/"
+  },
+  {
+   "d": "2026-12-30T09:06+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "Oscar Health Data Breaches Impact 8.1 Million People",
+   "x": "Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents. The post Oscar Health Data Breaches Impact 8.1 Million People appeared first on SecurityWeek .",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/"
+  },
+  {
+   "d": "2026-12-30T09:03+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+   "x": "Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information. The post Wyoming Becomes Fourth State to Declare Cyber Emergency in December appeared first o…",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/"
+  },
+  {
+   "d": "2026-12-30T08:22+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+   "x": "The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM. The post Critical ByteDance AI Agent Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/"
+  },
+  {
+   "d": "2026-12-30T08:14+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Média",
+   "h": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
+   "x": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly …",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
+  },
+  {
+   "d": "2026-12-30T07:57+00:00",
+   "r": "Global",
+   "t": "Malware / Botnet",
+   "s": "Média",
+   "h": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+   "x": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and terr…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
+  },
+  {
+   "d": "2026-12-30T07:23+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Alta",
+   "h": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+   "x": "ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek .",
+   "f": "SecurityWeek",
+   "u": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/"
+  },
+  {
+   "d": "2026-12-30T05:18+00:00",
+   "r": "América do Norte",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+   "x": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities …",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html"
   },
   {
    "d": "2026-12-30T02:38+00:00",
@@ -282,16 +372,6 @@
    "u": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/"
   },
   {
-   "d": "2026-12-29T08:22+00:00",
-   "r": "Global",
-   "t": "Ransomware",
-   "s": "Alta",
-   "h": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
-   "x": "The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack. The post Industrial Automation Giant Phoenix Contact Hit by Cyberattack appeared first o…",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/"
-  },
-  {
    "d": "2026-12-29T08:14+00:00",
    "r": "Global",
    "t": "Vazamento de dados",
@@ -492,26 +572,6 @@
    "u": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
   },
   {
-   "d": "2026-12-28T15:23+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Anthropic removes Claude app system scanner after privacy backlash",
-   "x": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/"
-  },
-  {
-   "d": "2026-12-28T14:39+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Microsoft to disable Exchange Online basic auth by default in January",
-   "x": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/"
-  },
-  {
    "d": "2026-12-28T14:30+00:00",
    "r": "América do Norte",
    "t": "Geral",
@@ -542,16 +602,6 @@
    "u": "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation"
   },
   {
-   "d": "2026-12-28T12:15+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "Mistral AI Discloses Security Breach Affecting Vibe Users",
-   "x": "An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories. The post Mistral AI Discloses Security Breach Affecting Vibe Users appeared first on Sec…",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
-  },
-  {
    "d": "2026-12-28T12:00+00:00",
    "r": "América do Norte",
    "t": "Vulnerabilidade",
@@ -560,26 +610,6 @@
    "x": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-15265…",
    "f": "CISA",
    "u": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog"
-  },
-  {
-   "d": "2026-12-28T09:57+00:00",
-   "r": "Europa",
-   "t": "Geral",
-   "s": "Média",
-   "h": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
-   "x": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared fir…",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/"
-  },
-  {
-   "d": "2026-12-28T09:04+00:00",
-   "r": "Ásia",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "Blackboard Breach Triggers Global Learning Platform Outage",
-   "x": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appear…",
-   "f": "SecurityWeek",
-   "u": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/"
   },
   {
    "d": "2026-12-28T05:46+00:00",
@@ -972,26 +1002,6 @@
    "u": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html"
   },
   {
-   "d": "2026-12-23T15:43+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-   "x": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an …",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html"
-  },
-  {
-   "d": "2026-12-23T15:29+00:00",
-   "r": "Europa",
-   "t": "Malware / Botnet",
-   "s": "Média",
-   "h": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-   "x": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download we…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html"
-  },
-  {
    "d": "2026-12-23T15:00+00:00",
    "r": "Global",
    "t": "Malware / Botnet",
@@ -1010,46 +1020,6 @@
    "x": "Agencies must fix the critical flaw by December 25 and check whether attackers got in first",
    "f": "Infosecurity Magazine",
    "u": "https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow/"
-  },
-  {
-   "d": "2026-12-23T12:56+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Média",
-   "h": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-   "x": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed …",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html"
-  },
-  {
-   "d": "2026-12-23T12:00+00:00",
-   "r": "América do Norte",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-   "x": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-…",
-   "f": "CISA",
-   "u": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
-  },
-  {
-   "d": "2026-12-23T10:00+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Ivanti Takes ITSM Service Offline After ARTEX Attack",
-   "x": "Ivanti has been forced to pull its IT service management offering after a AI-assisted cyber-attack",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/ivanti-takes-itsm-service-offline/"
-  },
-  {
-   "d": "2026-12-23T09:15+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Baixa",
-   "h": "Duke University and CMU Restrict Online Access After AI Attacks",
-   "x": "Duke University and Carnegie Mellon University have both reported AI-assisted cyber-attacks",
-   "f": "Infosecurity Magazine",
-   "u": "https://www.infosecurity-magazine.com/news/duke-university-cmu-restrict/"
   }
  ]
 }
