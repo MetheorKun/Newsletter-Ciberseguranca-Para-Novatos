@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:37:34+00:00",
+ "updated": "2026-12-31T22:27:31+00:00",
  "items": [
   {
    "d": "2027-02-09T16:00+00:00",
@@ -10,6 +10,26 @@
    "x": "",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats"
+  },
+  {
+   "d": "2026-12-31T20:56+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Virginia declares state of emergency over escalating AI cyberattacks",
+   "x": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
+  },
+  {
+   "d": "2026-12-31T17:17+00:00",
+   "r": "Global",
+   "t": "Cripto",
+   "s": "Média",
+   "h": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+   "x": "Sorry, security teams: You've got a lot of work to do",
+   "f": "The Register",
+   "u": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764"
   },
   {
    "d": "2026-12-31T16:14+00:00",
@@ -70,6 +90,16 @@
    "x": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026"
+  },
+  {
+   "d": "2026-12-31T12:00+00:00",
+   "r": "América do Norte",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "x": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternat…",
+   "f": "CISA",
+   "u": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog"
   },
   {
    "d": "2026-12-31T11:54+00:00",
@@ -460,16 +490,6 @@
    "x": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek .",
    "f": "SecurityWeek",
    "u": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/"
-  },
-  {
-   "d": "2026-12-29T16:32+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Wyoming declares state of emergency after flood of cyberattacks",
-   "x": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/"
   },
   {
    "d": "2026-12-29T16:11+00:00",
@@ -930,26 +950,6 @@
    "x": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in De…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
-  },
-  {
-   "d": "2026-12-24T19:24+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "ARTEX agents posed as an Air Force colonel to self-register on a DoD platform",
-   "x": "AI tools followed penetration-testing safety protocols while targeting organizations that never authorized the tests",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/24/artex-agents-posed-as-an-air-force-colonel-to-self-register-on-a-dod-platform/5318429"
-  },
-  {
-   "d": "2026-12-24T16:48+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "Apply mitigations now for this unpatched Windows SMB bug",
-   "x": "Publicly disclosed, but no known exploitation - yet",
-   "f": "The Register",
-   "u": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418"
   }
  ]
 }
