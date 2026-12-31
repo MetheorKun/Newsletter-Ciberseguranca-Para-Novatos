@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:00:49+00:00",
+ "updated": "2026-12-31T01:12:18+00:00",
  "items": [
   {
    "d": "2027-02-09T16:00+00:00",
@@ -10,6 +10,16 @@
    "x": "",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats"
+  },
+  {
+   "d": "2026-12-30T22:47+00:00",
+   "r": "América do Norte",
+   "t": "Cripto",
+   "s": "Média",
+   "h": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+   "x": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote log…",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/"
   },
   {
    "d": "2026-12-30T17:34+00:00",
@@ -450,16 +460,6 @@
    "x": "Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments. The post HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure appeared first on SecurityWeek .",
    "f": "SecurityWeek",
    "u": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/"
-  },
-  {
-   "d": "2026-12-29T09:16+00:00",
-   "r": "América do Norte",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "CISA confirms SonicWall auth bypass now exploited in attacks",
-   "x": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their sys…",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/"
   },
   {
    "d": "2026-12-29T07:50+00:00",
@@ -970,16 +970,6 @@
    "x": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, cit…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
-  },
-  {
-   "d": "2026-12-23T22:51+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Crítica",
-   "h": "F5 Bets Agent Intent Will Become a Critical Security Control",
-   "x": "While rivals have been acquiring companies with tools that control AI agent permissions, F5 is paying a steep premium for startup Zenity to govern AI agent intent.",
-   "f": "Dark Reading",
-   "u": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control"
   }
  ]
 }
