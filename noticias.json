@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:12:18+00:00",
+ "updated": "2026-12-31T08:16:24+00:00",
  "items": [
   {
    "d": "2027-02-09T16:00+00:00",
@@ -10,6 +10,36 @@
    "x": "",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats"
+  },
+  {
+   "d": "2026-12-31T02:17+00:00",
+   "r": "América do Norte",
+   "t": "Cripto",
+   "s": "Média",
+   "h": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
+   "x": "The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establis…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html"
+  },
+  {
+   "d": "2026-12-31T01:18+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Crítica",
+   "h": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
+   "x": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker sa…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+  },
+  {
+   "d": "2026-12-31T01:14+00:00",
+   "r": "Europa",
+   "t": "Geral",
+   "s": "Média",
+   "h": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
+   "x": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness tha…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
   },
   {
    "d": "2026-12-30T22:47+00:00",
@@ -950,26 +980,6 @@
    "x": "A fake Adobe page checked its own code before sending people to a bogus Microsoft login",
    "f": "Infosecurity Magazine",
    "u": "https://www.infosecurity-magazine.com/news/demon-cookies-fake-adobe-sign/"
-  },
-  {
-   "d": "2026-12-24T06:32+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Média",
-   "h": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
-   "x": "Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a ses…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
-  },
-  {
-   "d": "2026-12-24T05:48+00:00",
-   "r": "América do Norte",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
-   "x": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities (KEV) catalog, cit…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html"
   }
  ]
 }
