@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:37:26+00:00",
+ "updated": "2027-01-01T19:24:19+00:00",
  "items": [
   {
    "d": "2027-02-09T16:00+00:00",
@@ -10,6 +10,16 @@
    "x": "",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats"
+  },
+  {
+   "d": "2027-01-01T13:31+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+   "x": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+   "f": "BleepingComputer",
+   "u": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/"
   },
   {
    "d": "2027-01-01T11:30+00:00",
@@ -542,16 +552,6 @@
    "u": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/"
   },
   {
-   "d": "2026-12-29T19:17+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-   "x": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
-   "f": "BleepingComputer",
-   "u": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
-  },
-  {
    "d": "2026-12-29T17:58+00:00",
    "r": "Global",
    "t": "Geral",
@@ -940,16 +940,6 @@
    "x": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long e…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html"
-  },
-  {
-   "d": "2026-12-25T18:28+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-   "x": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"T…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
   }
  ]
 }
