@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:01:58+00:00",
+ "updated": "2027-01-01T11:37:26+00:00",
  "items": [
   {
    "d": "2027-02-09T16:00+00:00",
@@ -10,6 +10,66 @@
    "x": "",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats"
+  },
+  {
+   "d": "2027-01-01T11:30+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+   "x": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise se…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html"
+  },
+  {
+   "d": "2027-01-01T11:20+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+   "x": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI securit…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html"
+  },
+  {
+   "d": "2027-01-01T10:32+00:00",
+   "r": "Global",
+   "t": "Phishing / Golpes",
+   "s": "Média",
+   "h": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+   "x": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html"
+  },
+  {
+   "d": "2027-01-01T07:02+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "x": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers e…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
+  },
+  {
+   "d": "2027-01-01T06:54+00:00",
+   "r": "Global",
+   "t": "Vazamento de dados",
+   "s": "Crítica",
+   "h": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+   "x": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain ac…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html"
+  },
+  {
+   "d": "2027-01-01T05:47+00:00",
+   "r": "América do Norte",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+   "x": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html"
   },
   {
    "d": "2027-01-01T02:03+00:00",
@@ -890,66 +950,6 @@
    "x": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"T…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html"
-  },
-  {
-   "d": "2026-12-25T17:19+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-   "x": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html"
-  },
-  {
-   "d": "2026-12-25T15:53+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Crítica",
-   "h": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-   "x": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL co…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html"
-  },
-  {
-   "d": "2026-12-25T10:01+00:00",
-   "r": "Ásia",
-   "t": "Malware / Botnet",
-   "s": "Alta",
-   "h": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-   "x": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 20…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html"
-  },
-  {
-   "d": "2026-12-25T09:15+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Média",
-   "h": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-   "x": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
-  },
-  {
-   "d": "2026-12-25T06:53+00:00",
-   "r": "Global",
-   "t": "Vulnerabilidade",
-   "s": "Alta",
-   "h": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
-   "x": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. A…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html"
-  },
-  {
-   "d": "2026-12-25T06:09+00:00",
-   "r": "Global",
-   "t": "Vazamento de dados",
-   "s": "Média",
-   "h": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL",
-   "x": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four mi…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
   }
  ]
 }
