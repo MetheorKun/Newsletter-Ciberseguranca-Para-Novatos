@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:27:31+00:00",
+ "updated": "2027-01-01T03:01:58+00:00",
  "items": [
   {
    "d": "2027-02-09T16:00+00:00",
@@ -10,6 +10,16 @@
    "x": "",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats"
+  },
+  {
+   "d": "2027-01-01T02:03+00:00",
+   "r": "América do Norte",
+   "t": "Ransomware",
+   "s": "Crítica",
+   "h": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+   "x": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgr…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
   },
   {
    "d": "2026-12-31T20:56+00:00",
@@ -940,16 +950,6 @@
    "x": "A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17, the project's widely used free Java development kit, at an outside web host for just over four mi…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
-  },
-  {
-   "d": "2026-12-25T05:46+00:00",
-   "r": "Global",
-   "t": "Malware / Botnet",
-   "s": "Alta",
-   "h": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-   "x": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in De…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html"
   }
  ]
 }
