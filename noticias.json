@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:27:43+00:00",
+ "updated": "2027-01-02T14:44:39+00:00",
  "items": [
   {
    "d": "2027-02-09T16:00+00:00",
@@ -10,6 +10,36 @@
    "x": "",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats"
+  },
+  {
+   "d": "2027-01-02T12:30+00:00",
+   "r": "Global",
+   "t": "Cripto",
+   "s": "Média",
+   "h": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+   "x": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some customers of its Alby Cloud hosting service, it said today.…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html"
+  },
+  {
+   "d": "2027-01-02T12:25+00:00",
+   "r": "Global",
+   "t": "Geral",
+   "s": "Média",
+   "h": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+   "x": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages for businesses, cybersec…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html"
+  },
+  {
+   "d": "2027-01-02T12:00+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Crítica",
+   "h": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+   "x": "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, the community…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html"
   },
   {
    "d": "2027-01-02T01:52+00:00",
@@ -67,7 +97,7 @@
    "t": "Vulnerabilidade",
    "s": "Alta",
    "h": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
-   "x": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers e…",
+   "x": "Foxit has disclosed that it has been the target of a coordinated cyber attack aimed at its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers ex…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html"
   },
@@ -397,7 +427,7 @@
    "t": "Vazamento de dados",
    "s": "Alta",
    "h": "Apache Software Foundation discloses breach, resets credentials",
-   "x": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in an early December incident. [...]",
+   "x": "The Apache Software Foundation (ASF) disclosed a security breach after attackers gained access to internal systems and backups in early December. [...]",
    "f": "BleepingComputer",
    "u": "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/"
   },
@@ -920,16 +950,6 @@
    "x": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong",
    "f": "The Register",
    "u": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834"
-  },
-  {
-   "d": "2026-12-26T08:47+00:00",
-   "r": "Global",
-   "t": "Vazamento de dados",
-   "s": "Alta",
-   "h": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-   "x": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, whic…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
   }
  ]
 }
