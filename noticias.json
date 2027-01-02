@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:52:04+00:00",
+ "updated": "2027-01-02T07:27:43+00:00",
  "items": [
   {
    "d": "2027-02-09T16:00+00:00",
@@ -10,6 +10,16 @@
    "x": "",
    "f": "Dark Reading",
    "u": "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats"
+  },
+  {
+   "d": "2027-01-02T01:52+00:00",
+   "r": "Global",
+   "t": "Vulnerabilidade",
+   "s": "Alta",
+   "h": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+   "x": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code…",
+   "f": "The Hacker News",
+   "u": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html"
   },
   {
    "d": "2027-01-01T13:31+00:00",
@@ -920,16 +930,6 @@
    "x": "Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, whic…",
    "f": "The Hacker News",
    "u": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html"
-  },
-  {
-   "d": "2026-12-26T06:46+00:00",
-   "r": "Global",
-   "t": "Geral",
-   "s": "Média",
-   "h": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-   "x": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to AB…",
-   "f": "The Hacker News",
-   "u": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html"
   }
  ]
 }
